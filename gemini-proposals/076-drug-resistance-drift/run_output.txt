@@ -1,0 +1,5 @@
+Source: /home/hatch/workspace/copilot-chats/gemini-capture/captured/076-simulating-drug-resistance-drift.md
+Source SHA-256: bf53f6b293f099ea9a3188100a191db8806fe4916a1478f8e68f0ceb09c5a229
+RECEIPT_VERBATIM.md byte-identical to source: True
+Code fences (```) in source: 0
+Run attempted: none — no code present in the filed capture to run verbatim. No fixed variant created (reconstruction would be fabrication).

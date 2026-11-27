@@ -1,0 +1,13 @@
+=== check_123_recompute.py run 2026-11-26 (rerun after parenthesization fix) ===
+primitive points in K=4 disk (sign-distinct): 32  (capture: 32; Ex.1 formula 4*sum phi = 24)
+first quadrant strict: 7 (capture: 7); incl axes: 9 (capture: 9); Ex.3 claims 6 = sum phi(1..4)
+K=4: adjacent pairs with |det| != 1: 0  (capture: 0 at each K)
+K=5: adjacent pairs with |det| != 1: 0  (capture: 0 at each K)
+K=8: adjacent pairs with |det| != 1: 0  (capture: 0 at each K)
+K=12: adjacent pairs with |det| != 1: 0  (capture: 0 at each K)
+K=20: adjacent pairs with |det| != 1: 0  (capture: 0 at each K)
+K=40: adjacent pairs with |det| != 1: 0  (capture: 0 at each K)
+delta_4 = 0.03442824465  (capture computed 0.03442824465; pasted ledgers print 0.03442841)
+E/(h d) = 2.0188; E/(h d^2) = 58.639; E/(h d)^2 [E over (h*d)^2] = 4691.12 — none = 4673.8912 (capture agrees)
+asymptotic N_K = (6/pi)K^2 density check at K=40: counted 3064, (6/pi)*1600 = 3055.8
+exit=0

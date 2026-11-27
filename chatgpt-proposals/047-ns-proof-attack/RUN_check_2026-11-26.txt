@@ -1,0 +1,8 @@
+=== check_047_arithmetic.py run 2026-11-26 ===
+crit points of sqrt(E)/(1+aE): [1/a]  value: [1/(2*sqrt(a))]
+=> coeff nu - c*f positive for all E iff nu > c/(2*sqrt(a)) — condition the paste never states.
+theta*S = S**2*a/(E*b + 1)  >= 0 for a,b,E >= 0 — self-amplifying, cannot damp.
+crit of aE/(1+bE^2): [1/sqrt(b)]  value: [a/(2*sqrt(b))]
+asymptote E^3/(1+bE^2) / E -> 1/b
+F(E)/E -> (C - b*cv)/b  => need b > C/cv for F<0 at large E.
+exit=0

@@ -1,0 +1,10 @@
+# Extracted material — ChatGPT capture 195 (Explain Python Simulation Code)
+
+Source: `~/workspace/copilot-chats/chatgpt-capture/captured/195-explain-python-simulation-code.md` (header + fidelity receipt; verbatim transcription pending in the capture — full text held in the capture task record). What follows is extracted from that receipt as held. Quoted phrases are as the receipt records them; paraphrase is labeled. Originals untouched.
+
+## Code / claims (as held)
+- User 1 pastes David's email (Mon Mar 2) with Python operator-fields script on Section-10 operators: C(lambda,t)=sin(2 pi t/lambda), L=1/(1+sin^2(2 pi t/lambda)), G=C, A=L-C; derived fields S,T,R,D,P,F on 600x600 grid (lambda 0.5-3.0, t 0-10), six-panel plot, min/max printout, numerical derivative check. Code saved verbatim: `operator_fields_as_captured_195.py` (copied into this subdir). PARTIAL marks on several assistant replies in capture (not reconstructed).
+- Assistant 1 flags: code's d^2L does not match L=1/(1+C^2); constants (pi/2, +1, +1.5, 2 in F) unexplained/underived; everything flows from single variable t/lambda. Constructed operator framework, not physical model/proof.
+- Assistant 2 claimed-execution ranges table DOES NOT REPRODUCE (verified here 2026-11-09, re-verified 2026-11-26): verbatim run prints S 0.011249->1.0; T 0.006293->1.0; R 1.002517->1.999826; D 1.506293->2.5; P 4.386491->236.870234; F -239.216455->-4.386491. In-conversation table (S 0.000219->1.0; T 0.000005->1.0; R 0.000005->4.141593; D 0.000005->2.5; P 0->34.5575; F -33.91->0.288) matches NONE of six; R/D minimums impossible under code (R in (1,2], D in (1.5,2.5]). Derivative check at t=5, lambda=1 reproduces (6.283144 vs 6.283185).
+- Turn 10 claimed 2-D NS surrogate (96x96 Taylor-Green, nu=0.01, t=2.0, max|omega| 2.000->1.9216, enstrophy 0.46156; added assumption lambda_eff=|omega|/(|grad omega|+eps) NOT in email code): CLAIMED only — panel not transcribed, no artifact, nothing reproduced here. NS UNSOLVED.
+- Turns 12/16: analysis errored (3-D continuation did NOT run) — stated plainly in-conversation.

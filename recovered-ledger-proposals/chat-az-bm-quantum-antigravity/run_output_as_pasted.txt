@@ -1,0 +1,6 @@
+=== selene as-pasted (AZ source) ===
+  File "/home/hatch/workspace/copilot-chats/code/selene_simulation_as_pasted.py", line 9
+    curvature_wave = sin(2  pi  t / λ)
+                         ^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+exit=1

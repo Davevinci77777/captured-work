@@ -1,0 +1,3 @@
+Verification (2026-11-26)
+1+3=4 (4D), 2+4=6 (6D), 3+6=9 (9D) — exact as counting scheme; physical structure HYPOTHESIS.
+Toy-sim run CLAIMED (no code/data/params held; values PARTIAL). Nothing re-run; no model invented.

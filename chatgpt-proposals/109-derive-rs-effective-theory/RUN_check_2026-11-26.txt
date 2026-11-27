@@ -1,0 +1,6 @@
+=== check_109_algebra.py run 2026-11-26 ===
+Omega^2 = Phi**2*k/(6*M5**3)  (capture: k Phi^2/(6 M5^3))
+R terms: M5**3*R/(2*k) - Phi**2*R/12  -> Phi^2 R coefficient: -1/12 (see expansion)
+kinetic term: -dPhi**2/2  (capture: -1/2 (dPhi)^2)
+doubling mod 9: 3-> 6  6-> 3  9-> 0
+exit=0

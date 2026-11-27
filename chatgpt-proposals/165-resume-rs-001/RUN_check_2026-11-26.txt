@@ -1,0 +1,7 @@
+=== check_165_arithmetic.py run 2026-11-26 ===
+pi*kr_c = 36.28540  (capture prints 36.28584; exact 36.28540)
+eps     = 1.7436251e-16  (capture: 1.7436251e-16)
+Lambda_pi = 424.57 GeV  (capture: 424.57 GeV)
+m_1     = 1.62684 TeV  (capture: 1.62684 TeV)
+branch ratio e^(-pi*2.15) = 1.1657e-03  (capture prints approx 1.18e-3; exact 1.166e-3)
+exit=0

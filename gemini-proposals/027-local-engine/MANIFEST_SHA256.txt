@@ -1,0 +1,3 @@
+71ffe80d19648ad3c7e4b116c8803bb262cbd5a3edccc843befb7372ccdff63c  README.md
+b130b7f68adb9cf8ae603f3d8e6b685679c8c17a37ae01aea0ea53457e0eef90  RECEIPT_VERBATIM.md
+fe2cb50749348f61685c7e8ebaa28f4a5998a8d8cfd6d1c0164cc5f7a6ba41c6  run_output.txt

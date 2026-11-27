@@ -1,0 +1,6 @@
+=== check_052_arithmetic.py run 2026-11-26 ===
+|alpha|^2 = 0.4995756459  (capture: 0.499575646)
+|beta|^2  = 0.5004243541  (capture: 0.500424354)
+<delta>   = 5.4961808134 delta_B  (capture: 5.4961808134)
+Gate: unconditional repulsion requires A < -5.4961808134 delta_B
+exit=0

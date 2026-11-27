@@ -1,0 +1,5 @@
+Source: /home/hatch/workspace/copilot-chats/gemini-capture/captured/054-physics-and-simulation-work-continuation.md
+Source SHA-256: 26e27f51939d2f7293ee2feea598f1aa971a8af19db173fee99160a00e517e6a
+RECEIPT_VERBATIM.md byte-identical to source: True
+Code fences (```) in source: 0
+Run attempted: none — no code present in the filed capture to run verbatim. No fixed variant created (reconstruction would be fabrication).

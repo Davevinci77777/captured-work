@@ -1,0 +1,6 @@
+Math verification (2026-11-26)
+Powers of two from 2: gaps [2,2,2,2,2,2] (all x0)
+General formula G_n=x0*(r^{n+2}-2r^{n+1}+1)/(r-1) at r=2,x0=2: 2.0 for n=0..4
+r=3: 3+9+27+81+243=363, next 729, gap 366 (reproduces)
+Start-at-5 doubling gaps [5,5,5,5] (=x0)
+No code in conversation; applications unrun. Nothing else run.

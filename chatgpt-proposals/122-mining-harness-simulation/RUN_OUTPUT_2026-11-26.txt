@@ -1,0 +1,3 @@
+GR expansion check (2026-11-26)
+sqrt((1+x)/(1-x)) vs 1+x: x=0.01 diff 5.05e-05; x=-0.01 diff 4.95e-05; x=0.001 diff 5.01e-07 — O(x^2) as expected; weak-field coordinate speed c(1+2Phi/c^2) correct standard GR.
+Benchmark tracks A/B: specified, neither executed. No code; nothing else run.

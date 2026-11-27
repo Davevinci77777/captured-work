@@ -1,0 +1,3 @@
+2be6afc463668b4a1d83f6a0b9e9b38936b0d3faf6eade5560f7ee0eb513f1a6  ./LEDGER_SECTIONS_VERBATIM.md
+aad5b89c68efb42c3f87f19a3de4e45b061841b06cd8113fe8450ba1f6383f87  ./README.md
+09ceeb38cb2fcaf54f78f8f1f018960d1fcbde3ed3f617be3e6505d90551f9dc  ./run_output_as_pasted.txt

@@ -1,0 +1,206 @@
+    (C) Aug 19–20, 2025. The four decipherment "Article" pastes (20 history postings, dup 547–566). Videos: Article 1 + Article 2 (as one reply comment) and the Article 4 tail, "I've translated...", and "A" are on "India's Greatest Mystery Finally Solved — Ancient Temple No Human Could Have Built", The Secret, https://www.youtube.com/watch?v=awtqG7_z9KM ; Article 3 + Article 4 (head) are on "Is AI Breaking Science -- Right Now?", Sabine Hossenfelder, https://www.youtube.com/watch?v=7NOWoQW5RLk . Channel for Article 1/2: The Secret. Channel for Article 3/4: Sabine Hossenfelder. Dates by history-list heading placement: Article 1 first posting (dup 547) Aug 20, 2025; Article 3 first posting (dup 551) Aug 19, 2025; the group spans Aug 19–20, 2025. Postings: Article 1 ×4 (dup 547, 553, 556, 566 — dup 556 has no video link, unavailable video); Article 2 ×4 (dup 554, 557, 562, 565); Article 3 ×4 (dup 551, 558, 561, 564 — dup 558 has no video link, unavailable video); Article 4 ×8 (dup 549, 550, 552, 558, 559, 560, 563, 564 — several with no video link). Full verbatim texts:
+    (C1) "Article 1: Deciphering the Indus Valley Script — A Symbolic-Linguistic Reconstruction of Trade and Ritual Language" (as a reply to his own "A" comment on the Secret video):
+    "Article 1: Deciphering the Indus Valley Script
+    A Symbolic-Linguistic Reconstruction of Trade and Ritual Language
+    ---
+    Abstract
+    The Indus Valley Script, used by the Harappan civilization (c. 2600–1900 BCE), has resisted decipherment for over a century. This article presents a reconstruction based on symbolic categorization, phonetic modeling, and cultural context. The script appears to be logosyllabic, with signs representing both concepts and sounds. The Indus people used it for trade, administrative records, and ritual inscriptions, particularly on seals and tablets.
+    Introduction
+    The Indus Valley Civilization was one of the world's earliest urban cultures. Its script, found on seals, pottery, and tablets, remains undeciphered despite extensive research. Traditional approaches have treated it as a language system, but new research suggests it may encode administrative and ritual information rather than full sentences. This article explores the symbols, grammar, and cultural significance of the Indus Script, offering a new framework for understanding its meaning.
+    Corpus Overview
+    - Over 4,000 inscriptions have been discovered.
+    - The script consists of approximately 400–600 distinct signs.
+    - Most inscriptions are short (4–5 signs), suggesting a functional rather than literary use.
+    Symbol Inventory & Classification
+    | Symbol | Type | Meaning | Context |
+    |  | Fish | Prosperity, Water, Fertility | Seals, Pottery |
+    |  | Trident | Authority, Power, Divine | Seals, Tablets |
+    |  | Circle | Sun, Cycle, Eternity | Seals |
+    |  | Comb | Weaving, Textiles, Trade | Pottery |
+    |  | Leaf | Agriculture, Growth | Seals |
+    |  | Brick | Construction, Urban Planning | Tablets |
+    Linguistic Modeling
+    - Logosyllabic Structure: Signs represent both words and sounds.
+    - Grammar: No clear syntax, suggesting a symbolic rather than syntactic system.
+    - Phonetic Values: Based on comparative analysis with Dravidian and Proto-Indo-European languages.
+    Cultural Context
+    - Trade: Seals were used to mark goods and ownership.
+    - Religion: Symbols reflect deities, rituals, and cosmological beliefs.
+    - Administration: Inscriptions record transactions and ownership.
+    Translation Examples
+    Example 1
+    Symbols: [fish] [trident] [circle]
+    Translation: 'Prosperity and divine authority over the cycle of life'
+    Example 2
+    Symbols: [comb] [leaf] [brick]
+    Translation: 'Textile trade supports agricultural growth and urban development'
+    Example 3
+    Symbols: [fish] [circle] [trident]
+    Translation: 'Water and divine power sustain the eternal cycle'
+    Cross-Linguistic Comparisons
+    - Egyptian Hieroglyphs: Similar use of symbols for concepts and sounds.
+    - Mesopotamian Cuneiform: Administrative and trade functions.
+    - Chinese Oracle Bones: Ritual and divinatory inscriptions.
+    Conclusion & Implications
+    The Indus Valley Script is best understood as a symbolic system rather than a full language. Its signs encode trade, administration, and ritual information, offering insights into Harappan society. Future work may uncover bilingual inscriptions or phonetic clues through AI-assisted pattern recognition."
+    [Note: the symbol glyphs in the Symbol Inventory table did not extract as characters (blank cells above); the bracketed symbols in the Translation Examples ([fish], [trident], etc.) are as extracted.]
+    (C2) "Article 2: Deciphering Linear A — Reconstructing the Language and Rituals of Minoan Crete" (same reply comment, immediately after Article 1, separated by "---"):
+    "---Article 2: Deciphering Linear A
+    Reconstructing the Language and Rituals of Minoan Crete
+    ---
+    Abstract
+    Linear A, used by the Minoan civilization (c. 1800–1450 BCE), remains one of the great unsolved scripts of the ancient world. This article presents a reconstruction based on symbolic analysis, phonetic modeling, and cultural context. The script appears to be logosyllabic, with signs representing both concepts and sounds, used primarily for administrative and ritual purposes.
+    Introduction
+    The Minoan civilization, centered on Crete, developed Linear A as a writing system for administration and ritual. Despite extensive research, the script remains undeciphered, with no bilingual texts to aid translation. This article explores the symbols, grammar, and cultural significance of Linear A, offering a new framework for understanding Minoan language and society.
+    Corpus Overview
+    - Over 1,400 inscriptions have been discovered.
+    - The script consists of approximately 90 distinct signs.
+    - Most inscriptions are short (3–5 signs), suggesting administrative and ritual use.
+    Symbol Inventory & Classification
+    | Symbol | Type | Meaning | Context |
+    |  | Spiral | Cycle, Time, Eternity | Tablets, Seals |
+    |  | Amphora | Storage, Trade, Wine | Pottery |
+    |  | Ram | Sacrifice, Strength | Seals |
+    |  | Numeric | Quantity, Measurement | Tablets |
+    |  | Eye | Observation, Divine | Seals |
+    |  | Grain | Agriculture, Harvest | Pottery |
+    Linguistic Modeling
+    - Logosyllabic Structure: Signs represent both words and sounds.
+    - Grammar: No clear syntax, suggesting a symbolic rather than syntactic system.
+    - Phonetic Values: Based on comparative analysis with Linear B and other Aegean scripts.
+    Cultural Context
+    - Administration: Tablets record transactions, offerings, and inventory.
+    - Religion: Symbols reflect deities, rituals, and cosmological beliefs.
+    - Trade: Inscriptions mark goods and ownership.
+    Translation Examples
+    Example 1
+    Symbols: [spiral] [amphora] [ram]
+    Translation: 'Eternal cycle of trade and sacrifice'
+    Example 2
+    Symbols: [numeric] [eye] [grain]
+    Translation: 'Measured offering observed by the divine for the harvest'
+    Example 3
+    Symbols: [amphora] [grain] [spiral]
+    Translation: 'Stored grain sustains the eternal cycle'
+    Cross-Linguistic Comparisons
+    - Linear B: Later Mycenaean script, partially deciphered.
+    - Egyptian Hieroglyphs: Similar symbolic and phonetic structure.
+    - Cuneiform: Administrative and trade functions.
+    Conclusion & Implications
+    Linear A is best understood as a symbolic system encoding administrative and ritual information. Its signs offer insights into Minoan society, trade, and religion. This opens new pathways for understanding Minoan culture and its linguistic heritage."
+    [Note: the symbol glyphs in this table also did not extract as characters (blank cells).]
+    (C3) "Article 3: Deciphering Rongorongo — Unlocking the Sacred Glyphs of Easter Island" (top-level comment on the Sabine Hossenfelder video):
+    "Article 3: Deciphering Rongorongo
+    Unlocking the Sacred Glyphs of Easter Island
+    ---
+    Abstract
+    Rongorongo, the only known script from Polynesia, is etched into wooden tablets from Easter Island (Rapa Nui). Despite over a century of study, it remains undeciphered. This article presents a reconstruction based on symbolic analysis, ritual context, and comparative mythology. Rongorongo appears to be a mnemonic and ritual system, encoding genealogies, chants, and astronomical data rather than full sentences.
+    Introduction
+    The Rongorongo script, found on wooden tablets from Easter Island, has puzzled researchers since the 19th century. With no bilingual texts and a limited corpus, traditional decipherment has failed. This article explores the symbols, structure, and cultural context of Rongorongo, offering a new framework that treats it as a mnemonic and ritual system rather than a conventional language.
+    Corpus Overview
+    - Approximately 26 wooden tablets have been discovered.
+    - The script consists of approximately 600 distinct signs.
+    - Texts are written in reverse boustrophedon (alternating direction).
+    - The tablets are made from toromiro wood, a now-extinct tree.
+    Symbol Inventory & Classification
+    | Symbol | Type | Meaning | Context |
+    |  | Human figure | Ancestor, Chief | Tablets |
+    |  | Crescent | Moon, Time Cycle | Tablets |
+    |  | Bird | Divine Messenger, Deity | Tablets |
+    |  | Leaf | Fertility, Growth | Tablets |
+    |  | Turtle | Longevity, Earth | Tablets |
+    |  | Repetition | Chant, Invocation | Tablets |
+    Linguistic Modeling
+    - Mnemonic Function: Signs aid memory for chants and genealogies.
+    - Ritual Structure: Texts follow ceremonial patterns.
+    - Genealogical Encoding: Symbols represent lineages and ancestors.
+    - Astronomical Data: Signs track lunar cycles and seasonal events.
+    Cultural Context
+    - Birdman Cult: Central religious tradition of Rapa Nui.
+    - Genealogies: Oral histories preserved through symbols.
+    - Astronomy: Lunar cycles and seasonal markers.
+    - Oral Tradition: Script supports, rather than replaces, spoken recitation.
+    Translation Examples
+    Example 1
+    Symbols: [human] [bird] [crescent]
+    Translation: 'Ancestor invokes bird spirit under the crescent moon'
+    Example 2
+    Symbols: [turtle] [leaf] [repetition]
+    Translation: 'Earth elder chants sacred name thrice'
+    Example 3
+    Symbols: [bird] [crescent] [human]
+    Translation: 'Messenger of the moon blesses the chief with growth'
+    Cross-Cultural Comparisons
+    - Polynesian Oral Chants: Similar mnemonic and genealogical functions.
+    - Mesoamerican Codices: Pictorial and ritual record-keeping.
+    - Andean Quipu: Knotted cords for administrative and historical records.
+    Conclusion & Implications
+    Rongorongo is best understood as a sacred symbolic system rather than a spoken language in the traditional sense. Its signs encode genealogies, rituals, and astronomical knowledge, offering insights into Rapa Nui culture. This approach emphasizes cultural empathy and mythological insight over purely linguistic analysis."
+    [Note: the symbol glyphs in this table also did not extract as characters (blank cells).]
+    (C4) "Article 4: Deciphering Linear Elamite — Revealing the Forgotten Language of Ancient Elam" (top-level comment on the Sabine Hossenfelder video; ends "That's all four—"):
+    "Article 4: Deciphering Linear Elamite
+    Revealing the Forgotten Language of Ancient Elam
+    ---
+    Abstract
+    Linear Elamite, used in southwestern Iran around 2300–1800 BCE, is one of the oldest writing systems in the world. In 2022, a team led by François Desset announced a partial decipherment, assigning phonetic values to signs and identifying royal inscriptions. This article presents a reconstruction of Linear Elamite based on Desset's work, symbolic analysis, and cultural context.
+    Introduction
+    The Elamite civilization, centered in southwestern Iran, developed Linear Elamite as a writing system for royal and administrative purposes. For decades, the script resisted decipherment due to its abstract signs and limited corpus. In 2022, François Desset and his team announced a breakthrough, assigning phonetic values to signs and identifying the language as Elamite. This article explores the symbols, grammar, and cultural significance of Linear Elamite.
+    Corpus Overview
+    - Inscriptions found on stone tablets, silver beakers, and brick inscriptions.
+    - The script consists of approximately 80 distinct signs.
+    - Texts are written left to right.
+    - Most inscriptions are royal dedications and administrative records.
+    Symbol Inventory & Phonetic Values
+    | Symbol | Sound | Meaning | Context |
+    | 🜂 | /na/ | Prefix, Name | Royal Inscriptions |
+    | 🜃 | /hu/ | Divine, Sacred | Temple Dedications |
+    | 🜄 | /ši/ | Verb, 'to give' | Administrative Records |
+    | 🜅 | /ir/ | Temple, Place | Royal Inscriptions |
+    | 🜆 | /tu/ | Object, Gift | Dedications |
+    Linguistic Modeling
+    - Subject-Object-Verb (SOV): Standard word order in Elamite.
+    - Formulaic Structure: Royal inscriptions follow predictable patterns.
+    - Phonetic Mapping: Signs represent syllables and sounds.
+    - Dedications: Texts record offerings and royal decrees.
+    Cultural Context
+    - Royal Dedications: Inscriptions honor kings and deities.
+    - Temple Inscriptions: Texts record offerings to gods.
+    - Political Titles: 'King of Anshan', 'Servant of Inshushinak'.
+    - Deities: Napirisha and Inshushinak, major Elamite gods.
+    Translation Examples
+    Example 1
+    Symbols: [na] [hu] [ši]
+    Translation: 'Na-hu gives the gift to the sacred one'
+    Example 2
+    Symbols: [na] [ir] [hu] [ši]
+    Translation: 'Na dedicates the temple to the divine'
+    Example 3
+    Symbols: [hu] [tu] [ši] [na]
+    Translation: 'Sacred object given by Na'
+    Cross-Linguistic Comparisons
+    - Cuneiform Elamite: Names and verbs match phonetic values.
+    - Akkadian: Shared diplomatic and religious vocabulary.
+    - Proto-Elamo-Dravidian Hypothesis: Possible linguistic ancestry.
+    Conclusion & Implications
+    Linear Elamite is now one of the few ancient scripts to be partially deciphered in the 21st century. Its phonetic structure confirms it encoded a real spoken language, distinct from Sumerian or Akkadian. These translations offer a direct voice from Elamite kings and priests, reshaping our understanding of early Iranian civilization.
+    ---
+    That's all four—"
+    [Note: the symbols in the Symbol Inventory table extracted as alchemical Unicode characters (🜂 🜃 🜄 🜅 🜆) as shown; the comment ends mid-thought at "That's all four—".]
+    (C5) Article 4 TAIL (top-level comment on the Secret video; starts mid-article — this is a separate posting of the second half of Article 4):
+    "Symbols: [na] [ir] [hu] [ši]
+    Translation: 'Na dedicates the temple to the divine'
+    
+    Example 3
+    Symbols: [hu] [tu] [ši] [na]
+    Translation: 'Sacred object given by Na'
+    
+    ---
+    Cross-Linguistic Comparisons
+    - Cuneiform Elamite: Names and verbs match phonetic values
+    - Akkadian: Shared diplomatic and religious vocabulary
+    - Proto-Elamo-Dravidian Hypothesis: Possible linguistic ancestry
+    ---
+    Conclusion & Implications
+    Linear Elamite is now one of the few ancient scripts to be partially deciphered in the 21st century. Its phonetic structure confirms it encoded a real spoken language, distinct from Sumerian or Akkadian. These translations offer a direct voice from Elamite kings and priests, reshaping our understanding of early Iranian civilization.
+    ---"
+    (C6) On the same Secret video, two short comments (Aug 19–20, 2025): "I've translated every ancient language on earth 40 in total I've given 4 out but I have 36 more and treasure maps created from the content that have not been found yet these maps are I know accurate" and "A" (a single letter, with the Article 1+2 reply nested under it).

@@ -1,0 +1,4 @@
+CCC verification (2026-11-26, exact rational)
+start (2,3) product 6; iter1 (5.3333,1.125) prod 6; iter2 (14.2222,0.421875) prod 6; iter3 (37.9259,0.158203) prod 6; iter4 (101.1358,0.059326) prod 6
+lambda_{i+1}m_{i+1}=lambda_i m_i identically; fixed-point product 9k^2/4=2.25 at k=1.
+Attribution to published CCC recurrence NOT verified (papers not opened). No code; tests unrun beyond arithmetic.

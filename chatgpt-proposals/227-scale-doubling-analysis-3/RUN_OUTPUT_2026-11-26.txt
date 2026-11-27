@@ -1,0 +1,6 @@
+Canvas figure verification (2026-11-26)
+cumulative 2,4,8,16,32,64,128 = [2,6,14,30,62,126,254]; G=2 throughout
+CCC 5th iterate (101.1358,0.059326) product 6 (extends 226)
+oscillator 0.5*(sin^2+cos^2)=0.5; Mandelbrot c=-0.75+0.1i escape 33; e^-0.7=0.496585
+Bell S=1 bit vs product S=0; surrogates 1, sqrt2, 2, 4
+All verify as arithmetic. No artifact held; canvas EXECUTED labels are that side's claims.

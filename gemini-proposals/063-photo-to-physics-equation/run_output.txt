@@ -1,0 +1,5 @@
+Source: /home/hatch/workspace/copilot-chats/gemini-capture/captured/063-translating-photo-to-physics-equation.md
+Source SHA-256: 40746d893c25c41d7c9e98b460bbf85afa45e9059eb4e84966c1e8a2bf4a14ae
+RECEIPT_VERBATIM.md byte-identical to source: True
+Code fences (```) in source: 0
+Run attempted: none — no code present in the filed capture to run verbatim. No fixed variant created (reconstruction would be fabrication).

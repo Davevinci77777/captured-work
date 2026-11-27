@@ -1,0 +1,5 @@
+Source: /home/hatch/workspace/copilot-chats/gemini-capture/captured/075-geometry-of-coset-spaces-and-gauge-theory.md
+Source SHA-256: 3ee2b0e409d09ad30595a3241729b29487b0b01a60b2f656f7d227bcb092395e
+RECEIPT_VERBATIM.md byte-identical to source: True
+Code fences (```) in source: 0
+Run attempted: none — no code present in the filed capture to run verbatim. No fixed variant created (reconstruction would be fabrication).

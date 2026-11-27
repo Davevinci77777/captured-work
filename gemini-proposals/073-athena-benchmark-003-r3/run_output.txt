@@ -1,0 +1,5 @@
+Source: /home/hatch/workspace/copilot-chats/gemini-capture/captured/073-project-athena-benchmark-003-r3.md
+Source SHA-256: c5d107ef26a058a1a2ca9be30953d9ed42feb7e49db54feacb1605f1af65ce00
+RECEIPT_VERBATIM.md byte-identical to source: True
+Code fences (```) in source: 0
+Run attempted: none — no code present in the filed capture to run verbatim. No fixed variant created (reconstruction would be fabrication).

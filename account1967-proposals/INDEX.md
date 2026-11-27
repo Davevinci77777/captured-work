@@ -1,0 +1,20 @@
+# Account-1967 Proposals — Group C20 Index (2026-11-26)
+
+Worked from `~/workspace/copilot-chats/THEORY_INVENTORY_2026-11-26.md` group C20. Every filed conversation below was read in full from `~/workspace/copilot-chats/1967-account/captured/`. Originals unmodified. Staging only — nothing published. No code was run in this pass: the only code in the group (2026-05-25 Selene snippet) already exists on disk in the Selene record (A12) and was not duplicated or re-run as new work; all other conversations hold no verbatim code (0 code fences; digest-level pastes only).
+
+| Conversation (source file) | Grade | Staging |
+|---|---|---|
+| 2026-05-09 FRBs and Vanishing Stars Theory (`2026-05-09_frbs-and-vanishing-stars-theory_PARTIAL.md`) | FAILED / DOES NOT SURVIVE (standing 2026-10-27 corrections carried; ETDA mechanism NOT established; 48-month M31 prediction stated, untested here) | `2026-05-09-frbs-vanishing-stars/` |
+| 2026-05-25 Quantum Antigravity Project Overview (`2026-05-25_quantum-antigravity-project-overview_PARTIAL.md`) | Repo claim FAILS (404); code already graded under A12 (as-pasted broken, repaired runs, no resonance bands); remainder discussion-only. Pairs with Selene record — not duplicated. | `2026-05-25-quantum-antigravity/` |
+| 2026-10-08 Frequency Wavelength 0.5 in Tokyo (`2026-10-08_frequency-wavelength-0-5-in-tokyo_PARTIAL.md`) | Discussion-only; Tokyo 0.5 NOT established (no definition/dataset in chat; dataset never recovered, gap 11). Kept separate from δ_res = 0.5 and ECEP f = 0.5 — 0.5s not merged. | `2026-10-08-tokyo-0p5/` |
+| 2026-04-29 Unified Theory of Everything (`2026-04-29_unified-theory-of-everything_DIGEST.md`) | Digest-only, NOT RUNNABLE AS HELD; pairs with long TOE monograph (A2) — only distinct items extracted; Master Equation form as digested is superseded by B2 correction; DLE-1 and Dimensional Interface Stack NOT established. | `2026-04-29-unified-toe/` |
+| 2026-04-26 Simulation Engine Progress (`2026-04-26_simulation-engine-progress_DIGEST.md`) | Pairs with UltraEngine kernel, already RUN as inventory B5 (kernel ~1M pts/s, outputs finite; RCS 12–24 qubits timed). This capture is digest-level; its two code pastes were not expanded, so no new verbatim code exists here to run. No new grade. | index-only (no subdirectory — nothing distinct to stage beyond B5) |
+| 2026-10-01 Collaborative Simulator and Engine Development (`2026-10-01_collaborative-simulator-and-engine-development_PARTIAL.md`) | Benchmark figures NOT established (retracted in-chat as symbolic simulation); engine scaffold digest-only; NS span audit-only, NS UNSOLVED unchanged. | `2026-10-01-collaborative-simulator/` |
+| 2026-04-19 Deciphering Ancient Scripts (`2026-04-19_deciphering-ancient-scripts.md`) | COMPLETE capture (16 messages) but content does not match the title: the conversation is entirely a memory/"codex"/update exchange ("You bieved me before you update" … "REMEMBER WE TALK OK"); it contains no script decipherment, no theory claims, no equations, no code. Nominal pairing with C11 ancient-languages material noted; no C11 content present to extract. | index-only (no extractable theory/code material) |
+| 2026-05-22 Virtualizing Consumer Electronics Devices (`2026-05-22_virtualizing-consumer-electronics-devices.md`) | COMPLETE 2-message Q&A: David asks how to virtualize a consumer device (Samsung phone example); Copilot gives a generic methods comparison (port-forward, USB-over-IP, passthrough, QEMU/Unicorn emulation, vendor SDKs) with warranty/legal notes. No David-originated theory, equations, or code; nothing to run. | index-only (generic how-to, no proposal material) |
+
+## Notes
+- Pairings honored: Selene files not duplicated (2026-05-25); monograph not duplicated (2026-04-29); UltraEngine not duplicated (2026-04-26); ancient-languages pairing noted with title/content mismatch (2026-04-19).
+- Tokyo 0.5 held separate from δ_res = 0.5 and ECEP f = 0.5 throughout.
+- FAILs stayed FAILs; no parameters tuned; no reconstructions from digests.
+- Each subdirectory's `MANIFEST_SHA256.txt` covers all files in that subdirectory except the manifest itself, generated last.

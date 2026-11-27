@@ -1,0 +1,5 @@
+=== check_202_arithmetic.py run 2026-11-26 ===
+H* = 2.3496e-18 s^-1  (capture: 2.349e-18)
+12 H*^2 = 6.6245e-35 s^-2  (capture: 6.62e-35)
+73.0 = 67.4 + 5.6 -> 73.0 (arithmetic trivial; the +5.6 has no derivation in the recovered record — capture's finding)
+exit=0

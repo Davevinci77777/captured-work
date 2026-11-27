@@ -1,0 +1,1 @@
+No new code run from 196. File A (Sovereign Node server.js) already preserved/executed 2026-09-29 from ~/workspace/code-archaeology/server.recovered-original.js; attachment byte-identity not claimed. Designs unbuilt. Nothing run in this pass.

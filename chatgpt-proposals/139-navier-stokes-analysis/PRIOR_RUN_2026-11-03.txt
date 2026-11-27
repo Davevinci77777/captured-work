@@ -1,0 +1,33 @@
+H(t) table (code formula):
+  t=0.100  rho_DM=0.9960  rho_DE=0.1060  H=68.0491
+  t=1.325  rho_DM=0.9484  rho_DE=0.1764  H=68.5347
+  t=2.550  rho_DM=0.9030  rho_DE=0.2419  H=69.0338
+  t=3.775  rho_DM=0.8598  rho_DE=0.3027  H=69.5473
+  t=5.000  rho_DM=0.8187  rho_DE=0.3592  H=70.0761
+
+Eruption bound check (max possible leak*(1-harmony) vs M_crit=1.8):
+  t=0.100  max|z|=1.0016  bound=0.6190  < 1.8 -> eruptions impossible
+  t=1.325  max|z|=0.9646  bound=0.5962  < 1.8 -> eruptions impossible
+  t=2.550  max|z|=0.9349  bound=0.5778  < 1.8 -> eruptions impossible
+  t=3.775  max|z|=0.9116  bound=0.5634  < 1.8 -> eruptions impossible
+  t=5.000  max|z|=0.8941  bound=0.5526  < 1.8 -> eruptions impossible
+
+Reduced run of captured code (total_dimensions=200000, chunk_size=50000):
+=========================================================================================================
+        RESONANT VESSEL SYSTEM ENGINE v4.0 — DYNAMIC VARIATIONAL VECTOR CONFIGURATION
+=========================================================================================================
+Lattice Run Space : 200,000 Qudits
+Initialization    : Dynamic H(t) Vector Engine (Passing Old Static 72.5 / 73.0 Boundaries)
+---------------------------------------------------------------------------------------------------------
+Cycle | DM Density | DE Density | Computed H(t)    | Eruptions Intercepted  | Compute Speed
+---------------------------------------------------------------------------------------------------------
+#1    | 0.9960     | 0.1060     | 68.0491     km/s/Mpc | 0                      | 9.8 M states/s
+#2    | 0.9484     | 0.1764     | 68.5347     km/s/Mpc | 0                      | 8.6 M states/s
+#3    | 0.9030     | 0.2419     | 69.0338     km/s/Mpc | 0                      | 6.5 M states/s
+#4    | 0.8598     | 0.3027     | 69.5473     km/s/Mpc | 0                      | 9.6 M states/s
+#5    | 0.8187     | 0.3592     | 70.0761     km/s/Mpc | 0                      | 10.7 M states/s
+---------------------------------------------------------------------------------------------------------
+Dynamic Variable Calibration Sealed Successfully.
+Total Unified Field Restorations: 0 Active Intercepts.
+=========================================================================================================
+

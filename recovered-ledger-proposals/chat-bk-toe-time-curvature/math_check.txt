@@ -1,0 +1,9 @@
+BK: QG - (-2T) = exp(-t)
+BK: QG - T' = 0
+AW: f=0.5 Hz  E=hf=3.3130e-34 J
+AW: f=1.0 Hz  E=hf=6.6261e-34 J
+AW: f=1.5 Hz  E=hf=9.9391e-34 J
+AW: f=2.0 Hz  E=hf=1.3252e-33 J
+AW ledger h: 6.626e-34*0.5 = 3.313e-34
+AJ: radius 38, velocity 0.76, scalar 0.73, containment 57 (units/definitions not in ledger digest)
+BO: 1:53 = 113s; 5:00 = 300s; ratio = 0.37666666666666665

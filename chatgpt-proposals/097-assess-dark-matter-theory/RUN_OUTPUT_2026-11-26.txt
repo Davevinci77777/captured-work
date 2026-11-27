@@ -1,0 +1,6 @@
+Arithmetic verification (2026-11-26 staging pass; capture-stated inputs only)
+m_KK at R=1.0 um: 0.1973 eV (capture 0.197)
+m_KK at R=3.3 um: 0.0598 eV (capture 0.060)
+lambda_R = hbar*c/m_R (m_R=3.07e-33 eV) = 6.428e+25 m = 6.794e+09 ly (capture ~6.4e25 m, ~6.8e9 ly)
+M5 at R=1um (reduced Planck mass) = 5.710e+08 GeV (capture ~5.7e8 GeV)
+All reproduce. No code in conversation; nothing else run.

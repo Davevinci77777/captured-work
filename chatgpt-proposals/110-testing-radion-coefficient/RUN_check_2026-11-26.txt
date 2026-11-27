@@ -1,0 +1,13 @@
+=== check_110_arithmetic.py run 2026-11-26 ===
+sum      = 18  (capture: 18)
+sum sq   = 126  (capture: 126)
+sum cube = 972  (capture: 972)
+1/12 = 0.08333333333333333
+  18/126 = 0.142857
+  18/972 = 0.018519
+  126/18 = 7.000000
+  126/972 = 0.129630
+  972/18 = 54.000000
+  972/126 = 7.714286
+None equals 1/12 = 0.083333; 1/(3*4) requires an imported 4 — capture's FIRST TEST FAIL stands.
+exit=0

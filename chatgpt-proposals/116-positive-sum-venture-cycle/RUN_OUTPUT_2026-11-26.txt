@@ -1,0 +1,12 @@
+$ python3 ~/workspace/copilot-chats/chatgpt-capture/code/ifg_solver_116.py
+(exit code 0)
+
+--- stdout ---
+Computed IFG Distance Matrix D_I:
+[[0.  1.  2.  1.5]
+ [inf 0.  inf 0.5]
+ [1.5 2.5 0.  1. ]
+ [inf inf inf 0. ]]
+
+--- stderr ---
+

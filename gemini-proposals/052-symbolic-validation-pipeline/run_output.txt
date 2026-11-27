@@ -1,0 +1,5 @@
+Source: /home/hatch/workspace/copilot-chats/gemini-capture/captured/052-symbolic-validation-pipeline-architecture.md
+Source SHA-256: e41086ac1ffdad544e6725f0077e62b2e8d458bea253f58ca0894bfb7b174186
+RECEIPT_VERBATIM.md byte-identical to source: True
+Code fences (```) in source: 0
+Run attempted: none — no code present in the filed capture to run verbatim. No fixed variant created (reconstruction would be fabrication).

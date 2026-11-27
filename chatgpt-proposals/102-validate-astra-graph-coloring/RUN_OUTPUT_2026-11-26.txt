@@ -1,0 +1,1 @@
+No code in conversation 102. T007 execution is in-conversation reported only (no artifact held); T008 and SHELL-Q1 are designs. Nothing run in this staging pass; no fixed variant created (nothing to fix).

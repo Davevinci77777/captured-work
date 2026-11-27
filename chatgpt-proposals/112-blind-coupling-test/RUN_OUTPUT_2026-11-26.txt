@@ -1,0 +1,1 @@
+Discussion-only. (3/9)*(1/4)=1/12 exact by inspection. No code; decisive blind+null test unexecuted in held record. Nothing run in this pass.

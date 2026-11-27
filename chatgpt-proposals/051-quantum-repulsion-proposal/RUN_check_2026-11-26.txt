@@ -1,0 +1,8 @@
+=== check_051_arithmetic.py run 2026-11-26 ===
+beta=0.5003 alpha=0.24985000000000002
+delta_ef = -7.978439 delta_B   (capture: approx -1.060e4 delta_B)
+delta_ef / delta_A = -0.7978   (capture: approx -1.060e3)
+weak value <Pi_A>_W = -1.00   (capture: approx -1177.76)
+|alpha|^2*dA+|beta|^2*dB (alpha,beta as given) = 0.87455  (capture: 5.49618)
+052 params: |alpha|^2=0.499575646 |beta|^2=0.500424354 <delta>=5.496180813
+exit=0

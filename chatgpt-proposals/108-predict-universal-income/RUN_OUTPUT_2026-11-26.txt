@@ -1,0 +1,5 @@
+Inspection / arithmetic verification (2026-11-26)
+0.5/72.5 = 0.0068965517 ; 1/145 = 0.0068965517 ; equal: True
+Bounce: at H=0 both H^2 and H*Fdot terms vanish leaving rho_total=0 necessary — strictly positive densities cannot meet it (FAIL sound for minimal flat-FLRW as stated).
+RS relation M_Pl^2=(M5^3/k)(1-e^{-2kL}) is standard RS1 (y-integral of e^{-2k|y|} over [-L,L]).
+No code in conversation; nothing else run.

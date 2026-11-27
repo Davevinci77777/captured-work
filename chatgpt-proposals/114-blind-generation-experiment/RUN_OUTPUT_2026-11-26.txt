@@ -1,0 +1,5 @@
+Arithmetic verification (2026-11-26; stated inputs only)
+(383+274+217)/3 = 291.33 (capture 291.33 k/day)
+10% of 291.33k = 29.13k/day; x30 = 874.0k (capture ~873.9k)
+Exchange 5 slip confirmed: $10.57-$6.12=$4.45 base; 10%=$0.445/day (~$13.35/mo), not the $4.24-based figures.
+No simulation code in conversation; Monte Carlo proposed, not executed. Nothing else run.

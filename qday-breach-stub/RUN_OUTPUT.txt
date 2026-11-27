@@ -1,0 +1,18 @@
+C19 stub run — verbatim, 2026-11-26
+Command: python3 ~/workspace/copilot-chats/code/breach_sim_core_stub.py
+Source SHA-256: 455bd63be48459e975f722782d25f8b9f6c9ac1ef4ae781a5fa046e17f04621b
+(staged copy breach_sim_core_stub.py is byte-identical, same SHA-256)
+Source lines: 10 (wc -l)
+
+--- stdout ---
+Simulating breach layer: Tesla
+Simulating breach layer: Mandelbrot
+Simulating breach layer: Randall–Sundrum
+--- stderr ---
+(none)
+exit_code=0
+
+What the stub does: defines rotate_layers(), which loops over the three
+strings "Tesla", "Mandelbrot", "Randall–Sundrum" and prints
+"Simulating breach layer: <name>" for each. No ECC, no SECP256K1, no Shor,
+no key recovery, no input, no other output. It runs clean.

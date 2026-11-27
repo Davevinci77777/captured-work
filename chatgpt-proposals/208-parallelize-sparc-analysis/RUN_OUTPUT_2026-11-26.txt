@@ -1,0 +1,1 @@
+No code/data in capture 208 to run verbatim. Full-SPARC fit BLOCKED on that side (no implementation found; download failed). Nothing run here; pilots (B8) are separate artifacts, not re-run as part of this conversation.

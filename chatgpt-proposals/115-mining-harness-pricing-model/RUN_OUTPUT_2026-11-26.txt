@@ -1,0 +1,6 @@
+Arithmetic verification (2026-11-26; stated inputs only)
+450 BTC/day x $78,300 = $35,235,000 (capture $35.235M)
+Foundry fee: 25.8% x 35.235M x 2% = $181,813/day (capture ~$182k)
+115 Ex1: 10.53-6.12=4.41; +10%/+10% -> 4.85 (capture 4.41 / 4.85)
+"$0.??" cell preserved as displayed (value determined by column definition but not filled in here, per capture discipline).
+No code; nothing else run.

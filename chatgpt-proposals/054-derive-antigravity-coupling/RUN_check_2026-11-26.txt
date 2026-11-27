@@ -1,0 +1,8 @@
+=== check_054_arithmetic.py run 2026-11-26 ===
+f=0.5 Hz  m=3.68625e-51 kg  r_s=9.5427e+07 m  (95.4269 x10^6 m)
+f=1.5 Hz  m=1.10587e-50 kg  r_s=3.1809e+07 m  (31.8090 x10^6 m)
+f=2.0 Hz  m=1.47450e-50 kg  r_s=2.3857e+07 m  (23.8567 x10^6 m)
+capture: 3.68625e-51 / 1.10587e-50 / 1.47450e-50 kg; 95.42 / 31.81 / 23.85 x10^6 m
+F_Phi = b**2*m1*m2*(-m0*r - 1)*exp(-m0*r)/(4*pi*M**2*r**2)
+F_Phi sign: negative (attractive) for all positive params since b^2>=0 — Gate 3 FAIL for repulsion stands.
+exit=0

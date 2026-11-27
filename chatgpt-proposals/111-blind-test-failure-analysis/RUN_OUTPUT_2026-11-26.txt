@@ -1,0 +1,1 @@
+Discussion-only conversation. No code present; nothing run in this staging pass. 109's algebra verification lives with 109's artifacts (run_109_output_2026-11-03.txt), not duplicated here.

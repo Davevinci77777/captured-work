@@ -1,0 +1,6 @@
+Standard-math verification (2026-11-26)
+0/12 = 0.0
+geometric 1+1/2+... 60 terms = 2.0
+lim x->0+ 1/x = +inf, x->0- = -inf (standard; sympy-checked in capture 2026-11-09)
+inf/12 = inf under extended-real convention.
+No code; philosophical layer filed as David's framework.

@@ -1,0 +1,12 @@
+primitive points in disk K=4 (sign-distinct): 32  (Exchange 1 formula 4*sum phi(1..4) = 24)
+strict first quadrant (p>0,q>0): 7  incl. axes: 9  (Exchange 3 claims first-quadrant N=6 = sum phi(1..4), the Farey count)
+K=4: angularly adjacent primitive pairs with determinant != 1: 0
+K=5: angularly adjacent primitive pairs with determinant != 1: 0
+K=8: angularly adjacent primitive pairs with determinant != 1: 0
+K=12: angularly adjacent primitive pairs with determinant != 1: 0
+K=20: angularly adjacent primitive pairs with determinant != 1: 0
+K=40: angularly adjacent primitive pairs with determinant != 1: 0
+delta_4: computed 0.03442824465052219  claimed 0.03442841
+primitive_only=True: D_phys=1.52461008 E_phys=1.939520e-03  (claimed D=1.53093124, E=8.688215e-04; claimed D-E=1.53006242 vs continuum refs: exact (1,m) 1.52557050, rounded endpoint 1.52267056)
+primitive_only=False: D_phys=1.52461008 E_phys=1.939520e-03  (claimed D=1.53093124, E=8.688215e-04; claimed D-E=1.53006242 vs continuum refs: exact (1,m) 1.52557050, rounded endpoint 1.52267056)
+normalizations of claimed E: E/(h*d)= 2.0188478062158546  E/(h*d^2)= 58.63900790701211  E/(h*d)^2= 4691.120632560968  -- none equals the claimed 4673.8912

@@ -1,0 +1,12 @@
+$ python3 ~/workspace/copilot-chats/chatgpt-capture/code/r1_001_correction_check_101.py
+(exit code 0)
+
+--- stdout ---
+edge count (this side): 324
+K18 on 10..27: False | missing pairs: 3 [(10, 27), (12, 27), (14, 27)]
+101's 18-coloring proper on displayed graph: True | monochromatic edges: 0 []
+17-colorable: True | DSATUR nodes: 29
+found 17-coloring proper: True | coloring: [8, 11, 9, 6, 7, 14, 10, 12, 13, 16, 4, 7, 5, 6, 8, 15, 0, 9, 1, 14, 2, 3, 10, 11, 12, 13, 16, 4]
+
+--- stderr ---
+

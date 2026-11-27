@@ -1,0 +1,7 @@
+stability (60, 60) finite: True min: 0.00021882309693553332 max: 1.0
+transition (60, 60) finite: True min: 0.0006122331184302832 max: 1.0
+resonance (60, 60) finite: True min: 0.0006122331184302832 max: 4.141592653589793
+divergence (60, 60) finite: True min: 0.0006122331184302832 max: 2.5
+phase_locked (60, 60) finite: True min: 0.0 max: 21.991148575128552
+flow_field (60, 60) finite: True min: -21.27465915023697 max: 0.2798064108498176
+stability in [0,1]: True

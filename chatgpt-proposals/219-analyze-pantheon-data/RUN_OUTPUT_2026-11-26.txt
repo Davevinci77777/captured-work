@@ -1,0 +1,1 @@
+No data files held in capture 219. Only Test A (shape) executed in-conversation; Tests B-E + fit NOT EXECUTED there or here. Nothing run in this pass.

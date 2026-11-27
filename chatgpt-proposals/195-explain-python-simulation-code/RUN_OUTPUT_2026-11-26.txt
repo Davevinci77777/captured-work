@@ -1,0 +1,23 @@
+$ python3 ~/workspace/copilot-chats/chatgpt-capture/code/operator_fields_as_captured_195.py
+(exit code 0)
+
+--- stdout ---
+=== Operator Fields (600x600 grid) ===
+Stability S: 0.011249 -> 1.000000
+Transition T: 0.006293 -> 1.000000
+Resonance R: 1.002517 -> 1.999826
+Divergence D: 1.506293 -> 2.500000
+Phase-Lock P: 4.386491 -> 236.870234
+Combined F: -239.216455 -> -4.386491
+
+=== Numerical Derivative Checks ===
+C(t) derivative at t=5.0, lambda=1.0:
+  Approx dC/dt: 6.283144, Exact dC/dt: 6.283185, Error: 0.000041
+L(t) derivative at t=5.0, lambda=1.0:
+  Approx dL/dt: 0.000000
+Setup completed. Execution produced the static plots; not a dynamic simulation.
+
+--- stderr ---
+
+
+Note: run with MPLBACKEND=Agg (environment only, code unchanged) so matplotlib does not block headless. Ranges reproduce 2026-11-09 verbatim output exactly. In-conversation table matches 0/6 ranges — recorded as FAIL, original preserved.

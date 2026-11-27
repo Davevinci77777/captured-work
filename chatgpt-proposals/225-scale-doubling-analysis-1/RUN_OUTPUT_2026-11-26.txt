@@ -1,0 +1,7 @@
+Table verification (2026-11-26; G_n=x_{n+1}-sum_{k<=n}x_k)
+powers of two from 2: [2,2,2,2,2,2]
+r=1.5 from 2: [1,-0.5,-2.75,-6.125]
+r=3 from 2: [4,10,28,82]
+arithmetic: [2,0,-4,-10]; Fibonacci: [0,0,-1,-2,-4] (first four match capture); mixed: [3,0,0,0,0]
+start at 5: [5,5,5,5]
+All reproduce capture's PASS 001 table. No code; applications unrun.
