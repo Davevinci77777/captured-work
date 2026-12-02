@@ -1,0 +1,32 @@
+{
+ "Babylonian sexagesimal (YBC 7289)": {
+  "value": 1.41421296,
+  "abs_error": "5.994e-07",
+  "correct_digits": 6.2
+ },
+ "Egyptian unit fractions (greedy 5-term)": {
+  "value": 1.41421356,
+  "abs_error": "1.631e-11",
+  "correct_digits": 10.8
+ },
+ "Greek side-and-diagonal (99/70)": {
+  "value": 1.41428571,
+  "abs_error": "7.215e-05",
+  "correct_digits": 4.1
+ },
+ "Indian Sulba Sutra": {
+  "value": 1.41421569,
+  "abs_error": "2.124e-06",
+  "correct_digits": 5.7
+ },
+ "Chinese decimal (1.414)": {
+  "value": 1.414,
+  "abs_error": "2.136e-04",
+  "correct_digits": 3.7
+ },
+ "Maya vigesimal (1.8.5)": {
+  "value": 1.4125,
+  "abs_error": "1.714e-03",
+  "correct_digits": 2.8
+ }
+}
