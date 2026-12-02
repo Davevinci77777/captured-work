@@ -1,0 +1,110 @@
+{
+ "Babylonian": {
+  "native": "N=305470/60^3",
+  "d_decimal": 1.41421296,
+  "representation_error": "5.994e-07",
+  "native_recoverability_|d2-2|_exact": "1.695e-06",
+  "error_propagation_ratio (actual/predicted)": 1.0,
+  "relationship_preserved_natively": true,
+  "grade": "historical artifact"
+ },
+ "Egyptian": {
+  "native": "unit fractions [1, 3, 13, 253, 218201]",
+  "d_decimal": 1.41421356,
+  "representation_error": "1.631e-11",
+  "native_recoverability_|d2-2|_exact": "4.612e-11",
+  "error_propagation_ratio (actual/predicted)": 1.0,
+  "relationship_preserved_natively": true,
+  "grade": "constructed (modern greedy)"
+ },
+ "Greek": {
+  "native": "99/70",
+  "d_decimal": 1.41428571,
+  "representation_error": "7.215e-05",
+  "native_recoverability_|d2-2|_exact": "2.041e-04",
+  "error_propagation_ratio (actual/predicted)": 1.0,
+  "relationship_preserved_natively": true,
+  "grade": "historical method"
+ },
+ "Indian": {
+  "native": "1+1/3+1/12-1/408",
+  "d_decimal": 1.41421569,
+  "representation_error": "2.124e-06",
+  "native_recoverability_|d2-2|_exact": "6.007e-06",
+  "error_propagation_ratio (actual/predicted)": 1.0,
+  "relationship_preserved_natively": true,
+  "grade": "historical artifact"
+ },
+ "Chinese": {
+  "native": "1414/1000",
+  "d_decimal": 1.414,
+  "representation_error": "2.136e-04",
+  "native_recoverability_|d2-2|_exact": "6.040e-04",
+  "error_propagation_ratio (actual/predicted)": 0.9999,
+  "relationship_preserved_natively": true,
+  "grade": "illustrative rounding"
+ },
+ "Maya": {
+  "native": "digits [1,8,5] base20",
+  "d_decimal": 1.4125,
+  "representation_error": "1.714e-03",
+  "native_recoverability_|d2-2|_exact": "4.844e-03",
+  "error_propagation_ratio (actual/predicted)": 0.9994,
+  "relationship_preserved_natively": true,
+  "grade": "constructed illustration"
+ },
+ "encode_decode_roundtrips": {
+  "Babylonian": {
+   "digits": [
+    1,
+    24,
+    51,
+    10
+   ],
+   "decoded": 1.41421296,
+   "roundtrip_error_vs_true": "5.994e-07"
+  },
+  "Maya": {
+   "digits": [
+    1,
+    8,
+    6
+   ],
+   "decoded": 1.415,
+   "roundtrip_error_vs_true": "7.864e-04"
+  },
+  "Chinese": {
+   "digits": [
+    1,
+    4,
+    1,
+    4
+   ],
+   "decoded": 1.414,
+   "roundtrip_error_vs_true": "2.136e-04"
+  },
+  "Greek": {
+   "ratio": "140/99",
+   "roundtrip_error_vs_true": "7.215e-05"
+  },
+  "Egyptian": {
+   "denominators": [
+    1,
+    3,
+    13,
+    253,
+    218201
+   ],
+   "roundtrip_error_vs_true": "1.631e-11"
+  }
+ },
+ "cross_system_babylonian_maya_babylonian": {
+  "maya_intermediate": 1.415,
+  "back_in_babylonian": 1.415,
+  "roundtrip_error_vs_original_babylonian": "7.870e-04"
+ },
+ "exactness": {
+  "2_representable_exactly_in_all_six": true,
+  "d_representable_exactly_in_any": false
+ }
+}
