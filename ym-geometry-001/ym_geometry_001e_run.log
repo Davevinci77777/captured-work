@@ -1,0 +1,10 @@
+sector classes=47
+[A] beta=2.0 plaq_w=0.6755 fit={'slope_per_m2': 0.000992981854145379, 'intercept': 1.5046684137854869, 'n_points': 7}
+[A] beta=4.0 plaq_w=0.4684 fit={'slope_per_m2': 0.0007206101011751843, 'intercept': 1.2774850821426482, 'n_points': 15}
+[A] beta=6.0 plaq_w=0.3610 fit={'slope_per_m2': -0.0008404420590812906, 'intercept': 1.6816382086245723, 'n_points': 19}
+[A] beta=10.0 plaq_w=0.2621 fit={'slope_per_m2': -0.000815226775524195, 'intercept': 1.5094852591075105, 'n_points': 25}
+[B] beta=2.0 plaq_w=0.7789 fit={'slope_per_m2': 0.1294727193776555, 'intercept': 0.06584903728756002, 'n_points': 4}
+[B] beta=4.0 plaq_w=0.5648 fit={'slope_per_m2': 0.057416324062335294, 'intercept': 0.32306834245151134, 'n_points': 12}
+[B] beta=6.0 plaq_w=0.4344 fit={'slope_per_m2': 0.04428746415115806, 'intercept': 0.06868093185995797, 'n_points': 17}
+[B] beta=10.0 plaq_w=0.3031 fit={'slope_per_m2': 0.016781841241783377, 'intercept': 0.48601107468041055, 'n_points': 26}
+DONE wall=32.5s
