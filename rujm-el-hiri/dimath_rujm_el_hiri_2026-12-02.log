@@ -1,0 +1,54 @@
+=== STAGE 1: DIMENSION (scale ladder) ===
+  cairn: diameter 20 m, radius 10.0 m
+  wall1(semicircle): diameter 50 m, radius 25.0 m
+  wall2: diameter 90 m, radius 45.0 m
+  wall3: diameter 110 m, radius 55.0 m
+  wall4(outer): diameter 150 m, radius 75.0 m
+  successive ratios: [2.5, 1.8, 1.222, 1.364]
+  log-ratios: [0.916, 0.588, 0.201, 0.31]  (constant would mean geometric progression)
+  successive differences: [30, 40, 20, 40]  (constant would mean arithmetic progression)
+  all diameters multiples of 10: True (published values are rounded - weak evidence)
+  VERDICT: no geometric or arithmetic scaling law in the published diameters.
+
+=== STAGE 2: WARP ===
+  Temporal warp: solstice sunrise azimuth drifts with obliquity:
+    3500 BCE/CE eps=24.1: SS azimuth 60.90
+    3000 BCE/CE eps=24.03: SS azimuth 60.98
+    2700 BCE/CE eps=23.99: SS azimuth 61.03
+    2026 BCE/CE eps=23.44: SS azimuth 61.72
+  Spatial warp: outer wall oval 145 m EW x 155 m NS (eccentricity small); ring 3 has southern bulge.
+  Apparent-azimuth warp: refraction at 3 deg altitude = 0.23 deg; horizon altitude shifts sunrise azimuth ~1 deg.
+
+=== STAGE 3: ORDER ===
+     5.26  Hermon (computed)
+    60.98  NE gate / summer solstice sunrise (epoch)  spacing from previous: 55.72
+    90.00  equinox boulders  spacing from previous: 29.02
+   119.02  winter solstice sunrise (computed, no structure claimed)  spacing from previous: 29.02
+   151.85  SE gate (measured 151deg51min)  spacing from previous: 32.83
+   191.50  radial wall S (lit.)  spacing from previous: 39.65
+   268.50  radial wall W (lit.)  spacing from previous: 77.00
+  Note: SS->EQ spacing = EQ->WS spacing = 29.02 (symmetry identity, forced).
+
+=== STAGE 4: INVARIANT ===
+  Equinox azimuth 90.00 at every epoch (latitude-fixed).
+  Amplitude relation: SS+WS = 180 exactly (identity).
+  Azimuth ordering preserved under epoch warp (all solar azimuths drift together, none cross).
+  Declination decoding sin(dec)=cos(A)cos(phi) is epoch-independent as a relation.
+  No invariant scaling ratio found in radii (Stage 1).
+
+=== STAGE 5: 4D PROJECTION (azimuth -> declination -> calendar) ===
+     5.26 -> declination   56.72  (Hermon (computed))
+    60.98 -> declination   24.03  (NE gate / summer solstice sunrise (epoch))
+    90.00 -> declination    0.00  (equinox boulders)
+   119.02 -> declination  -24.03  (winter solstice sunrise (computed, no structure claimed))
+   151.85 -> declination  -47.75  (SE gate (measured 151deg51min))
+   191.50 -> declination  -55.35  (radial wall S (lit.))
+   268.50 -> declination   -1.26  (radial wall W (lit.))
+
+=== STAGE 6: SPECTRAL TEST ===
+  Periodicities in play: annual cycle (SS/EQ/WS triplet = one harmonic family),
+  obliquity drift (41,000 yr), precession (26,000 yr; Fomalhaut azimuth drift 146.5->147.6 over 800 yr).
+  With 7 azimuths (2 computed, 1 OCR-uncertain in lit.), a frequency spectrum is underdetermined.
+  VERDICT: annual family confirmed by construction; no additional stable periodicity established.
+
+DIMATH PASS COMPLETE — exploratory; hard rule applied: no scaling structure claimed where none appears.
