@@ -29,3 +29,9 @@ C and A errors are exactly π-error × 9 and × 20.25 — pure propagation of th
 **The discriminating prediction holds:** rational relationships transfer *exactly* in all six architectures; irrational relationships (√2 in 002, π here) transfer *approximately*, with error set entirely by the precision of the constant each system stores. The family of relationships is invariant; only the constants' written precision varies. Liu Hui's π is the most precise historical constant in this set; the Sulba circle-squaring value the least — both recorded as found, no ranking implied beyond the numbers.
 
 **Boundaries:** Maya π is constructed (no artifact); Indian π is the circle-squaring implication, not a stated constant; native multiplication procedures remain unimplemented (002 addendum stands).
+
+## Audit addendum (2026-12-02, ChatGPT cross-audit, credited)
+
+1. **Implementation boundary (carried from 002):** 003 establishes the mathematical predictions under exact-rational computation. The script checks the identities with common Python integer/Fraction operations — it does not independently execute them in six separate numeral-system implementations. The underlying mathematics is unaffected; the experimental claim is graded accordingly.
+2. **Liu Hui attribution note:** the value 3.14159 is attributed to Liu Hui in some accounts; the Mathematical Association of America describes Liu Hui's result as 3.14024 and distinguishes Zu Chongzhi's later, more precise bounds (355/113). The attribution is documented here rather than treated as settled; the number used in 003 (3.14159) stands as recorded.
+3. **Indian π:** correctly treated as an approximation inferred from Baudhayana's circle-squaring construction, not a historical decimal value of π.
