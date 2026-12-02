@@ -67,3 +67,13 @@ Every ancient civilization that left durable records developed: a positional or 
 - Mansfield & Wildberger (2017) on Plimpton 322 as a trigonometric table.
 - Peet (1923), Struve (1930), Clagett (1999) — papyrus editions.
 - History of mathematics surveys for China/India/Maya (Nine Chapters, Sulba Sutras, Maya zero).
+
+## Refinement addendum (2026-12-02, ChatGPT cross-audit, credited)
+
+Three scope corrections, adopted:
+
+1. **The comparative pattern is a hypothesis, not a universal finding.** Section 8's claim that every ancient civilization with durable records independently developed a right-triangle relation is broader than the evidence presented. Corrected reading: several independently documented traditions developed sophisticated geometric methods, including right-triangle relationships.
+2. **Maya decipherment scope.** The numeral system and calendar arithmetic are well understood; that does not mean every surviving Maya inscription or text is completely understood.
+3. **Traceability.** The bibliography identifies the scholarship but is not yet a claim-by-claim evidence ledger (specific publications, tablet catalogues, museum records, page references). Recorded as a known limitation of this synthesis.
+
+Also preserved from the audit: deciphering a text, understanding its mathematical content, and establishing the historical interpretation of that content are three different levels of evidence (e.g., YBC 7289's mathematics is readable; how scribes derived and taught the approximation is a separate historical question).
