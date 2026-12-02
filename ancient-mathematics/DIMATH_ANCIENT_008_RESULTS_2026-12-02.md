@@ -16,3 +16,9 @@ Prereg frozen before the run: `DIMATH_ANCIENT_008_PREREG_FROZEN_2026-12-02.md` (
 **Conclusion: the directional association does NOT generalize as a reliable predictor at the preregistered thresholds on held-out values.** Direction remains informative — restorations still concentrate in fine→coarse travel (76–100%), and no restoration occurred in coarse→fine — but the simple directional rule over-predicts massively and misses a substantial minority of destructions. The 007 association stands as an exploratory finding on its dataset; predictive status is NOT established. Exceptions are listed individually in the output JSON.
 
 **Boundaries:** exact-rational transformation between encoding stages; six historically native arithmetic procedures not implemented; budgets as in 004–007.
+
+## Correction addendum (2026-12-02, ChatGPT cross-audit, credited; verified from the output JSON)
+
+1. **"No restoration occurred coarse→fine" is INCORRECT for squaring (Athena's error, owned).** Of 17 squaring restorations, 13 were fine→coarse and **4 were coarse→fine**: √7 Egyptian→Babylonian, √7 Egyptian→Greek, 1/11 Babylonian→Indian, 1/81 Chinese→Maya. Reciprocal: all 13 restorations fine→coarse. The preregistered failure stands; the directional association is present but not exclusive, even in held-out data.
+2. **False-positive terminology:** the figures are counts, not rates. Destroyed-risk fired 114 times per transformation (squaring: 8 true positives, 106 false positives; reciprocal: 14 TP, 100 FP). Restored-possible fired 95 times per transformation (13 TP, 82 FP each).
+3. **Dependence caution (adopted):** the 360 ordered pairs per transformation are not independent observations — pairs share ten values and six encoders and include reverse and self-pairs. Future generalization studies should account for that dependence.
