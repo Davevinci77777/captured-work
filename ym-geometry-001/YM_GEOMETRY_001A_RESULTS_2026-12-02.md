@@ -19,3 +19,6 @@ Prereg frozen before the run: `YM_GEOMETRY_001A_PREREG_FROZEN_2026-12-02.md` (SH
 **001A verdict: PASS as frozen.** The monument's structure is now a concrete graph: 7 nested Wilson-loop paths (one per ring), 252 elementary plaquettes (Graph-R), radial connectors at every spoke.
 
 **Boundary (unchanged):** topology only. No gauge fields assigned, no physics computed. 001B (plaquette identification — the faces above are the candidates), 001C (SU(2)/SU(3) links), 001D (Wilson observables), 001E (square-lattice controls), 001F (scaling) each require their own frozen spec. Yang–Mills mass gap: NOT ESTABLISHED, untouched.
+
+## Correction addendum (2026-12-02, ChatGPT cross-audit catch, credited)
+Face-counting convention stated explicitly: the tabulated F values (252 / 56) are INNER faces. V − E + F_inner = 1. Euler's formula V − E + F_total = 2 holds with F_total = F_inner + 1 (exterior face): Graph-R 253 − 504 + 253 = 2; Graph-M 57 − 112 + 57 = 2. No count changes; convention now explicit.

@@ -1,0 +1,70 @@
+{
+ "identity_plaquette_trace_max_dev_from_3": 0.0,
+ "unitarity_residual_max": 3.3306690738754696e-15,
+ "det_residual_max": 2.9976021664879227e-15,
+ "random_plaquette_Tr_over_3": {
+  "mean_real": 0.013886808612997525,
+  "min_real": -0.419935097021569,
+  "max_real": 0.7382910934765973
+ },
+ "gauge_invariance_max_trace_dev": 5.277940006822452e-15,
+ "ring_wilson_loops": [
+  {
+   "ring": 0,
+   "radius_m": 9.4,
+   "circumference_m": 59.06,
+   "enclosed_area_m2": 277.6,
+   "Tr_over_3_real": 0.10011475581844098,
+   "Tr_over_3_imag": -0.08143628073567345
+  },
+  {
+   "ring": 1,
+   "radius_m": 14.1,
+   "circumference_m": 88.59,
+   "enclosed_area_m2": 624.6,
+   "Tr_over_3_real": -0.18868362694415705,
+   "Tr_over_3_imag": -0.39927069006239324
+  },
+  {
+   "ring": 2,
+   "radius_m": 18.8,
+   "circumference_m": 118.12,
+   "enclosed_area_m2": 1110.4,
+   "Tr_over_3_real": 0.0029121958845580997,
+   "Tr_over_3_imag": -0.07231208515619603
+  },
+  {
+   "ring": 3,
+   "radius_m": 23.5,
+   "circumference_m": 147.65,
+   "enclosed_area_m2": 1734.9,
+   "Tr_over_3_real": -0.21681779233424356,
+   "Tr_over_3_imag": -0.231204883420956
+  },
+  {
+   "ring": 4,
+   "radius_m": 32.9,
+   "circumference_m": 206.72,
+   "enclosed_area_m2": 3400.5,
+   "Tr_over_3_real": -0.19496390551592024,
+   "Tr_over_3_imag": -0.21244494698837504
+  },
+  {
+   "ring": 5,
+   "radius_m": 51.7,
+   "circumference_m": 324.84,
+   "enclosed_area_m2": 8397.1,
+   "Tr_over_3_real": -0.14284704923856836,
+   "Tr_over_3_imag": -0.2627049490880792
+  },
+  {
+   "ring": 6,
+   "radius_m": 70.5,
+   "circumference_m": 442.96,
+   "enclosed_area_m2": 15614.5,
+   "Tr_over_3_real": -0.1607028167794277,
+   "Tr_over_3_imag": -0.4561210368490944
+  }
+ ],
+ "geometry_note": "Graph-R test geometry: measured radii, spokes regularized to even 10 deg (invented, labeled). Not a monument claim."
+}
