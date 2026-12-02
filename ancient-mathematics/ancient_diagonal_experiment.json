@@ -1,0 +1,26 @@
+{
+ "Babylonian": {
+  "result": 42.426389,
+  "error": "1.80e-05",
+  "steps": "4 sexagesimal digit-products + carries (1;24,51,10 x 30: shift by one place, add 30x1;24,51,10/2) ~ 8 elementary ops",
+  "grade": "value: historical artifact (YBC 7289); algorithm: reconstructed"
+ },
+ "Egyptian": {
+  "result": 42.426269,
+  "error": "1.37e-04",
+  "steps": "30 + 30/3 + 30/13 + 30/253: 3 unit-fraction divisions (each via doubling table) + 3 additions ~ 15 elementary ops; denominators 13, 253 impractical in 2/n-table practice",
+  "grade": "value: constructed (modern greedy); algorithm: reconstructed (doubling is historical)"
+ },
+ "Indian": {
+  "result": 42.426471,
+  "error": "6.37e-05",
+  "steps": "30 + 10 + 2.5 - 30/408: 3 divisions + 3 additions/subtractions ~ 6 elementary ops",
+  "grade": "value: historical artifact (Sulba Sutra); algorithm: reconstructed"
+ },
+ "Maya": {
+  "result": 42.375,
+  "error": "5.14e-02",
+  "steps": "vigesimal multiply 1.10 x 1.8.5: 4 digit-products + carries ~ 8 elementary ops; precision capped by 2 vigesimal places",
+  "grade": "value: constructed illustration; algorithm: reconstructed (positional multiply is historical)"
+ }
+}
