@@ -1,0 +1,66 @@
+{
+ "Graph-R": {
+  "variant": "Graph-R (36 even spokes)",
+  "n_spokes": 36,
+  "V": 253,
+  "E": 504,
+  "F_inner": 252,
+  "euler_V_minus_E_plus_F_incl_outer": 2,
+  "degree_distribution": {
+   "3": 36,
+   "4": 216,
+   "36": 1
+  },
+  "ring_cycle_lengths_edges": [
+   36,
+   36,
+   36,
+   36,
+   36,
+   36,
+   36
+  ],
+  "ring_radii_m": [
+   9.4,
+   14.1,
+   18.8,
+   23.5,
+   32.9,
+   51.7,
+   70.5
+  ],
+  "plaquette_count": 252
+ },
+ "Graph-M": {
+  "variant": "Graph-M (8 measured azimuths)",
+  "n_spokes": 8,
+  "V": 57,
+  "E": 112,
+  "F_inner": 56,
+  "euler_V_minus_E_plus_F_incl_outer": 2,
+  "degree_distribution": {
+   "3": 8,
+   "4": 48,
+   "8": 1
+  },
+  "ring_cycle_lengths_edges": [
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8
+  ],
+  "ring_radii_m": [
+   9.4,
+   14.1,
+   18.8,
+   23.5,
+   32.9,
+   51.7,
+   70.5
+  ],
+  "plaquette_count": 56
+ }
+}
