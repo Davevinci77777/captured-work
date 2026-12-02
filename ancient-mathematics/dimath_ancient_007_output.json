@@ -1,0 +1,209 @@
+{
+ "squaring": {
+  "classification_counts": {
+   "preserved": 217,
+   "increased": 70,
+   "restored": 23,
+   "destroyed": 23,
+   "reduced": 27
+  },
+  "conditions_measured_precision": {
+   "destroyed|coarse_to_fine": 18,
+   "destroyed|fine_to_coarse": 5,
+   "increased|coarse_to_fine": 1,
+   "increased|fine_to_coarse": 69,
+   "preserved|coarse_to_fine": 116,
+   "preserved|equal_precision": 86,
+   "preserved|fine_to_coarse": 15,
+   "reduced|fine_to_coarse": 27,
+   "restored|coarse_to_fine": 2,
+   "restored|fine_to_coarse": 21
+  },
+  "epsilon_table": {
+   "sqrt2": {
+    "Babylonian": "5.994e-07",
+    "Egyptian": "1.631e-11",
+    "Greek": "3.644e-07",
+    "Indian": "3.562e-06",
+    "Chinese": "2.136e-04",
+    "Maya": "7.864e-04"
+   },
+   "pi": {
+    "Babylonian": "6.100e-08",
+    "Egyptian": "1.992e-04",
+    "Greek": "2.668e-07",
+    "Indian": "2.654e-06",
+    "Chinese": "4.073e-04",
+    "Maya": "9.073e-04"
+   },
+   "1/7": {
+    "Babylonian": "6.614e-07",
+    "Egyptian": "0.000e+00",
+    "Greek": "0.000e+00",
+    "Indian": "2.857e-06",
+    "Chinese": "1.429e-04",
+    "Maya": "3.571e-04"
+   },
+   "22/7": {
+    "Babylonian": "6.614e-07",
+    "Egyptian": "0.000e+00",
+    "Greek": "0.000e+00",
+    "Indian": "2.857e-06",
+    "Chinese": "1.429e-04",
+    "Maya": "3.571e-04"
+   },
+   "355/113": {
+    "Babylonian": "3.278e-07",
+    "Egyptian": "1.995e-04",
+    "Greek": "0.000e+00",
+    "Indian": "2.920e-06",
+    "Chinese": "4.071e-04",
+    "Maya": "9.071e-04"
+   },
+   "1/3": {
+    "Babylonian": "0.000e+00",
+    "Egyptian": "0.000e+00",
+    "Greek": "0.000e+00",
+    "Indian": "3.333e-06",
+    "Chinese": "3.333e-04",
+    "Maya": "8.333e-04"
+   },
+   "sqrt3": {
+    "Babylonian": "1.184e-07",
+    "Egyptian": "1.671e-07",
+    "Greek": "4.745e-07",
+    "Indian": "8.076e-07",
+    "Chinese": "5.081e-05",
+    "Maya": "4.492e-04"
+   },
+   "1/49": {
+    "Babylonian": "7.559e-07",
+    "Egyptian": "0.000e+00",
+    "Greek": "0.000e+00",
+    "Indian": "1.837e-06",
+    "Chinese": "4.082e-04",
+    "Maya": "4.082e-04"
+   },
+   "1000/999": {
+    "Babylonian": "1.001e-06",
+    "Egyptian": "0.000e+00",
+    "Greek": "0.000e+00",
+    "Indian": "1.001e-06",
+    "Chinese": "1.001e-06",
+    "Maya": "1.001e-03"
+   },
+   "17/19": {
+    "Babylonian": "7.310e-07",
+    "Egyptian": "0.000e+00",
+    "Greek": "0.000e+00",
+    "Indian": "3.158e-06",
+    "Chinese": "2.632e-04",
+    "Maya": "2.632e-04"
+   }
+  }
+ },
+ "reciprocal": {
+  "classification_counts": {
+   "preserved": 222,
+   "restored": 22,
+   "reduced": 60,
+   "destroyed": 18,
+   "increased": 34,
+   "unchanged": 4
+  },
+  "conditions_measured_precision": {
+   "destroyed|coarse_to_fine": 14,
+   "destroyed|fine_to_coarse": 4,
+   "increased|fine_to_coarse": 34,
+   "preserved|coarse_to_fine": 120,
+   "preserved|equal_precision": 86,
+   "preserved|fine_to_coarse": 16,
+   "reduced|coarse_to_fine": 3,
+   "reduced|fine_to_coarse": 57,
+   "restored|fine_to_coarse": 22,
+   "unchanged|fine_to_coarse": 4
+  },
+  "epsilon_table": {
+   "sqrt2": {
+    "Babylonian": "5.994e-07",
+    "Egyptian": "1.631e-11",
+    "Greek": "3.644e-07",
+    "Indian": "3.562e-06",
+    "Chinese": "2.136e-04",
+    "Maya": "7.864e-04"
+   },
+   "pi": {
+    "Babylonian": "6.100e-08",
+    "Egyptian": "1.992e-04",
+    "Greek": "2.668e-07",
+    "Indian": "2.654e-06",
+    "Chinese": "4.073e-04",
+    "Maya": "9.073e-04"
+   },
+   "1/7": {
+    "Babylonian": "6.614e-07",
+    "Egyptian": "0.000e+00",
+    "Greek": "0.000e+00",
+    "Indian": "2.857e-06",
+    "Chinese": "1.429e-04",
+    "Maya": "3.571e-04"
+   },
+   "22/7": {
+    "Babylonian": "6.614e-07",
+    "Egyptian": "0.000e+00",
+    "Greek": "0.000e+00",
+    "Indian": "2.857e-06",
+    "Chinese": "1.429e-04",
+    "Maya": "3.571e-04"
+   },
+   "355/113": {
+    "Babylonian": "3.278e-07",
+    "Egyptian": "1.995e-04",
+    "Greek": "0.000e+00",
+    "Indian": "2.920e-06",
+    "Chinese": "4.071e-04",
+    "Maya": "9.071e-04"
+   },
+   "1/3": {
+    "Babylonian": "0.000e+00",
+    "Egyptian": "0.000e+00",
+    "Greek": "0.000e+00",
+    "Indian": "3.333e-06",
+    "Chinese": "3.333e-04",
+    "Maya": "8.333e-04"
+   },
+   "sqrt3": {
+    "Babylonian": "1.184e-07",
+    "Egyptian": "1.671e-07",
+    "Greek": "4.745e-07",
+    "Indian": "8.076e-07",
+    "Chinese": "5.081e-05",
+    "Maya": "4.492e-04"
+   },
+   "1/49": {
+    "Babylonian": "7.559e-07",
+    "Egyptian": "0.000e+00",
+    "Greek": "0.000e+00",
+    "Indian": "1.837e-06",
+    "Chinese": "4.082e-04",
+    "Maya": "4.082e-04"
+   },
+   "1000/999": {
+    "Babylonian": "1.001e-06",
+    "Egyptian": "0.000e+00",
+    "Greek": "0.000e+00",
+    "Indian": "1.001e-06",
+    "Chinese": "1.001e-06",
+    "Maya": "1.001e-03"
+   },
+   "17/19": {
+    "Babylonian": "7.310e-07",
+    "Egyptian": "0.000e+00",
+    "Greek": "0.000e+00",
+    "Indian": "3.158e-06",
+    "Chinese": "2.632e-04",
+    "Maya": "2.632e-04"
+   }
+  }
+ }
+}
