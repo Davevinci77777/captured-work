@@ -1,0 +1,445 @@
+{
+ "squaring": {
+  "classification_counts": {
+   "preserved": 124,
+   "increased": 40,
+   "restored": 16,
+   "destroyed": 17,
+   "reduced": 19
+  },
+  "conditions": {
+   "destroyed|coarse_to_fine": 15,
+   "destroyed|fine_to_coarse": 2,
+   "increased|coarse_to_fine": 7,
+   "increased|fine_to_coarse": 33,
+   "preserved|coarse_to_fine": 68,
+   "preserved|fine_to_coarse": 20,
+   "preserved|same": 36,
+   "reduced|fine_to_coarse": 19,
+   "restored|fine_to_coarse": 16
+  },
+  "restored_destroyed_cases": [
+   {
+    "value": "sqrt2",
+    "pair": "Egyptian->Babylonian",
+    "class": "restored",
+    "identity_err": "-5.994e-07",
+    "transformed_err": "0.000e+00"
+   },
+   {
+    "value": "sqrt2",
+    "pair": "Egyptian->Greek",
+    "class": "restored",
+    "identity_err": "-3.644e-07",
+    "transformed_err": "0.000e+00"
+   },
+   {
+    "value": "sqrt2",
+    "pair": "Egyptian->Indian",
+    "class": "restored",
+    "identity_err": "-3.562e-06",
+    "transformed_err": "0.000e+00"
+   },
+   {
+    "value": "sqrt2",
+    "pair": "Greek->Indian",
+    "class": "restored",
+    "identity_err": "-4.083e-06",
+    "transformed_err": "0.000e+00"
+   },
+   {
+    "value": "pi",
+    "pair": "Babylonian->Greek",
+    "class": "destroyed",
+    "identity_err": "0.000e+00",
+    "transformed_err": "4.630e-06"
+   },
+   {
+    "value": "pi",
+    "pair": "Egyptian->Indian",
+    "class": "restored",
+    "identity_err": "-2.644e-04",
+    "transformed_err": "0.000e+00"
+   },
+   {
+    "value": "pi",
+    "pair": "Egyptian->Chinese",
+    "class": "restored",
+    "identity_err": "-5.204e-04",
+    "transformed_err": "0.000e+00"
+   },
+   {
+    "value": "pi",
+    "pair": "Egyptian->Maya",
+    "class": "restored",
+    "identity_err": "8.479e-04",
+    "transformed_err": "0.000e+00"
+   },
+   {
+    "value": "pi",
+    "pair": "Indian->Babylonian",
+    "class": "destroyed",
+    "identity_err": "0.000e+00",
+    "transformed_err": "-2.000e-05"
+   },
+   {
+    "value": "pi",
+    "pair": "Indian->Greek",
+    "class": "destroyed",
+    "identity_err": "0.000e+00",
+    "transformed_err": "2.000e-05"
+   },
+   {
+    "value": "pi",
+    "pair": "Maya->Egyptian",
+    "class": "destroyed",
+    "identity_err": "0.000e+00",
+    "transformed_err": "-2.500e-03"
+   },
+   {
+    "value": "pi",
+    "pair": "Maya->Chinese",
+    "class": "destroyed",
+    "identity_err": "0.000e+00",
+    "transformed_err": "2.500e-03"
+   },
+   {
+    "value": "1/7",
+    "pair": "Babylonian->Indian",
+    "class": "restored",
+    "identity_err": "4.630e-06",
+    "transformed_err": "0.000e+00"
+   },
+   {
+    "value": "22/7",
+    "pair": "Babylonian->Greek",
+    "class": "destroyed",
+    "identity_err": "0.000e+00",
+    "transformed_err": "4.630e-06"
+   },
+   {
+    "value": "22/7",
+    "pair": "Egyptian->Babylonian",
+    "class": "restored",
+    "identity_err": "-3.133e-04",
+    "transformed_err": "0.000e+00"
+   },
+   {
+    "value": "22/7",
+    "pair": "Egyptian->Indian",
+    "class": "restored",
+    "identity_err": "2.857e-06",
+    "transformed_err": "0.000e+00"
+   },
+   {
+    "value": "22/7",
+    "pair": "Egyptian->Chinese",
+    "class": "restored",
+    "identity_err": "1.429e-04",
+    "transformed_err": "0.000e+00"
+   },
+   {
+    "value": "22/7",
+    "pair": "Egyptian->Maya",
+    "class": "restored",
+    "identity_err": "-6.158e-04",
+    "transformed_err": "0.000e+00"
+   },
+   {
+    "value": "22/7",
+    "pair": "Greek->Indian",
+    "class": "destroyed",
+    "identity_err": "0.000e+00",
+    "transformed_err": "2.100e-05"
+   },
+   {
+    "value": "22/7",
+    "pair": "Indian->Babylonian",
+    "class": "destroyed",
+    "identity_err": "0.000e+00",
+    "transformed_err": "1.000e-05"
+   },
+   {
+    "value": "22/7",
+    "pair": "Indian->Greek",
+    "class": "destroyed",
+    "identity_err": "0.000e+00",
+    "transformed_err": "-2.000e-05"
+   },
+   {
+    "value": "22/7",
+    "pair": "Chinese->Maya",
+    "class": "destroyed",
+    "identity_err": "0.000e+00",
+    "transformed_err": "-3.000e-03"
+   },
+   {
+    "value": "22/7",
+    "pair": "Maya->Egyptian",
+    "class": "destroyed",
+    "identity_err": "0.000e+00",
+    "transformed_err": "-2.500e-03"
+   },
+   {
+    "value": "22/7",
+    "pair": "Maya->Chinese",
+    "class": "destroyed",
+    "identity_err": "0.000e+00",
+    "transformed_err": "2.500e-03"
+   },
+   {
+    "value": "355/113",
+    "pair": "Babylonian->Greek",
+    "class": "destroyed",
+    "identity_err": "0.000e+00",
+    "transformed_err": "4.630e-06"
+   },
+   {
+    "value": "355/113",
+    "pair": "Egyptian->Indian",
+    "class": "restored",
+    "identity_err": "-2.644e-04",
+    "transformed_err": "0.000e+00"
+   },
+   {
+    "value": "355/113",
+    "pair": "Egyptian->Chinese",
+    "class": "restored",
+    "identity_err": "-5.204e-04",
+    "transformed_err": "0.000e+00"
+   },
+   {
+    "value": "355/113",
+    "pair": "Egyptian->Maya",
+    "class": "restored",
+    "identity_err": "8.479e-04",
+    "transformed_err": "0.000e+00"
+   },
+   {
+    "value": "355/113",
+    "pair": "Indian->Babylonian",
+    "class": "destroyed",
+    "identity_err": "0.000e+00",
+    "transformed_err": "-2.000e-05"
+   },
+   {
+    "value": "355/113",
+    "pair": "Indian->Greek",
+    "class": "destroyed",
+    "identity_err": "0.000e+00",
+    "transformed_err": "2.000e-05"
+   },
+   {
+    "value": "355/113",
+    "pair": "Maya->Egyptian",
+    "class": "destroyed",
+    "identity_err": "0.000e+00",
+    "transformed_err": "-2.500e-03"
+   },
+   {
+    "value": "355/113",
+    "pair": "Maya->Chinese",
+    "class": "destroyed",
+    "identity_err": "0.000e+00",
+    "transformed_err": "2.500e-03"
+   },
+   {
+    "value": "1/3",
+    "pair": "Babylonian->Indian",
+    "class": "restored",
+    "identity_err": "-4.630e-06",
+    "transformed_err": "0.000e+00"
+   }
+  ]
+ },
+ "reciprocal": {
+  "classification_counts": {
+   "preserved": 130,
+   "restored": 13,
+   "reduced": 45,
+   "destroyed": 11,
+   "increased": 17
+  },
+  "conditions": {
+   "destroyed|coarse_to_fine": 7,
+   "destroyed|fine_to_coarse": 4,
+   "increased|fine_to_coarse": 17,
+   "preserved|coarse_to_fine": 76,
+   "preserved|fine_to_coarse": 18,
+   "preserved|same": 36,
+   "reduced|coarse_to_fine": 7,
+   "reduced|fine_to_coarse": 38,
+   "restored|fine_to_coarse": 13
+  },
+  "restored_destroyed_cases": [
+   {
+    "value": "sqrt2",
+    "pair": "Babylonian->Indian",
+    "class": "restored",
+    "identity_err": "-4.630e-06",
+    "transformed_err": "0.000e+00"
+   },
+   {
+    "value": "sqrt2",
+    "pair": "Greek->Indian",
+    "class": "restored",
+    "identity_err": "-4.083e-06",
+    "transformed_err": "0.000e+00"
+   },
+   {
+    "value": "sqrt2",
+    "pair": "Chinese->Maya",
+    "class": "restored",
+    "identity_err": "1.000e-03",
+    "transformed_err": "0.000e+00"
+   },
+   {
+    "value": "pi",
+    "pair": "Babylonian->Indian",
+    "class": "restored",
+    "identity_err": "-4.630e-06",
+    "transformed_err": "0.000e+00"
+   },
+   {
+    "value": "pi",
+    "pair": "Egyptian->Babylonian",
+    "class": "destroyed",
+    "identity_err": "0.000e+00",
+    "transformed_err": "-7.691e-09"
+   },
+   {
+    "value": "pi",
+    "pair": "Chinese->Maya",
+    "class": "restored",
+    "identity_err": "1.000e-03",
+    "transformed_err": "0.000e+00"
+   },
+   {
+    "value": "1/7",
+    "pair": "Babylonian->Greek",
+    "class": "destroyed",
+    "identity_err": "0.000e+00",
+    "transformed_err": "-3.241e-05"
+   },
+   {
+    "value": "1/7",
+    "pair": "Egyptian->Babylonian",
+    "class": "restored",
+    "identity_err": "-6.614e-07",
+    "transformed_err": "0.000e+00"
+   },
+   {
+    "value": "1/7",
+    "pair": "Egyptian->Indian",
+    "class": "restored",
+    "identity_err": "2.857e-06",
+    "transformed_err": "0.000e+00"
+   },
+   {
+    "value": "1/7",
+    "pair": "Egyptian->Chinese",
+    "class": "restored",
+    "identity_err": "1.429e-04",
+    "transformed_err": "0.000e+00"
+   },
+   {
+    "value": "1/7",
+    "pair": "Egyptian->Maya",
+    "class": "restored",
+    "identity_err": "-3.571e-04",
+    "transformed_err": "0.000e+00"
+   },
+   {
+    "value": "1/7",
+    "pair": "Indian->Babylonian",
+    "class": "destroyed",
+    "identity_err": "0.000e+00",
+    "transformed_err": "-5.000e-05"
+   },
+   {
+    "value": "1/7",
+    "pair": "Indian->Greek",
+    "class": "destroyed",
+    "identity_err": "0.000e+00",
+    "transformed_err": "1.400e-04"
+   },
+   {
+    "value": "1/7",
+    "pair": "Chinese->Maya",
+    "class": "destroyed",
+    "identity_err": "0.000e+00",
+    "transformed_err": "2.500e-02"
+   },
+   {
+    "value": "1/7",
+    "pair": "Maya->Chinese",
+    "class": "destroyed",
+    "identity_err": "0.000e+00",
+    "transformed_err": "-2.500e-02"
+   },
+   {
+    "value": "22/7",
+    "pair": "Babylonian->Indian",
+    "class": "restored",
+    "identity_err": "4.630e-06",
+    "transformed_err": "0.000e+00"
+   },
+   {
+    "value": "22/7",
+    "pair": "Greek->Chinese",
+    "class": "restored",
+    "identity_err": "1.429e-04",
+    "transformed_err": "0.000e+00"
+   },
+   {
+    "value": "355/113",
+    "pair": "Babylonian->Indian",
+    "class": "restored",
+    "identity_err": "-4.630e-06",
+    "transformed_err": "0.000e+00"
+   },
+   {
+    "value": "355/113",
+    "pair": "Egyptian->Babylonian",
+    "class": "destroyed",
+    "identity_err": "0.000e+00",
+    "transformed_err": "-7.691e-09"
+   },
+   {
+    "value": "355/113",
+    "pair": "Chinese->Maya",
+    "class": "restored",
+    "identity_err": "1.000e-03",
+    "transformed_err": "0.000e+00"
+   },
+   {
+    "value": "1/3",
+    "pair": "Indian->Babylonian",
+    "class": "destroyed",
+    "identity_err": "0.000e+00",
+    "transformed_err": "1.000e-05"
+   },
+   {
+    "value": "1/3",
+    "pair": "Indian->Greek",
+    "class": "destroyed",
+    "identity_err": "0.000e+00",
+    "transformed_err": "-3.000e-05"
+   },
+   {
+    "value": "1/3",
+    "pair": "Chinese->Maya",
+    "class": "destroyed",
+    "identity_err": "0.000e+00",
+    "transformed_err": "5.000e-03"
+   },
+   {
+    "value": "1/3",
+    "pair": "Maya->Chinese",
+    "class": "destroyed",
+    "identity_err": "0.000e+00",
+    "transformed_err": "-5.000e-03"
+   }
+  ]
+ }
+}
