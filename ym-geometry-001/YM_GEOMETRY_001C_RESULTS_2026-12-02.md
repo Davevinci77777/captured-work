@@ -18,3 +18,6 @@ Prereg frozen before the run: `YM_GEOMETRY_001C_PREREG_FROZEN_2026-12-02.md` (SH
 **001C verdict: PASS as frozen.** SU(3) link assignment, ordered plaquette products, and local gauge invariance all work correctly on the concentric-radial test lattice, at machine precision. Random links are the infinite-coupling limit (no dynamics), so small Wilson loops are the expected null behavior — recorded as the baseline for 001D.
 
 **Boundary:** algebraic test only. No dynamics, no continuum claim, no mass-gap claim. 001D (Wilson observables with dynamics), 001E (square-lattice controls), 001F (scaling) need their own frozen specs.
+
+## Addendum (2026-12-02, ChatGPT cross-audit gap, closed)
+The frozen 001C spec also required identity-link ring Wilson loops = 3. The original script recorded identity plaquette traces but not the seven ring traces explicitly. Closed here by direct calculation (`identity_ring_addendum.py`, output `identity_ring_addendum_output.json`): all seven identity-link ring traces = 3 exactly (deviation 0.0). Documentation gap closed; no result changed.
