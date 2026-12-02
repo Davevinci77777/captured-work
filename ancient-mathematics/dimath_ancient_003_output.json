@@ -1,0 +1,62 @@
+{
+ "rational_relationships": {
+  "pythagorean_3_4_5": {
+   "holds_exactly_all_six": true
+  },
+  "triangle_area_7x5": {
+   "value": "35/2",
+   "exact_in_all_six": true,
+   "note": "17.5 = 17;30 sexagesimal, 17+1/2 Egyptian, 17.10 vigesimal - all exact"
+  },
+  "volume_scaling": {
+   "2^3=8, 6^3=216=27x8": true
+  },
+  "similarity_3_4_5_x2": {
+   "ratios_preserved_exactly": true
+  }
+ },
+ "circle_d9": {
+  "Babylonian": {
+   "pi_used": 3.125,
+   "C_error_vs_true": "1.493e-01",
+   "A_error_vs_true": "3.360e-01",
+   "pi_error": "1.659e-02",
+   "grade": "historical (3;7,30 coefficient)"
+  },
+  "Egyptian": {
+   "pi_used": 3.160494,
+   "C_error_vs_true": "1.701e-01",
+   "A_error_vs_true": "3.827e-01",
+   "pi_error": "1.890e-02",
+   "grade": "historical (Rhind (16/9)^2 rule)"
+  },
+  "Greek": {
+   "pi_used": 3.142857,
+   "C_error_vs_true": "1.138e-02",
+   "A_error_vs_true": "2.561e-02",
+   "pi_error": "1.264e-03",
+   "grade": "historical (Archimedes bound)"
+  },
+  "Indian": {
+   "pi_used": 3.0883,
+   "C_error_vs_true": "4.796e-01",
+   "A_error_vs_true": "1.079e+00",
+   "pi_error": "5.329e-02",
+   "grade": "historical approx (Sulba circle-squaring ~3.0883)"
+  },
+  "Chinese": {
+   "pi_used": 3.14159,
+   "C_error_vs_true": "2.388e-05",
+   "A_error_vs_true": "5.374e-05",
+   "pi_error": "2.654e-06",
+   "grade": "historical (Liu Hui)"
+  },
+  "Maya": {
+   "pi_used": 3.1425,
+   "C_error_vs_true": "8.166e-03",
+   "A_error_vs_true": "1.837e-02",
+   "pi_error": "9.073e-04",
+   "grade": "constructed (vigesimal rounding of pi, 2 places: 3.2.17)"
+  }
+ }
+}

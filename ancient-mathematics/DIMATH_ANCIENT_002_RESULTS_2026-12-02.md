@@ -30,3 +30,9 @@ Babylonian → Maya (2 places) → Babylonian (3 places): round-trip error **7.9
 2 is exactly representable in all six systems; d is exactly representable in none (irrational) — the relationship d²=2 is exact everywhere, its solution is approximate everywhere. That asymmetry is itself representation-independent.
 
 **Boundaries:** Egyptian procedure value-exact but algorithm reconstructed (doubling); Maya/Chinese values constructed/illustrative; historical artifacts: Babylonian, Indian. No shared-knowledge claim.
+
+## Audit reconciliation addendum (2026-12-02, ChatGPT cross-audit, credited)
+
+1. **Native representation ≠ native arithmetic.** 002 demonstrates exact-rational recoverability of values originating from six representations; it does not implement six historically distinct multiplication procedures (e.g., no separate sexagesimal digit-by-digit multiplier). Status corrected: exact rational recoverability demonstrated; six independent native arithmetic implementations NOT established.
+2. **Error-propagation ratio ≈ 1 is largely a mathematical identity** (|d²−2| = |d−√2|(d+√2)); the ratios are numerically consistent but do not independently prove zero additional arithmetic error.
+3. **Preregistration reconciliations:** (a) Maya conversion used 2 fractional vigesimal places in the script (spec text said 3-place in one section) — script is the record. (b) Greek native representation 99/70 vs encode/decode output 140/99 are different approximations; both valid, now distinguished.
