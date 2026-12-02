@@ -1,0 +1,64 @@
+{
+ "Babylonian sexagesimal": {
+  "d": 1.41421296,
+  "representation_error": "5.994e-07",
+  "recoverability_error_|d2-2|": "1.695e-06",
+  "conversion_roundtrip_error": "3.704e-11",
+  "relationship_survives": true,
+  "grade": "historical artifact (YBC 7289)"
+ },
+ "Egyptian unit fractions": {
+  "d": 1.41421356,
+  "representation_error": "1.631e-11",
+  "recoverability_error_|d2-2|": "4.612e-11",
+  "conversion_roundtrip_error": "4.321e-11",
+  "relationship_survives": true,
+  "grade": "constructed (modern greedy)"
+ },
+ "Greek side-and-diagonal": {
+  "d": 1.41428571,
+  "representation_error": "7.215e-05",
+  "recoverability_error_|d2-2|": "2.041e-04",
+  "conversion_roundtrip_error": "1.429e-11",
+  "relationship_survives": true,
+  "grade": "historical method"
+ },
+ "Indian Sulba": {
+  "d": 1.41421569,
+  "representation_error": "2.124e-06",
+  "recoverability_error_|d2-2|": "6.007e-06",
+  "conversion_roundtrip_error": "2.549e-11",
+  "relationship_survives": true,
+  "grade": "historical artifact"
+ },
+ "Chinese decimal": {
+  "d": 1.414,
+  "representation_error": "2.136e-04",
+  "recoverability_error_|d2-2|": "6.040e-04",
+  "conversion_roundtrip_error": "0.000e+00",
+  "relationship_survives": true,
+  "grade": "illustrative rounding"
+ },
+ "Maya vigesimal": {
+  "d": 1.4125,
+  "representation_error": "1.714e-03",
+  "recoverability_error_|d2-2|": "4.844e-03",
+  "conversion_roundtrip_error": "2.220e-16",
+  "relationship_survives": true,
+  "grade": "constructed illustration"
+ },
+ "CONTROL decimal float64": {
+  "d": 1.4142135623730951,
+  "representation_error": "0.000e+00",
+  "recoverability_error_|d2-2|": "4.441e-16",
+  "relationship_survives": true,
+  "grade": "control"
+ },
+ "CONTROL exact symbolic": {
+  "d": "sqrt(2)",
+  "representation_error": "0 (by construction)",
+  "recoverability_error_|d2-2|": "0 (by construction)",
+  "relationship_survives": true,
+  "grade": "control"
+ }
+}

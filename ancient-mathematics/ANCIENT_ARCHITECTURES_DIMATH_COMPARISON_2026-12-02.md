@@ -43,3 +43,9 @@ The honest reading: the two genuine historical artifacts (Babylonian, Sulba) bot
 The architectures differ most in WARP (what each representation cannot say: zero, negatives, incommensurables) and agree most in INVARIANT (positional value; ~6-digit √2 by independent routes; right-triangle geometry in several traditions). Under David's framing — ancient math used for consciousness and time — the spectral row is the relevant one: three of the six systems were built as time-measuring architectures, and their cycles (60, 360, 20) are still running inside modern timekeeping.
 
 Computation: `ancient_sqrt2_comparison.json` (script inline in session record, 2026-12-02). Historical-artifact vs constructed-illustration status is marked per row above and must travel with any reuse of the table.
+
+## Interpretation corrections (2026-12-02, ChatGPT cross-audit, credited)
+
+1. **Precision is not the invariant.** The systems were compared at different historical depths with different procedures (the Egyptian figure comes from a modern greedy algorithm). The invariant to test is whether the same mathematical relationship survives conversion between representations — now run as DIMATH-ANCIENT-001 (relationship survives in all six).
+2. **Time-architecture classification softened.** Greek, Egyptian, and Indian mathematics also engaged astronomy and calendrical calculation; "time machines vs land machines" was too restrictive. Compare actual periodic structures instead of assigning each civilization one primary purpose.
+3. **WARP formalized** (first measurable pass in DIMATH-ANCIENT-001): representational ambiguity, range of representable values, exactness of operations, computational complexity, information lost in conversion.
