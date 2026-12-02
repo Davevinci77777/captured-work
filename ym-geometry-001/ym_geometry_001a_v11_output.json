@@ -1,0 +1,1670 @@
+{
+ "input_dataset": {
+  "radii_m": [
+   70.6,
+   51.5,
+   32.4,
+   23.6,
+   19.1,
+   14.8,
+   9.7
+  ],
+  "radial_azimuths_deg": [
+   57,
+   102.5,
+   126,
+   191.5,
+   231.5,
+   243.3,
+   268.5,
+   321
+  ],
+  "gates_deg": {
+   "NE_wall1_center": 60.833333333333336,
+   "SE_wall1_center": 151.85
+  },
+  "equinox_stones_deg": [
+   83.28333333333333,
+   90.85,
+   107.85
+  ],
+  "provenance": "Aveni & Mizrachi 1998 Tables 1-2 via archive.org OCR; azimuths cross-checked vs Polcaro 2009"
+ },
+ "counts": {
+  "vertices": 56,
+  "edges_established": 56,
+  "edges_unresolved": 48,
+  "faces_established": 0,
+  "faces_candidate": 48
+ },
+ "vertices": [
+  {
+   "id": "R0_A57",
+   "ring": 0,
+   "radius_m": 70.6,
+   "azimuth_deg": 57,
+   "xy_m": [
+    59.21,
+    38.452
+   ]
+  },
+  {
+   "id": "R0_A102.5",
+   "ring": 0,
+   "radius_m": 70.6,
+   "azimuth_deg": 102.5,
+   "xy_m": [
+    68.926,
+    -15.281
+   ]
+  },
+  {
+   "id": "R0_A126",
+   "ring": 0,
+   "radius_m": 70.6,
+   "azimuth_deg": 126,
+   "xy_m": [
+    57.117,
+    -41.498
+   ]
+  },
+  {
+   "id": "R0_A191.5",
+   "ring": 0,
+   "radius_m": 70.6,
+   "azimuth_deg": 191.5,
+   "xy_m": [
+    -14.075,
+    -69.183
+   ]
+  },
+  {
+   "id": "R0_A231.5",
+   "ring": 0,
+   "radius_m": 70.6,
+   "azimuth_deg": 231.5,
+   "xy_m": [
+    -55.252,
+    -43.95
+   ]
+  },
+  {
+   "id": "R0_A243.3",
+   "ring": 0,
+   "radius_m": 70.6,
+   "azimuth_deg": 243.3,
+   "xy_m": [
+    -63.072,
+    -31.722
+   ]
+  },
+  {
+   "id": "R0_A268.5",
+   "ring": 0,
+   "radius_m": 70.6,
+   "azimuth_deg": 268.5,
+   "xy_m": [
+    -70.576,
+    -1.848
+   ]
+  },
+  {
+   "id": "R0_A321",
+   "ring": 0,
+   "radius_m": 70.6,
+   "azimuth_deg": 321,
+   "xy_m": [
+    -44.43,
+    54.867
+   ]
+  },
+  {
+   "id": "R1_A57",
+   "ring": 1,
+   "radius_m": 51.5,
+   "azimuth_deg": 57,
+   "xy_m": [
+    43.192,
+    28.049
+   ]
+  },
+  {
+   "id": "R1_A102.5",
+   "ring": 1,
+   "radius_m": 51.5,
+   "azimuth_deg": 102.5,
+   "xy_m": [
+    50.279,
+    -11.147
+   ]
+  },
+  {
+   "id": "R1_A126",
+   "ring": 1,
+   "radius_m": 51.5,
+   "azimuth_deg": 126,
+   "xy_m": [
+    41.664,
+    -30.271
+   ]
+  },
+  {
+   "id": "R1_A191.5",
+   "ring": 1,
+   "radius_m": 51.5,
+   "azimuth_deg": 191.5,
+   "xy_m": [
+    -10.267,
+    -50.466
+   ]
+  },
+  {
+   "id": "R1_A231.5",
+   "ring": 1,
+   "radius_m": 51.5,
+   "azimuth_deg": 231.5,
+   "xy_m": [
+    -40.304,
+    -32.06
+   ]
+  },
+  {
+   "id": "R1_A243.3",
+   "ring": 1,
+   "radius_m": 51.5,
+   "azimuth_deg": 243.3,
+   "xy_m": [
+    -46.009,
+    -23.14
+   ]
+  },
+  {
+   "id": "R1_A268.5",
+   "ring": 1,
+   "radius_m": 51.5,
+   "azimuth_deg": 268.5,
+   "xy_m": [
+    -51.482,
+    -1.348
+   ]
+  },
+  {
+   "id": "R1_A321",
+   "ring": 1,
+   "radius_m": 51.5,
+   "azimuth_deg": 321,
+   "xy_m": [
+    -32.41,
+    40.023
+   ]
+  },
+  {
+   "id": "R2_A57",
+   "ring": 2,
+   "radius_m": 32.4,
+   "azimuth_deg": 57,
+   "xy_m": [
+    27.173,
+    17.646
+   ]
+  },
+  {
+   "id": "R2_A102.5",
+   "ring": 2,
+   "radius_m": 32.4,
+   "azimuth_deg": 102.5,
+   "xy_m": [
+    31.632,
+    -7.013
+   ]
+  },
+  {
+   "id": "R2_A126",
+   "ring": 2,
+   "radius_m": 32.4,
+   "azimuth_deg": 126,
+   "xy_m": [
+    26.212,
+    -19.044
+   ]
+  },
+  {
+   "id": "R2_A191.5",
+   "ring": 2,
+   "radius_m": 32.4,
+   "azimuth_deg": 191.5,
+   "xy_m": [
+    -6.46,
+    -31.75
+   ]
+  },
+  {
+   "id": "R2_A231.5",
+   "ring": 2,
+   "radius_m": 32.4,
+   "azimuth_deg": 231.5,
+   "xy_m": [
+    -25.357,
+    -20.169
+   ]
+  },
+  {
+   "id": "R2_A243.3",
+   "ring": 2,
+   "radius_m": 32.4,
+   "azimuth_deg": 243.3,
+   "xy_m": [
+    -28.945,
+    -14.558
+   ]
+  },
+  {
+   "id": "R2_A268.5",
+   "ring": 2,
+   "radius_m": 32.4,
+   "azimuth_deg": 268.5,
+   "xy_m": [
+    -32.389,
+    -0.848
+   ]
+  },
+  {
+   "id": "R2_A321",
+   "ring": 2,
+   "radius_m": 32.4,
+   "azimuth_deg": 321,
+   "xy_m": [
+    -20.39,
+    25.18
+   ]
+  },
+  {
+   "id": "R3_A57",
+   "ring": 3,
+   "radius_m": 23.6,
+   "azimuth_deg": 57,
+   "xy_m": [
+    19.793,
+    12.853
+   ]
+  },
+  {
+   "id": "R3_A102.5",
+   "ring": 3,
+   "radius_m": 23.6,
+   "azimuth_deg": 102.5,
+   "xy_m": [
+    23.041,
+    -5.108
+   ]
+  },
+  {
+   "id": "R3_A126",
+   "ring": 3,
+   "radius_m": 23.6,
+   "azimuth_deg": 126,
+   "xy_m": [
+    19.093,
+    -13.872
+   ]
+  },
+  {
+   "id": "R3_A191.5",
+   "ring": 3,
+   "radius_m": 23.6,
+   "azimuth_deg": 191.5,
+   "xy_m": [
+    -4.705,
+    -23.126
+   ]
+  },
+  {
+   "id": "R3_A231.5",
+   "ring": 3,
+   "radius_m": 23.6,
+   "azimuth_deg": 231.5,
+   "xy_m": [
+    -18.47,
+    -14.691
+   ]
+  },
+  {
+   "id": "R3_A243.3",
+   "ring": 3,
+   "radius_m": 23.6,
+   "azimuth_deg": 243.3,
+   "xy_m": [
+    -21.084,
+    -10.604
+   ]
+  },
+  {
+   "id": "R3_A268.5",
+   "ring": 3,
+   "radius_m": 23.6,
+   "azimuth_deg": 268.5,
+   "xy_m": [
+    -23.592,
+    -0.618
+   ]
+  },
+  {
+   "id": "R3_A321",
+   "ring": 3,
+   "radius_m": 23.6,
+   "azimuth_deg": 321,
+   "xy_m": [
+    -14.852,
+    18.341
+   ]
+  },
+  {
+   "id": "R4_A57",
+   "ring": 4,
+   "radius_m": 19.1,
+   "azimuth_deg": 57,
+   "xy_m": [
+    16.019,
+    10.403
+   ]
+  },
+  {
+   "id": "R4_A102.5",
+   "ring": 4,
+   "radius_m": 19.1,
+   "azimuth_deg": 102.5,
+   "xy_m": [
+    18.647,
+    -4.134
+   ]
+  },
+  {
+   "id": "R4_A126",
+   "ring": 4,
+   "radius_m": 19.1,
+   "azimuth_deg": 126,
+   "xy_m": [
+    15.452,
+    -11.227
+   ]
+  },
+  {
+   "id": "R4_A191.5",
+   "ring": 4,
+   "radius_m": 19.1,
+   "azimuth_deg": 191.5,
+   "xy_m": [
+    -3.808,
+    -18.717
+   ]
+  },
+  {
+   "id": "R4_A231.5",
+   "ring": 4,
+   "radius_m": 19.1,
+   "azimuth_deg": 231.5,
+   "xy_m": [
+    -14.948,
+    -11.89
+   ]
+  },
+  {
+   "id": "R4_A243.3",
+   "ring": 4,
+   "radius_m": 19.1,
+   "azimuth_deg": 243.3,
+   "xy_m": [
+    -17.063,
+    -8.582
+   ]
+  },
+  {
+   "id": "R4_A268.5",
+   "ring": 4,
+   "radius_m": 19.1,
+   "azimuth_deg": 268.5,
+   "xy_m": [
+    -19.093,
+    -0.5
+   ]
+  },
+  {
+   "id": "R4_A321",
+   "ring": 4,
+   "radius_m": 19.1,
+   "azimuth_deg": 321,
+   "xy_m": [
+    -12.02,
+    14.843
+   ]
+  },
+  {
+   "id": "R5_A57",
+   "ring": 5,
+   "radius_m": 14.8,
+   "azimuth_deg": 57,
+   "xy_m": [
+    12.412,
+    8.061
+   ]
+  },
+  {
+   "id": "R5_A102.5",
+   "ring": 5,
+   "radius_m": 14.8,
+   "azimuth_deg": 102.5,
+   "xy_m": [
+    14.449,
+    -3.203
+   ]
+  },
+  {
+   "id": "R5_A126",
+   "ring": 5,
+   "radius_m": 14.8,
+   "azimuth_deg": 126,
+   "xy_m": [
+    11.973,
+    -8.699
+   ]
+  },
+  {
+   "id": "R5_A191.5",
+   "ring": 5,
+   "radius_m": 14.8,
+   "azimuth_deg": 191.5,
+   "xy_m": [
+    -2.951,
+    -14.503
+   ]
+  },
+  {
+   "id": "R5_A231.5",
+   "ring": 5,
+   "radius_m": 14.8,
+   "azimuth_deg": 231.5,
+   "xy_m": [
+    -11.583,
+    -9.213
+   ]
+  },
+  {
+   "id": "R5_A243.3",
+   "ring": 5,
+   "radius_m": 14.8,
+   "azimuth_deg": 243.3,
+   "xy_m": [
+    -13.222,
+    -6.65
+   ]
+  },
+  {
+   "id": "R5_A268.5",
+   "ring": 5,
+   "radius_m": 14.8,
+   "azimuth_deg": 268.5,
+   "xy_m": [
+    -14.795,
+    -0.387
+   ]
+  },
+  {
+   "id": "R5_A321",
+   "ring": 5,
+   "radius_m": 14.8,
+   "azimuth_deg": 321,
+   "xy_m": [
+    -9.314,
+    11.502
+   ]
+  },
+  {
+   "id": "R6_A57",
+   "ring": 6,
+   "radius_m": 9.7,
+   "azimuth_deg": 57,
+   "xy_m": [
+    8.135,
+    5.283
+   ]
+  },
+  {
+   "id": "R6_A102.5",
+   "ring": 6,
+   "radius_m": 9.7,
+   "azimuth_deg": 102.5,
+   "xy_m": [
+    9.47,
+    -2.099
+   ]
+  },
+  {
+   "id": "R6_A126",
+   "ring": 6,
+   "radius_m": 9.7,
+   "azimuth_deg": 126,
+   "xy_m": [
+    7.847,
+    -5.702
+   ]
+  },
+  {
+   "id": "R6_A191.5",
+   "ring": 6,
+   "radius_m": 9.7,
+   "azimuth_deg": 191.5,
+   "xy_m": [
+    -1.934,
+    -9.505
+   ]
+  },
+  {
+   "id": "R6_A231.5",
+   "ring": 6,
+   "radius_m": 9.7,
+   "azimuth_deg": 231.5,
+   "xy_m": [
+    -7.591,
+    -6.038
+   ]
+  },
+  {
+   "id": "R6_A243.3",
+   "ring": 6,
+   "radius_m": 9.7,
+   "azimuth_deg": 243.3,
+   "xy_m": [
+    -8.666,
+    -4.358
+   ]
+  },
+  {
+   "id": "R6_A268.5",
+   "ring": 6,
+   "radius_m": 9.7,
+   "azimuth_deg": 268.5,
+   "xy_m": [
+    -9.697,
+    -0.254
+   ]
+  },
+  {
+   "id": "R6_A321",
+   "ring": 6,
+   "radius_m": 9.7,
+   "azimuth_deg": 321,
+   "xy_m": [
+    -6.104,
+    7.538
+   ]
+  }
+ ],
+ "edges_established": [
+  {
+   "from": "R0_A57",
+   "to": "R0_A102.5",
+   "kind": "circumferential",
+   "status": "established"
+  },
+  {
+   "from": "R0_A102.5",
+   "to": "R0_A126",
+   "kind": "circumferential",
+   "status": "established"
+  },
+  {
+   "from": "R0_A126",
+   "to": "R0_A191.5",
+   "kind": "circumferential",
+   "status": "established"
+  },
+  {
+   "from": "R0_A191.5",
+   "to": "R0_A231.5",
+   "kind": "circumferential",
+   "status": "established"
+  },
+  {
+   "from": "R0_A231.5",
+   "to": "R0_A243.3",
+   "kind": "circumferential",
+   "status": "established"
+  },
+  {
+   "from": "R0_A243.3",
+   "to": "R0_A268.5",
+   "kind": "circumferential",
+   "status": "established"
+  },
+  {
+   "from": "R0_A268.5",
+   "to": "R0_A321",
+   "kind": "circumferential",
+   "status": "established"
+  },
+  {
+   "from": "R0_A321",
+   "to": "R0_A57",
+   "kind": "circumferential",
+   "status": "established"
+  },
+  {
+   "from": "R1_A57",
+   "to": "R1_A102.5",
+   "kind": "circumferential",
+   "status": "established"
+  },
+  {
+   "from": "R1_A102.5",
+   "to": "R1_A126",
+   "kind": "circumferential",
+   "status": "established"
+  },
+  {
+   "from": "R1_A126",
+   "to": "R1_A191.5",
+   "kind": "circumferential",
+   "status": "established"
+  },
+  {
+   "from": "R1_A191.5",
+   "to": "R1_A231.5",
+   "kind": "circumferential",
+   "status": "established"
+  },
+  {
+   "from": "R1_A231.5",
+   "to": "R1_A243.3",
+   "kind": "circumferential",
+   "status": "established"
+  },
+  {
+   "from": "R1_A243.3",
+   "to": "R1_A268.5",
+   "kind": "circumferential",
+   "status": "established"
+  },
+  {
+   "from": "R1_A268.5",
+   "to": "R1_A321",
+   "kind": "circumferential",
+   "status": "established"
+  },
+  {
+   "from": "R1_A321",
+   "to": "R1_A57",
+   "kind": "circumferential",
+   "status": "established"
+  },
+  {
+   "from": "R2_A57",
+   "to": "R2_A102.5",
+   "kind": "circumferential",
+   "status": "established"
+  },
+  {
+   "from": "R2_A102.5",
+   "to": "R2_A126",
+   "kind": "circumferential",
+   "status": "established"
+  },
+  {
+   "from": "R2_A126",
+   "to": "R2_A191.5",
+   "kind": "circumferential",
+   "status": "established"
+  },
+  {
+   "from": "R2_A191.5",
+   "to": "R2_A231.5",
+   "kind": "circumferential",
+   "status": "established"
+  },
+  {
+   "from": "R2_A231.5",
+   "to": "R2_A243.3",
+   "kind": "circumferential",
+   "status": "established"
+  },
+  {
+   "from": "R2_A243.3",
+   "to": "R2_A268.5",
+   "kind": "circumferential",
+   "status": "established"
+  },
+  {
+   "from": "R2_A268.5",
+   "to": "R2_A321",
+   "kind": "circumferential",
+   "status": "established"
+  },
+  {
+   "from": "R2_A321",
+   "to": "R2_A57",
+   "kind": "circumferential",
+   "status": "established"
+  },
+  {
+   "from": "R3_A57",
+   "to": "R3_A102.5",
+   "kind": "circumferential",
+   "status": "established"
+  },
+  {
+   "from": "R3_A102.5",
+   "to": "R3_A126",
+   "kind": "circumferential",
+   "status": "established"
+  },
+  {
+   "from": "R3_A126",
+   "to": "R3_A191.5",
+   "kind": "circumferential",
+   "status": "established"
+  },
+  {
+   "from": "R3_A191.5",
+   "to": "R3_A231.5",
+   "kind": "circumferential",
+   "status": "established"
+  },
+  {
+   "from": "R3_A231.5",
+   "to": "R3_A243.3",
+   "kind": "circumferential",
+   "status": "established"
+  },
+  {
+   "from": "R3_A243.3",
+   "to": "R3_A268.5",
+   "kind": "circumferential",
+   "status": "established"
+  },
+  {
+   "from": "R3_A268.5",
+   "to": "R3_A321",
+   "kind": "circumferential",
+   "status": "established"
+  },
+  {
+   "from": "R3_A321",
+   "to": "R3_A57",
+   "kind": "circumferential",
+   "status": "established"
+  },
+  {
+   "from": "R4_A57",
+   "to": "R4_A102.5",
+   "kind": "circumferential",
+   "status": "established"
+  },
+  {
+   "from": "R4_A102.5",
+   "to": "R4_A126",
+   "kind": "circumferential",
+   "status": "established"
+  },
+  {
+   "from": "R4_A126",
+   "to": "R4_A191.5",
+   "kind": "circumferential",
+   "status": "established"
+  },
+  {
+   "from": "R4_A191.5",
+   "to": "R4_A231.5",
+   "kind": "circumferential",
+   "status": "established"
+  },
+  {
+   "from": "R4_A231.5",
+   "to": "R4_A243.3",
+   "kind": "circumferential",
+   "status": "established"
+  },
+  {
+   "from": "R4_A243.3",
+   "to": "R4_A268.5",
+   "kind": "circumferential",
+   "status": "established"
+  },
+  {
+   "from": "R4_A268.5",
+   "to": "R4_A321",
+   "kind": "circumferential",
+   "status": "established"
+  },
+  {
+   "from": "R4_A321",
+   "to": "R4_A57",
+   "kind": "circumferential",
+   "status": "established"
+  },
+  {
+   "from": "R5_A57",
+   "to": "R5_A102.5",
+   "kind": "circumferential",
+   "status": "established"
+  },
+  {
+   "from": "R5_A102.5",
+   "to": "R5_A126",
+   "kind": "circumferential",
+   "status": "established"
+  },
+  {
+   "from": "R5_A126",
+   "to": "R5_A191.5",
+   "kind": "circumferential",
+   "status": "established"
+  },
+  {
+   "from": "R5_A191.5",
+   "to": "R5_A231.5",
+   "kind": "circumferential",
+   "status": "established"
+  },
+  {
+   "from": "R5_A231.5",
+   "to": "R5_A243.3",
+   "kind": "circumferential",
+   "status": "established"
+  },
+  {
+   "from": "R5_A243.3",
+   "to": "R5_A268.5",
+   "kind": "circumferential",
+   "status": "established"
+  },
+  {
+   "from": "R5_A268.5",
+   "to": "R5_A321",
+   "kind": "circumferential",
+   "status": "established"
+  },
+  {
+   "from": "R5_A321",
+   "to": "R5_A57",
+   "kind": "circumferential",
+   "status": "established"
+  },
+  {
+   "from": "R6_A57",
+   "to": "R6_A102.5",
+   "kind": "circumferential",
+   "status": "established"
+  },
+  {
+   "from": "R6_A102.5",
+   "to": "R6_A126",
+   "kind": "circumferential",
+   "status": "established"
+  },
+  {
+   "from": "R6_A126",
+   "to": "R6_A191.5",
+   "kind": "circumferential",
+   "status": "established"
+  },
+  {
+   "from": "R6_A191.5",
+   "to": "R6_A231.5",
+   "kind": "circumferential",
+   "status": "established"
+  },
+  {
+   "from": "R6_A231.5",
+   "to": "R6_A243.3",
+   "kind": "circumferential",
+   "status": "established"
+  },
+  {
+   "from": "R6_A243.3",
+   "to": "R6_A268.5",
+   "kind": "circumferential",
+   "status": "established"
+  },
+  {
+   "from": "R6_A268.5",
+   "to": "R6_A321",
+   "kind": "circumferential",
+   "status": "established"
+  },
+  {
+   "from": "R6_A321",
+   "to": "R6_A57",
+   "kind": "circumferential",
+   "status": "established"
+  }
+ ],
+ "edges_unresolved": [
+  {
+   "from": "R0_A57",
+   "to": "R1_A57",
+   "kind": "radial",
+   "status": "unresolved_per_wall_span"
+  },
+  {
+   "from": "R1_A57",
+   "to": "R2_A57",
+   "kind": "radial",
+   "status": "unresolved_per_wall_span"
+  },
+  {
+   "from": "R2_A57",
+   "to": "R3_A57",
+   "kind": "radial",
+   "status": "unresolved_per_wall_span"
+  },
+  {
+   "from": "R3_A57",
+   "to": "R4_A57",
+   "kind": "radial",
+   "status": "unresolved_per_wall_span"
+  },
+  {
+   "from": "R4_A57",
+   "to": "R5_A57",
+   "kind": "radial",
+   "status": "unresolved_per_wall_span"
+  },
+  {
+   "from": "R5_A57",
+   "to": "R6_A57",
+   "kind": "radial",
+   "status": "unresolved_per_wall_span"
+  },
+  {
+   "from": "R0_A102.5",
+   "to": "R1_A102.5",
+   "kind": "radial",
+   "status": "unresolved_per_wall_span"
+  },
+  {
+   "from": "R1_A102.5",
+   "to": "R2_A102.5",
+   "kind": "radial",
+   "status": "unresolved_per_wall_span"
+  },
+  {
+   "from": "R2_A102.5",
+   "to": "R3_A102.5",
+   "kind": "radial",
+   "status": "unresolved_per_wall_span"
+  },
+  {
+   "from": "R3_A102.5",
+   "to": "R4_A102.5",
+   "kind": "radial",
+   "status": "unresolved_per_wall_span"
+  },
+  {
+   "from": "R4_A102.5",
+   "to": "R5_A102.5",
+   "kind": "radial",
+   "status": "unresolved_per_wall_span"
+  },
+  {
+   "from": "R5_A102.5",
+   "to": "R6_A102.5",
+   "kind": "radial",
+   "status": "unresolved_per_wall_span"
+  },
+  {
+   "from": "R0_A126",
+   "to": "R1_A126",
+   "kind": "radial",
+   "status": "unresolved_per_wall_span"
+  },
+  {
+   "from": "R1_A126",
+   "to": "R2_A126",
+   "kind": "radial",
+   "status": "unresolved_per_wall_span"
+  },
+  {
+   "from": "R2_A126",
+   "to": "R3_A126",
+   "kind": "radial",
+   "status": "unresolved_per_wall_span"
+  },
+  {
+   "from": "R3_A126",
+   "to": "R4_A126",
+   "kind": "radial",
+   "status": "unresolved_per_wall_span"
+  },
+  {
+   "from": "R4_A126",
+   "to": "R5_A126",
+   "kind": "radial",
+   "status": "unresolved_per_wall_span"
+  },
+  {
+   "from": "R5_A126",
+   "to": "R6_A126",
+   "kind": "radial",
+   "status": "unresolved_per_wall_span"
+  },
+  {
+   "from": "R0_A191.5",
+   "to": "R1_A191.5",
+   "kind": "radial",
+   "status": "unresolved_per_wall_span"
+  },
+  {
+   "from": "R1_A191.5",
+   "to": "R2_A191.5",
+   "kind": "radial",
+   "status": "unresolved_per_wall_span"
+  },
+  {
+   "from": "R2_A191.5",
+   "to": "R3_A191.5",
+   "kind": "radial",
+   "status": "unresolved_per_wall_span"
+  },
+  {
+   "from": "R3_A191.5",
+   "to": "R4_A191.5",
+   "kind": "radial",
+   "status": "unresolved_per_wall_span"
+  },
+  {
+   "from": "R4_A191.5",
+   "to": "R5_A191.5",
+   "kind": "radial",
+   "status": "unresolved_per_wall_span"
+  },
+  {
+   "from": "R5_A191.5",
+   "to": "R6_A191.5",
+   "kind": "radial",
+   "status": "unresolved_per_wall_span"
+  },
+  {
+   "from": "R0_A231.5",
+   "to": "R1_A231.5",
+   "kind": "radial",
+   "status": "unresolved_per_wall_span"
+  },
+  {
+   "from": "R1_A231.5",
+   "to": "R2_A231.5",
+   "kind": "radial",
+   "status": "unresolved_per_wall_span"
+  },
+  {
+   "from": "R2_A231.5",
+   "to": "R3_A231.5",
+   "kind": "radial",
+   "status": "unresolved_per_wall_span"
+  },
+  {
+   "from": "R3_A231.5",
+   "to": "R4_A231.5",
+   "kind": "radial",
+   "status": "unresolved_per_wall_span"
+  },
+  {
+   "from": "R4_A231.5",
+   "to": "R5_A231.5",
+   "kind": "radial",
+   "status": "unresolved_per_wall_span"
+  },
+  {
+   "from": "R5_A231.5",
+   "to": "R6_A231.5",
+   "kind": "radial",
+   "status": "unresolved_per_wall_span"
+  },
+  {
+   "from": "R0_A243.3",
+   "to": "R1_A243.3",
+   "kind": "radial",
+   "status": "unresolved_per_wall_span"
+  },
+  {
+   "from": "R1_A243.3",
+   "to": "R2_A243.3",
+   "kind": "radial",
+   "status": "unresolved_per_wall_span"
+  },
+  {
+   "from": "R2_A243.3",
+   "to": "R3_A243.3",
+   "kind": "radial",
+   "status": "unresolved_per_wall_span"
+  },
+  {
+   "from": "R3_A243.3",
+   "to": "R4_A243.3",
+   "kind": "radial",
+   "status": "unresolved_per_wall_span"
+  },
+  {
+   "from": "R4_A243.3",
+   "to": "R5_A243.3",
+   "kind": "radial",
+   "status": "unresolved_per_wall_span"
+  },
+  {
+   "from": "R5_A243.3",
+   "to": "R6_A243.3",
+   "kind": "radial",
+   "status": "unresolved_per_wall_span"
+  },
+  {
+   "from": "R0_A268.5",
+   "to": "R1_A268.5",
+   "kind": "radial",
+   "status": "unresolved_per_wall_span"
+  },
+  {
+   "from": "R1_A268.5",
+   "to": "R2_A268.5",
+   "kind": "radial",
+   "status": "unresolved_per_wall_span"
+  },
+  {
+   "from": "R2_A268.5",
+   "to": "R3_A268.5",
+   "kind": "radial",
+   "status": "unresolved_per_wall_span"
+  },
+  {
+   "from": "R3_A268.5",
+   "to": "R4_A268.5",
+   "kind": "radial",
+   "status": "unresolved_per_wall_span"
+  },
+  {
+   "from": "R4_A268.5",
+   "to": "R5_A268.5",
+   "kind": "radial",
+   "status": "unresolved_per_wall_span"
+  },
+  {
+   "from": "R5_A268.5",
+   "to": "R6_A268.5",
+   "kind": "radial",
+   "status": "unresolved_per_wall_span"
+  },
+  {
+   "from": "R0_A321",
+   "to": "R1_A321",
+   "kind": "radial",
+   "status": "unresolved_per_wall_span"
+  },
+  {
+   "from": "R1_A321",
+   "to": "R2_A321",
+   "kind": "radial",
+   "status": "unresolved_per_wall_span"
+  },
+  {
+   "from": "R2_A321",
+   "to": "R3_A321",
+   "kind": "radial",
+   "status": "unresolved_per_wall_span"
+  },
+  {
+   "from": "R3_A321",
+   "to": "R4_A321",
+   "kind": "radial",
+   "status": "unresolved_per_wall_span"
+  },
+  {
+   "from": "R4_A321",
+   "to": "R5_A321",
+   "kind": "radial",
+   "status": "unresolved_per_wall_span"
+  },
+  {
+   "from": "R5_A321",
+   "to": "R6_A321",
+   "kind": "radial",
+   "status": "unresolved_per_wall_span"
+  }
+ ],
+ "faces_candidate": [
+  {
+   "corners": [
+    "R0_A57",
+    "R0_A102.5",
+    "R1_A102.5",
+    "R1_A57"
+   ],
+   "status": "candidate_unresolved"
+  },
+  {
+   "corners": [
+    "R0_A102.5",
+    "R0_A126",
+    "R1_A126",
+    "R1_A102.5"
+   ],
+   "status": "candidate_unresolved"
+  },
+  {
+   "corners": [
+    "R0_A126",
+    "R0_A191.5",
+    "R1_A191.5",
+    "R1_A126"
+   ],
+   "status": "candidate_unresolved"
+  },
+  {
+   "corners": [
+    "R0_A191.5",
+    "R0_A231.5",
+    "R1_A231.5",
+    "R1_A191.5"
+   ],
+   "status": "candidate_unresolved"
+  },
+  {
+   "corners": [
+    "R0_A231.5",
+    "R0_A243.3",
+    "R1_A243.3",
+    "R1_A231.5"
+   ],
+   "status": "candidate_unresolved"
+  },
+  {
+   "corners": [
+    "R0_A243.3",
+    "R0_A268.5",
+    "R1_A268.5",
+    "R1_A243.3"
+   ],
+   "status": "candidate_unresolved"
+  },
+  {
+   "corners": [
+    "R0_A268.5",
+    "R0_A321",
+    "R1_A321",
+    "R1_A268.5"
+   ],
+   "status": "candidate_unresolved"
+  },
+  {
+   "corners": [
+    "R0_A321",
+    "R0_A57",
+    "R1_A57",
+    "R1_A321"
+   ],
+   "status": "candidate_unresolved"
+  },
+  {
+   "corners": [
+    "R1_A57",
+    "R1_A102.5",
+    "R2_A102.5",
+    "R2_A57"
+   ],
+   "status": "candidate_unresolved"
+  },
+  {
+   "corners": [
+    "R1_A102.5",
+    "R1_A126",
+    "R2_A126",
+    "R2_A102.5"
+   ],
+   "status": "candidate_unresolved"
+  },
+  {
+   "corners": [
+    "R1_A126",
+    "R1_A191.5",
+    "R2_A191.5",
+    "R2_A126"
+   ],
+   "status": "candidate_unresolved"
+  },
+  {
+   "corners": [
+    "R1_A191.5",
+    "R1_A231.5",
+    "R2_A231.5",
+    "R2_A191.5"
+   ],
+   "status": "candidate_unresolved"
+  },
+  {
+   "corners": [
+    "R1_A231.5",
+    "R1_A243.3",
+    "R2_A243.3",
+    "R2_A231.5"
+   ],
+   "status": "candidate_unresolved"
+  },
+  {
+   "corners": [
+    "R1_A243.3",
+    "R1_A268.5",
+    "R2_A268.5",
+    "R2_A243.3"
+   ],
+   "status": "candidate_unresolved"
+  },
+  {
+   "corners": [
+    "R1_A268.5",
+    "R1_A321",
+    "R2_A321",
+    "R2_A268.5"
+   ],
+   "status": "candidate_unresolved"
+  },
+  {
+   "corners": [
+    "R1_A321",
+    "R1_A57",
+    "R2_A57",
+    "R2_A321"
+   ],
+   "status": "candidate_unresolved"
+  },
+  {
+   "corners": [
+    "R2_A57",
+    "R2_A102.5",
+    "R3_A102.5",
+    "R3_A57"
+   ],
+   "status": "candidate_unresolved"
+  },
+  {
+   "corners": [
+    "R2_A102.5",
+    "R2_A126",
+    "R3_A126",
+    "R3_A102.5"
+   ],
+   "status": "candidate_unresolved"
+  },
+  {
+   "corners": [
+    "R2_A126",
+    "R2_A191.5",
+    "R3_A191.5",
+    "R3_A126"
+   ],
+   "status": "candidate_unresolved"
+  },
+  {
+   "corners": [
+    "R2_A191.5",
+    "R2_A231.5",
+    "R3_A231.5",
+    "R3_A191.5"
+   ],
+   "status": "candidate_unresolved"
+  },
+  {
+   "corners": [
+    "R2_A231.5",
+    "R2_A243.3",
+    "R3_A243.3",
+    "R3_A231.5"
+   ],
+   "status": "candidate_unresolved"
+  },
+  {
+   "corners": [
+    "R2_A243.3",
+    "R2_A268.5",
+    "R3_A268.5",
+    "R3_A243.3"
+   ],
+   "status": "candidate_unresolved"
+  },
+  {
+   "corners": [
+    "R2_A268.5",
+    "R2_A321",
+    "R3_A321",
+    "R3_A268.5"
+   ],
+   "status": "candidate_unresolved"
+  },
+  {
+   "corners": [
+    "R2_A321",
+    "R2_A57",
+    "R3_A57",
+    "R3_A321"
+   ],
+   "status": "candidate_unresolved"
+  },
+  {
+   "corners": [
+    "R3_A57",
+    "R3_A102.5",
+    "R4_A102.5",
+    "R4_A57"
+   ],
+   "status": "candidate_unresolved"
+  },
+  {
+   "corners": [
+    "R3_A102.5",
+    "R3_A126",
+    "R4_A126",
+    "R4_A102.5"
+   ],
+   "status": "candidate_unresolved"
+  },
+  {
+   "corners": [
+    "R3_A126",
+    "R3_A191.5",
+    "R4_A191.5",
+    "R4_A126"
+   ],
+   "status": "candidate_unresolved"
+  },
+  {
+   "corners": [
+    "R3_A191.5",
+    "R3_A231.5",
+    "R4_A231.5",
+    "R4_A191.5"
+   ],
+   "status": "candidate_unresolved"
+  },
+  {
+   "corners": [
+    "R3_A231.5",
+    "R3_A243.3",
+    "R4_A243.3",
+    "R4_A231.5"
+   ],
+   "status": "candidate_unresolved"
+  },
+  {
+   "corners": [
+    "R3_A243.3",
+    "R3_A268.5",
+    "R4_A268.5",
+    "R4_A243.3"
+   ],
+   "status": "candidate_unresolved"
+  },
+  {
+   "corners": [
+    "R3_A268.5",
+    "R3_A321",
+    "R4_A321",
+    "R4_A268.5"
+   ],
+   "status": "candidate_unresolved"
+  },
+  {
+   "corners": [
+    "R3_A321",
+    "R3_A57",
+    "R4_A57",
+    "R4_A321"
+   ],
+   "status": "candidate_unresolved"
+  },
+  {
+   "corners": [
+    "R4_A57",
+    "R4_A102.5",
+    "R5_A102.5",
+    "R5_A57"
+   ],
+   "status": "candidate_unresolved"
+  },
+  {
+   "corners": [
+    "R4_A102.5",
+    "R4_A126",
+    "R5_A126",
+    "R5_A102.5"
+   ],
+   "status": "candidate_unresolved"
+  },
+  {
+   "corners": [
+    "R4_A126",
+    "R4_A191.5",
+    "R5_A191.5",
+    "R5_A126"
+   ],
+   "status": "candidate_unresolved"
+  },
+  {
+   "corners": [
+    "R4_A191.5",
+    "R4_A231.5",
+    "R5_A231.5",
+    "R5_A191.5"
+   ],
+   "status": "candidate_unresolved"
+  },
+  {
+   "corners": [
+    "R4_A231.5",
+    "R4_A243.3",
+    "R5_A243.3",
+    "R5_A231.5"
+   ],
+   "status": "candidate_unresolved"
+  },
+  {
+   "corners": [
+    "R4_A243.3",
+    "R4_A268.5",
+    "R5_A268.5",
+    "R5_A243.3"
+   ],
+   "status": "candidate_unresolved"
+  },
+  {
+   "corners": [
+    "R4_A268.5",
+    "R4_A321",
+    "R5_A321",
+    "R5_A268.5"
+   ],
+   "status": "candidate_unresolved"
+  },
+  {
+   "corners": [
+    "R4_A321",
+    "R4_A57",
+    "R5_A57",
+    "R5_A321"
+   ],
+   "status": "candidate_unresolved"
+  },
+  {
+   "corners": [
+    "R5_A57",
+    "R5_A102.5",
+    "R6_A102.5",
+    "R6_A57"
+   ],
+   "status": "candidate_unresolved"
+  },
+  {
+   "corners": [
+    "R5_A102.5",
+    "R5_A126",
+    "R6_A126",
+    "R6_A102.5"
+   ],
+   "status": "candidate_unresolved"
+  },
+  {
+   "corners": [
+    "R5_A126",
+    "R5_A191.5",
+    "R6_A191.5",
+    "R6_A126"
+   ],
+   "status": "candidate_unresolved"
+  },
+  {
+   "corners": [
+    "R5_A191.5",
+    "R5_A231.5",
+    "R6_A231.5",
+    "R6_A191.5"
+   ],
+   "status": "candidate_unresolved"
+  },
+  {
+   "corners": [
+    "R5_A231.5",
+    "R5_A243.3",
+    "R6_A243.3",
+    "R6_A231.5"
+   ],
+   "status": "candidate_unresolved"
+  },
+  {
+   "corners": [
+    "R5_A243.3",
+    "R5_A268.5",
+    "R6_A268.5",
+    "R6_A243.3"
+   ],
+   "status": "candidate_unresolved"
+  },
+  {
+   "corners": [
+    "R5_A268.5",
+    "R5_A321",
+    "R6_A321",
+    "R6_A268.5"
+   ],
+   "status": "candidate_unresolved"
+  },
+  {
+   "corners": [
+    "R5_A321",
+    "R5_A57",
+    "R6_A57",
+    "R6_A321"
+   ],
+   "status": "candidate_unresolved"
+  }
+ ],
+ "unresolved_items": [
+  "per-wall ring spans for all 8 published radial azimuths",
+  "azimuths of remaining ~26-28 radial walls (paper counts ~34-36)",
+  "ancient (reconstructed) orientations - not attempted in this run",
+  "gate widths/edges as graph elements - azimuths recorded, not graphed"
+ ]
+}
