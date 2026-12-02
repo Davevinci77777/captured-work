@@ -15,3 +15,10 @@ Prereg frozen before the run: `DIMATH_ANCIENT_004_PREREG_FROZEN_2026-12-02.md` (
 3. **Exact recovery is common:** 25 of 36 √2 pairs and 22 of 36 π pairs round-trip with zero error — most architecture pairs communicate these values losslessly at their historical digit budgets.
 
 **Boundaries:** budgets are the historically attested ones where known (Babylonian tablet, Chinese 3-place illustrative, Maya 2-place constructed); arithmetic exact-rational (002/003 caveat stands — six historical multiplication procedures not implemented). No civilization ranking: "coarser/finer" describes digit budgets for these two values, not mathematical capability.
+
+## Correction addendum (2026-12-02, ChatGPT cross-audit catches, credited; Athena's miscounts owned)
+
+1. **Exact-recovery counts corrected.** Published: 25/36 (√2), 22/36 (π). Recounted from the output JSON: **26/36 (√2), 20/36 (π)**. Athena's counting error; ChatGPT's reproduction is correct.
+2. **Maya row:** all zeros for √2 only. For π, Maya→Egyptian (2.5e-3) and Maya→Chinese (2.5e-3) are nonzero. The unqualified "Maya row is all zeros" statement is corrected.
+3. **Coarsest-link rule narrowed** (adopted wording): transfer loss depends on the source representation, destination encoding rule, value being transferred, and transformation applied. Nominal digit budget alone is insufficient to predict it. The universal coarsest-link rule is NOT established.
+4. **Measurement renamed:** what 004 measures is exact recovery of the *transformed* value at source resolution, not unrestricted recovery of the original information.
