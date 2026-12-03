@@ -197,9 +197,32 @@ def run_one(L, beta, seed=20261202, therm=500, nmeas_sweeps=2000, meas_every=10,
         np.save(os.path.join(ckpt_dir, f'config_L{L}_b{beta}.npy'), U)
     return res
 
+def atomic_dump(obj, path):
+    tmp = path + '.tmp'
+    with open(tmp, 'w') as f:
+        json.dump(obj, f, indent=1); f.flush(); os.fsync(f.fileno())
+    os.replace(tmp, path)
+
+def checkpoint_valid(ckpt, L, beta):
+    p = os.path.join(ckpt, f'config_L{L}_b{beta}.npy')
+    if not os.path.exists(p):
+        return False
+    try:
+        arr = np.load(p)
+        return arr.shape == (4, L**4, 3, 3)
+    except Exception:
+        return False
+
 if __name__ == '__main__':
+    import fcntl
     ckpt = os.path.expanduser('~/workspace/ym-sim/longrun_stage1')
     os.makedirs(ckpt, exist_ok=True)
+    lockf = open(os.path.join(ckpt, 'runner.lock'), 'a+')
+    try:
+        fcntl.flock(lockf, fcntl.LOCK_EX | fcntl.LOCK_NB)
+    except BlockingIOError:
+        print('another Stage 1 runner holds the lock; exiting (single-worker enforcement)', flush=True)
+        sys.exit(0)
     outfile = os.path.join(ckpt, 'stage1_results.json')
     results = {}
     if os.path.exists(outfile):
@@ -210,11 +233,14 @@ if __name__ == '__main__':
     for (L, beta) in jobs:
         key = f'L{L}_b{beta}'
         if key in results:
-            print(f'skip {key} (checkpointed)', flush=True); continue
+            if checkpoint_valid(ckpt, L, beta):
+                print(f'skip {key} (checkpointed + validated)', flush=True); continue
+            print(f'WARNING {key}: result present but checkpoint missing/invalid; re-running', flush=True)
+            del results[key]
         t0 = time.time()
         r = run_one(L, beta, ckpt_dir=ckpt)
         r['wall_seconds'] = time.time()-t0
         results[key] = r
-        json.dump(results, open(outfile, 'w'), indent=1)
+        atomic_dump(results, outfile)
         print(f"{key}: plaq(1-ReTr/3)={r['plaquette_1minusReTr3_mean']:.4f} acc={r['acceptance']:.3f} wall={r['wall_seconds']:.0f}s", flush=True)
     print('STAGE1 DONE', flush=True)

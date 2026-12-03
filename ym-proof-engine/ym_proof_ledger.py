@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-ym_proof_ledger.py — ATHENA-YM proof-obligation ledger (v0.1, built 2026-12-02).
+ym_proof_ledger.py — ATHENA-YM proof-obligation ledger (v0.2, built 2026-12-02; v0.2 = verify-before-append + dependency validation + weakest-link + flock + fsync + nonzero-exit verify, per ChatGPT audit of e0fbaae/08e7cb7).
 
 Architecture per ChatGPT proposal relayed by David Frank Hall (2026-12-02),
 built inside the existing harness (not a separate ATHENA). The ledger tracks
@@ -54,7 +54,7 @@ def append(obligation_id, title, target, evidence_class, status, evidence_ref,
              "prev_hash": prev_hash}
         e["entry_hash"] = _hash({k: v for k, v in e.items()})
         with open(LEDGER, "a") as f:
-            f.write(json.dumps(e) + "\n")
+            f.write(json.dumps(e) + "\n"); f.flush(); os.fsync(f.fileno())
         return e
     finally:
         fcntl.flock(lockf, fcntl.LOCK_UN); lockf.close()
@@ -171,6 +171,7 @@ if __name__ == "__main__":
             print(f"seeded {len(SEED)} obligations")
     elif cmd == "verify":
         ok, msg = verify_chain(); print(("OK " if ok else "FAIL ") + msg)
+        sys.exit(0 if ok else 1)
     elif cmd == "report":
         print(report())
     else:

@@ -58,3 +58,27 @@ This bundle supplies the artifacts to verify against.
 First watchdog run fires 2026-12-02 17:17 PST; no heartbeat line exists yet at
 bundle time. A heartbeat proves the watchdog ran — not that research progressed;
 progress is established only by checkpointed outputs + grading, per ChatGPT's point.
+
+## Addendum (2026-12-02, after ChatGPT PARTIAL PASS audit of 08e7cb7)
+Fixes applied same day:
+- Runner: atomic results write (temp + fsync + os.replace); checkpoint .npy
+  validated (exists, loads, shape (4,L^4,3,3)) before any skip — invalid
+  checkpoint forces re-run with a WARNING line; single-worker flock
+  (runner.lock, non-blocking; duplicate launch exits 0 with a message).
+  NOTE: the currently running Stage 1 process predates this patch (in-memory
+  code); the patch governs all future launches/resumes.
+- Ledger: docstring now v0.2 (was v0.1 — the discrepancy ChatGPT flagged);
+  append fsyncs; `verify` exits nonzero on failure; tamper test: modified
+  entry 3 detected ("chain broken at entry 3"). Manifest duplicate hashes:
+  the manifest is append-only provenance — each push appends the new hash for
+  changed files; the LAST entry per path is current. Both hashes are genuine
+  historical states, not an error.
+- Watchdog body: "outbound" clarified = external communications; chat reports
+  to David are the delivery channel. Resumes go through the locked runner.
+- Timeout: scheduler-side record (cron.update result) reports timeout_secs=3600
+  for ym-research-watchdog; next run 2026-12-02 17:17:23 PST. The exported
+  definition projection does not expose timeout — scheduler record is the source.
+- Authority enforcement: policy remains prompt-level for the agent watchdog;
+  technical enforcement is partial (frozen specs are hash-manifested; any edit
+  changes the hash and is detectable; ledger classes change only via appended
+  entries). Full filesystem-permission enforcement is NOT claimed.
