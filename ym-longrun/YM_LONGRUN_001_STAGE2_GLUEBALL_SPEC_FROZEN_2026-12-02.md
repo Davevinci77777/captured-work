@@ -21,3 +21,6 @@ Spatial Wilson loops at each timeslice, summed over all spatial sites and averag
 - Primary: m(0⁺⁺)·a per (L,β) from plateaus; ratio m(0⁺⁺)/√σ using Stage 1's σ at the same (L,β) — literature ≈ 3.5–3.7. PASS = ratio reproduced within combined errors at ≥2 of 3 β values on L=12. Anything else recorded as measured, with cause.
 - The qudit d=8 construction is a **separate** experiment (YM-QUTRIT-001 lineage); this stage supplies a ≥8-operator correlator basis but does not by itself establish any qudit claim.
 - Boundaries unchanged: finite lattice spacing and volume; no continuum or mass-gap claim. Mass gap NOT ESTABLISHED.
+
+## Amendment 1 (2026-12-02, appended before any Stage 2 run — spec above unchanged)
+Kernel: Stage 2 uses **kernel v2** (polar reunitarization + scalar det phase; `ym_kernel_v2.py`, tests PASS per YM_KERNEL_V2_TESTS_SPEC_FROZEN_2026-12-02.md) in place of "Stage 1 machinery" kernel v1. Reason: ChatGPT's audit showed v1's Gram–Schmidt step is not dagger-equivariant (pointwise symmetry fails); v2 is equivariant by construction (verified 5.7e-16). Stage 1 results remain on v1 with their frozen distributional tests; no Stage 1 outcome is changed. All other Stage 2 parameters unchanged.

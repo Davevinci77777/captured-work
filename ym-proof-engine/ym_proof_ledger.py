@@ -34,17 +34,30 @@ def _entries():
 def append(obligation_id, title, target, evidence_class, status, evidence_ref,
            depends_on=None, note=""):
     assert evidence_class in CLASSES, evidence_class
-    prev = _entries()
-    prev_hash = prev[-1]["entry_hash"] if prev else "GENESIS"
-    e = {"obligation_id": obligation_id, "title": title, "target": target,
-         "evidence_class": evidence_class, "status": status,
-         "evidence_ref": evidence_ref, "depends_on": depends_on or [],
-         "note": note, "ts": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
-         "prev_hash": prev_hash}
-    e["entry_hash"] = _hash({k: v for k, v in e.items()})
-    with open(LEDGER, "a") as f:
-        f.write(json.dumps(e) + "\n")
-    return e
+    import fcntl
+    lockf = open(LEDGER + ".lock", "a+")
+    fcntl.flock(lockf, fcntl.LOCK_EX)
+    try:
+        ok, msg = verify_chain()
+        if not ok:
+            raise RuntimeError(f"refusing to append: {msg}")
+        prev = _entries()
+        known = {e["obligation_id"] for e in prev} | {obligation_id}
+        for dep in (depends_on or []):
+            if dep not in known:
+                raise ValueError(f"dependency {dep} not in ledger")
+        prev_hash = prev[-1]["entry_hash"] if prev else "GENESIS"
+        e = {"obligation_id": obligation_id, "title": title, "target": target,
+             "evidence_class": evidence_class, "status": status,
+             "evidence_ref": evidence_ref, "depends_on": depends_on or [],
+             "note": note, "ts": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
+             "prev_hash": prev_hash}
+        e["entry_hash"] = _hash({k: v for k, v in e.items()})
+        with open(LEDGER, "a") as f:
+            f.write(json.dumps(e) + "\n")
+        return e
+    finally:
+        fcntl.flock(lockf, fcntl.LOCK_UN); lockf.close()
 
 def verify_chain():
     prev = "GENESIS"
@@ -62,6 +75,29 @@ def current_state():
         state[e["obligation_id"]] = e
     return state
 
+RANK = {"OPEN": 0, "NUMERICAL": 1, "ANALYTIC": 2, "FORMAL": 3}
+
+def weakest_link(root="CLAY-YM"):
+    """Traverse dependencies from root; return (weakest class, path)."""
+    st = current_state()
+    best = (None, None)
+    def walk(oid, path, seen):
+        nonlocal best
+        e = st.get(oid)
+        if e is None:
+            cand = (0, path + [f"{oid}(MISSING)"])
+            if best[0] is None or cand[0] < best[0]: best = cand
+            return
+        r = RANK[e["evidence_class"]]
+        if best[0] is None or r < best[0]:
+            best = (r, path + [oid])
+        for dep in e["depends_on"]:
+            if dep not in seen:
+                walk(dep, path + [oid], seen | {dep})
+    walk(root, [], {root})
+    inv = {v: k for k, v in RANK.items()}
+    return inv[best[0]], best[1]
+
 def report():
     st = current_state()
     by_class = {c: [] for c in CLASSES}
@@ -73,6 +109,8 @@ def report():
     clay = st.get("CLAY-YM")
     if clay:
         lines.append(f"CLAY-YM status: {clay['status']} (class {clay['evidence_class']}) — {clay['note']}")
+        wc, path = weakest_link("CLAY-YM")
+        lines.append(f"Weakest link on Clay path: {wc} via {' -> '.join(path)}")
     return "\n".join(lines)
 
 SEED = [
