@@ -1,0 +1,10 @@
+L8_b5.7: plaq(1-ReTr/3)=0.4546 acc=0.495 wall=130s
+L8_b6.0: plaq(1-ReTr/3)=0.4093 acc=0.495 wall=147s
+L8_b6.2: plaq(1-ReTr/3)=0.3894 acc=0.497 wall=128s
+Traceback (most recent call last):
+  File "/home/hatch/workspace/ym-sim/ym_longrun_stage1.py", line 2, in <module>
+    from numba import njit
+ModuleNotFoundError: No module named 'numba'
+skip L8_b5.7 (checkpointed)
+skip L8_b6.0 (checkpointed)
+skip L8_b6.2 (checkpointed)
