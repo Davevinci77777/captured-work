@@ -1,0 +1,25 @@
+L8_b5.7: plaq=0.4539 acc=0.491 wall=468s plateau: m*a=0.5615±33.4536 t=[0,3]
+skip L8_b5.7 (checkpointed + validated)
+skip L8_b5.7 (checkpointed + validated)
+skip L8_b5.7 (checkpointed + validated)
+skip L8_b5.7 (checkpointed + validated)
+skip L8_b5.7 (checkpointed + validated)
+skip L8_b5.7 (checkpointed + validated)
+skip L8_b5.7 (checkpointed + validated)
+skip L8_b5.7 (checkpointed + validated)
+skip L8_b5.7 (checkpointed + validated)
+L8_b6.0: plaq=0.4090 acc=0.493 wall=460s plateau: m*a=0.0811±12.6028 t=[0,3]
+L8_b6.2: plaq=0.3880 acc=0.495 wall=456s plateau: m*a=0.8726±5.0328 t=[0,3]
+skip L8_b5.7 (checkpointed + validated)
+skip L8_b6.0 (checkpointed + validated)
+skip L8_b6.2 (checkpointed + validated)
+L12_b5.7: plaq=0.4542 acc=0.492 wall=2344s plateau: m*a=0.3814±12.3350 t=[0,5]
+L12_b6.0: plaq=0.4092 acc=0.494 wall=2358s plateau: m*a=-0.4826±28.2889 t=[0,5]
+skip L8_b5.7 (checkpointed + validated)
+skip L8_b6.0 (checkpointed + validated)
+skip L8_b6.2 (checkpointed + validated)
+skip L12_b5.7 (checkpointed + validated)
+skip L12_b6.0 (checkpointed + validated)
+L12_b6.2: plaq=0.3886 acc=0.496 wall=2342s plateau: m*a=0.4852±167.2198 t=[0,5]
+STAGE2 DONE
+WRAPPER: python exited code=0 signal=0 at 2026-12-03T08:26:59Z — see longrun_stage2_exit.log
