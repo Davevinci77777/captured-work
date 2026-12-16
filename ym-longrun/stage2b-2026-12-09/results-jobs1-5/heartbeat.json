@@ -1,0 +1,10 @@
+{
+ "utc": "2026-12-16T00:08:59Z",
+ "job": "L12x16_b6.2",
+ "phase": "measurement",
+ "configs_done": 336,
+ "configs_total": 500,
+ "therm_done": 5000,
+ "therm_total": 5000,
+ "pid": 12668
+}

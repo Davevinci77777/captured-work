@@ -1,0 +1,1995 @@
+L8x8_b5.7: config 25/500 plaq=0.4518
+L8x8_b5.7: config 50/500 plaq=0.4552
+L8x8_b5.7: config 75/500 plaq=0.4471
+L8x8_b5.7: config 100/500 plaq=0.4501
+L8x8_b5.7: config 125/500 plaq=0.4555
+L8x8_b5.7: config 150/500 plaq=0.4581
+L8x8_b5.7: config 175/500 plaq=0.4443
+L8x8_b5.7: config 200/500 plaq=0.4579
+L8x8_b5.7: config 225/500 plaq=0.4531
+L8x8_b5.7: config 250/500 plaq=0.4574
+L8x8_b5.7: config 275/500 plaq=0.4528
+L8x8_b5.7: config 300/500 plaq=0.4560
+L8x8_b5.7: config 325/500 plaq=0.4470
+L8x8_b5.7: resume therm_done=5000/5000 configs=336/500
+L8x8_b5.7: resume therm_done=5000/5000 configs=347/500
+L8x8_b5.7: config 350/500 plaq=0.4459
+L8x8_b5.7: config 375/500 plaq=0.4476
+L8x8_b5.7: resume therm_done=5000/5000 configs=383/500
+L8x8_b5.7: resume therm_done=5000/5000 configs=394/500
+L8x8_b5.7: config 400/500 plaq=0.4455
+L8x8_b5.7: config 425/500 plaq=0.4478
+L8x8_b5.7: resume therm_done=5000/5000 configs=430/500
+L8x8_b5.7: resume therm_done=5000/5000 configs=443/500
+L8x8_b5.7: config 450/500 plaq=0.4546
+L8x8_b5.7: config 475/500 plaq=0.4535
+L8x8_b5.7: resume therm_done=5000/5000 configs=480/500
+L8x8_b5.7: resume therm_done=5000/5000 configs=491/500
+L8x8_b5.7: config 500/500 plaq=0.4496
+L8x8_b5.7: plaq=0.4507 N_eff=106.7 wall=119s NO PLATEAU
+skip L8x8_b5.7 (complete in results)
+L8x8_b6.0: resume therm_done=3100/5000 configs=0/500
+skip L8x8_b5.7 (complete in results)
+L8x8_b6.0: resume therm_done=4500/5000 configs=0/500
+skip L8x8_b5.7 (complete in results)
+L8x8_b6.0: resume therm_done=5000/5000 configs=10/500
+skip L8x8_b5.7 (complete in results)
+L8x8_b6.0: resume therm_done=5000/5000 configs=17/500
+L8x8_b6.0: config 25/500 plaq=0.4063
+L8x8_b6.0: config 50/500 plaq=0.4047
+skip L8x8_b5.7 (complete in results)
+L8x8_b6.0: resume therm_done=5000/5000 configs=54/500
+skip L8x8_b5.7 (complete in results)
+L8x8_b6.0: resume therm_done=5000/5000 configs=61/500
+L8x8_b6.0: config 75/500 plaq=0.4083
+skip L8x8_b5.7 (complete in results)
+L8x8_b6.0: resume therm_done=5000/5000 configs=98/500
+L8x8_b6.0: config 100/500 plaq=0.4050
+skip L8x8_b5.7 (complete in results)
+L8x8_b6.0: resume therm_done=5000/5000 configs=105/500
+skip L8x8_b5.7 (complete in results)
+L8x8_b6.0: resume therm_done=5000/5000 configs=112/500
+skip L8x8_b5.7 (complete in results)
+L8x8_b6.0: resume therm_done=5000/5000 configs=118/500
+L8x8_b6.0: config 125/500 plaq=0.4077
+skip L8x8_b5.7 (complete in results)
+L8x8_b6.0: resume therm_done=5000/5000 configs=125/500
+skip L8x8_b5.7 (complete in results)
+L8x8_b6.0: resume therm_done=5000/5000 configs=132/500
+skip L8x8_b5.7 (complete in results)
+L8x8_b6.0: resume therm_done=5000/5000 configs=139/500
+skip L8x8_b5.7 (complete in results)
+L8x8_b6.0: resume therm_done=5000/5000 configs=145/500
+L8x8_b6.0: config 150/500 plaq=0.4061
+L8x8_b6.0: config 175/500 plaq=0.4056
+skip L8x8_b5.7 (complete in results)
+L8x8_b6.0: resume therm_done=5000/5000 configs=191/500
+skip L8x8_b5.7 (complete in results)
+L8x8_b6.0: resume therm_done=5000/5000 configs=197/500
+L8x8_b6.0: config 200/500 plaq=0.4049
+skip L8x8_b5.7 (complete in results)
+L8x8_b6.0: resume therm_done=5000/5000 configs=204/500
+skip L8x8_b5.7 (complete in results)
+L8x8_b6.0: resume therm_done=5000/5000 configs=211/500
+skip L8x8_b5.7 (complete in results)
+L8x8_b6.0: resume therm_done=5000/5000 configs=218/500
+L8x8_b6.0: config 225/500 plaq=0.4040
+skip L8x8_b5.7 (complete in results)
+L8x8_b6.0: resume therm_done=5000/5000 configs=225/500
+skip L8x8_b5.7 (complete in results)
+L8x8_b6.0: resume therm_done=5000/5000 configs=231/500
+skip L8x8_b5.7 (complete in results)
+L8x8_b6.0: resume therm_done=5000/5000 configs=238/500
+skip L8x8_b5.7 (complete in results)
+L8x8_b6.0: resume therm_done=5000/5000 configs=245/500
+L8x8_b6.0: config 250/500 plaq=0.4070
+skip L8x8_b5.7 (complete in results)
+L8x8_b6.0: resume therm_done=5000/5000 configs=252/500
+L8x8_b6.0: config 275/500 plaq=0.4077
+L8x8_b6.0: config 300/500 plaq=0.4048
+skip L8x8_b5.7 (complete in results)
+L8x8_b6.0: resume therm_done=5000/5000 configs=302/500
+skip L8x8_b5.7 (complete in results)
+L8x8_b6.0: resume therm_done=5000/5000 configs=308/500
+L8x8_b6.0: config 325/500 plaq=0.4046
+L8x8_b6.0: config 350/500 plaq=0.4100
+skip L8x8_b5.7 (complete in results)
+L8x8_b6.0: resume therm_done=5000/5000 configs=350/500
+L8x8_b6.0: config 375/500 plaq=0.4039
+skip L8x8_b5.7 (complete in results)
+L8x8_b6.0: resume therm_done=5000/5000 configs=391/500
+skip L8x8_b5.7 (complete in results)
+L8x8_b6.0: resume therm_done=5000/5000 configs=398/500
+L8x8_b6.0: config 400/500 plaq=0.4057
+L8x8_b6.0: config 425/500 plaq=0.4072
+skip L8x8_b5.7 (complete in results)
+L8x8_b6.0: resume therm_done=5000/5000 configs=435/500
+L8x8_b6.0: config 450/500 plaq=0.4086
+L8x8_b6.0: config 475/500 plaq=0.4027
+skip L8x8_b5.7 (complete in results)
+L8x8_b6.0: resume therm_done=5000/5000 configs=477/500
+skip L8x8_b5.7 (complete in results)
+L8x8_b6.0: resume therm_done=5000/5000 configs=485/500
+L8x8_b6.0: config 500/500 plaq=0.4040
+L8x8_b6.0: plaq=0.4057 N_eff=255.0 wall=200s NO PLATEAU
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+L8x12_b6.2: resume therm_done=1600/5000 configs=0/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+L8x12_b6.2: resume therm_done=4700/5000 configs=0/500
+L8x12_b6.2: config 25/500 plaq=0.3870
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+L8x12_b6.2: resume therm_done=5000/5000 configs=45/500
+L8x12_b6.2: config 50/500 plaq=0.3838
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+L8x12_b6.2: resume therm_done=5000/5000 configs=73/500
+L8x12_b6.2: config 75/500 plaq=0.3864
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+L8x12_b6.2: resume therm_done=5000/5000 configs=77/500
+L8x12_b6.2: config 100/500 plaq=0.3866
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+L8x12_b6.2: resume therm_done=5000/5000 configs=101/500
+L8x12_b6.2: config 125/500 plaq=0.3869
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+L8x12_b6.2: resume therm_done=5000/5000 configs=129/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+L8x12_b6.2: resume therm_done=5000/5000 configs=134/500
+L8x12_b6.2: config 150/500 plaq=0.3876
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+L8x12_b6.2: resume therm_done=5000/5000 configs=159/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+L8x12_b6.2: resume therm_done=5000/5000 configs=159/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+L8x12_b6.2: resume therm_done=5000/5000 configs=163/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+L8x12_b6.2: resume therm_done=5000/5000 configs=168/500
+L8x12_b6.2: config 175/500 plaq=0.3864
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+L8x12_b6.2: resume therm_done=5000/5000 configs=199/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+L8x12_b6.2: resume therm_done=5000/5000 configs=199/500
+L8x12_b6.2: config 200/500 plaq=0.3871
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+L8x12_b6.2: resume therm_done=5000/5000 configs=203/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+L8x12_b6.2: resume therm_done=5000/5000 configs=203/500
+L8x12_b6.2: config 225/500 plaq=0.3866
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+L8x12_b6.2: resume therm_done=5000/5000 configs=227/500
+L8x12_b6.2: config 250/500 plaq=0.3853
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+L8x12_b6.2: resume therm_done=5000/5000 configs=254/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+L8x12_b6.2: resume therm_done=5000/5000 configs=259/500
+L8x12_b6.2: config 275/500 plaq=0.3854
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+L8x12_b6.2: resume therm_done=5000/5000 configs=282/500
+L8x12_b6.2: config 300/500 plaq=0.3886
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+L8x12_b6.2: resume therm_done=5000/5000 configs=301/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+L8x12_b6.2: resume therm_done=5000/5000 configs=303/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+L8x12_b6.2: resume therm_done=5000/5000 configs=322/500
+L8x12_b6.2: config 325/500 plaq=0.3875
+L8x12_b6.2: config 350/500 plaq=0.3834
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+L8x12_b6.2: resume therm_done=5000/5000 configs=350/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+L8x12_b6.2: resume therm_done=5000/5000 configs=354/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+L8x12_b6.2: resume therm_done=5000/5000 configs=374/500
+L8x12_b6.2: config 375/500 plaq=0.3862
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+L8x12_b6.2: resume therm_done=5000/5000 configs=391/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+L8x12_b6.2: resume therm_done=5000/5000 configs=396/500
+L8x12_b6.2: config 400/500 plaq=0.3868
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+L8x12_b6.2: resume therm_done=5000/5000 configs=400/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+L8x12_b6.2: resume therm_done=5000/5000 configs=400/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+L8x12_b6.2: resume therm_done=5000/5000 configs=404/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+L8x12_b6.2: resume therm_done=5000/5000 configs=409/500
+L8x12_b6.2: config 425/500 plaq=0.3874
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+L8x12_b6.2: resume therm_done=5000/5000 configs=433/500
+L8x12_b6.2: config 450/500 plaq=0.3844
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+L8x12_b6.2: resume therm_done=5000/5000 configs=460/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+L8x12_b6.2: resume therm_done=5000/5000 configs=465/500
+L8x12_b6.2: config 475/500 plaq=0.3846
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+L8x12_b6.2: resume therm_done=5000/5000 configs=490/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+L8x12_b6.2: resume therm_done=5000/5000 configs=490/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+L8x12_b6.2: resume therm_done=5000/5000 configs=495/500
+L8x12_b6.2: config 500/500 plaq=0.3890
+L8x12_b6.2: plaq=0.3862 N_eff=252.6 wall=104s m*a=0.1495+/-0.9046 t=[3,5]
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+L12x12_b5.7: resume therm_done=800/5000 configs=0/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+L12x12_b5.7: resume therm_done=1700/5000 configs=0/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+L12x12_b5.7: resume therm_done=1700/5000 configs=0/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+L12x12_b5.7: resume therm_done=1900/5000 configs=0/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+L12x12_b5.7: resume therm_done=1900/5000 configs=0/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+L12x12_b5.7: resume therm_done=2100/5000 configs=0/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+L12x12_b5.7: resume therm_done=2200/5000 configs=0/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+L12x12_b5.7: resume therm_done=2400/5000 configs=0/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+L12x12_b5.7: resume therm_done=3300/5000 configs=0/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+L12x12_b5.7: resume therm_done=3300/5000 configs=0/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+L12x12_b5.7: resume therm_done=3500/5000 configs=0/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+L12x12_b5.7: resume therm_done=4400/5000 configs=0/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+L12x12_b5.7: resume therm_done=4400/5000 configs=0/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+L12x12_b5.7: resume therm_done=5000/5000 configs=5/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+L12x12_b5.7: resume therm_done=5000/5000 configs=5/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+L12x12_b5.7: resume therm_done=5000/5000 configs=7/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+L12x12_b5.7: resume therm_done=5000/5000 configs=7/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+L12x12_b5.7: resume therm_done=5000/5000 configs=9/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+L12x12_b5.7: resume therm_done=5000/5000 configs=9/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+L12x12_b5.7: resume therm_done=5000/5000 configs=11/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+L12x12_b5.7: resume therm_done=5000/5000 configs=11/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+L12x12_b5.7: resume therm_done=5000/5000 configs=13/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+L12x12_b5.7: resume therm_done=5000/5000 configs=13/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+L12x12_b5.7: resume therm_done=5000/5000 configs=15/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+L12x12_b5.7: resume therm_done=5000/5000 configs=16/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+L12x12_b5.7: resume therm_done=5000/5000 configs=18/500
+L12x12_b5.7: config 25/500 plaq=0.4494
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+L12x12_b5.7: resume therm_done=5000/5000 configs=27/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+L12x12_b5.7: resume therm_done=5000/5000 configs=28/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+L12x12_b5.7: resume therm_done=5000/5000 configs=30/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+L12x12_b5.7: resume therm_done=5000/5000 configs=38/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+L12x12_b5.7: resume therm_done=5000/5000 configs=49/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+L12x12_b5.7: resume therm_done=5000/5000 configs=49/500
+L12x12_b5.7: config 50/500 plaq=0.4516
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+L12x12_b5.7: resume therm_done=5000/5000 configs=52/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+L12x12_b5.7: resume therm_done=5000/5000 configs=52/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+L12x12_b5.7: resume therm_done=5000/5000 configs=59/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+L12x12_b5.7: resume therm_done=5000/5000 configs=59/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+L12x12_b5.7: resume therm_done=5000/5000 configs=61/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+L12x12_b5.7: resume therm_done=5000/5000 configs=62/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+L12x12_b5.7: resume therm_done=5000/5000 configs=69/500
+L12x12_b5.7: config 75/500 plaq=0.4498
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+L12x12_b5.7: resume therm_done=5000/5000 configs=77/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+L12x12_b5.7: resume therm_done=5000/5000 configs=77/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+L12x12_b5.7: resume therm_done=5000/5000 configs=85/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+L12x12_b5.7: resume therm_done=5000/5000 configs=95/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+L12x12_b5.7: resume therm_done=5000/5000 configs=95/500
+L12x12_b5.7: config 100/500 plaq=0.4501
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+L12x12_b5.7: resume therm_done=5000/5000 configs=102/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+L12x12_b5.7: resume therm_done=5000/5000 configs=110/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+L12x12_b5.7: resume therm_done=5000/5000 configs=111/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+L12x12_b5.7: resume therm_done=5000/5000 configs=113/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+L12x12_b5.7: resume therm_done=5000/5000 configs=120/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+L12x12_b5.7: resume therm_done=5000/5000 configs=120/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+L12x12_b5.7: resume therm_done=5000/5000 configs=123/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+L12x12_b5.7: resume therm_done=5000/5000 configs=123/500
+L12x12_b5.7: config 125/500 plaq=0.4516
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+L12x12_b5.7: resume therm_done=5000/5000 configs=125/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+L12x12_b5.7: resume therm_done=5000/5000 configs=125/500
+L12x12_b5.7: config 150/500 plaq=0.4518
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+L12x12_b5.7: resume therm_done=5000/5000 configs=173/500
+L12x12_b5.7: config 175/500 plaq=0.4470
+L12x12_b5.7: config 200/500 plaq=0.4504
+L12x12_b5.7: config 225/500 plaq=0.4514
+L12x12_b5.7: config 250/500 plaq=0.4507
+L12x12_b5.7: config 275/500 plaq=0.4510
+L12x12_b5.7: config 300/500 plaq=0.4488
+L12x12_b5.7: config 325/500 plaq=0.4509
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+L12x12_b5.7: resume therm_done=5000/5000 configs=349/500
+L12x12_b5.7: config 350/500 plaq=0.4491
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+L12x12_b5.7: resume therm_done=5000/5000 configs=350/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+L12x12_b5.7: resume therm_done=5000/5000 configs=352/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+L12x12_b5.7: resume therm_done=5000/5000 configs=353/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+L12x12_b5.7: resume therm_done=5000/5000 configs=363/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+L12x12_b5.7: resume therm_done=5000/5000 configs=364/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+L12x12_b5.7: resume therm_done=5000/5000 configs=365/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+L12x12_b5.7: resume therm_done=5000/5000 configs=366/500
+L12x12_b5.7: config 375/500 plaq=0.4514
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+L12x12_b5.7: resume therm_done=5000/5000 configs=376/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+L12x12_b5.7: resume therm_done=5000/5000 configs=377/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+L12x12_b5.7: resume therm_done=5000/5000 configs=379/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+L12x12_b5.7: resume therm_done=5000/5000 configs=379/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+L12x12_b5.7: resume therm_done=5000/5000 configs=389/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+L12x12_b5.7: resume therm_done=5000/5000 configs=390/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+L12x12_b5.7: resume therm_done=5000/5000 configs=392/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+L12x12_b5.7: resume therm_done=5000/5000 configs=393/500
+L12x12_b5.7: config 400/500 plaq=0.4512
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+L12x12_b5.7: resume therm_done=5000/5000 configs=403/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+L12x12_b5.7: resume therm_done=5000/5000 configs=403/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+L12x12_b5.7: resume therm_done=5000/5000 configs=405/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+L12x12_b5.7: resume therm_done=5000/5000 configs=405/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+L12x12_b5.7: resume therm_done=5000/5000 configs=407/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+L12x12_b5.7: resume therm_done=5000/5000 configs=408/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+L12x12_b5.7: resume therm_done=5000/5000 configs=410/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+L12x12_b5.7: resume therm_done=5000/5000 configs=411/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+L12x12_b5.7: resume therm_done=5000/5000 configs=413/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+L12x12_b5.7: resume therm_done=5000/5000 configs=413/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+L12x12_b5.7: resume therm_done=5000/5000 configs=415/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+L12x12_b5.7: resume therm_done=5000/5000 configs=416/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+L12x12_b5.7: resume therm_done=5000/5000 configs=418/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+L12x12_b5.7: resume therm_done=5000/5000 configs=419/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+L12x12_b5.7: resume therm_done=5000/5000 configs=421/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+L12x12_b5.7: resume therm_done=5000/5000 configs=422/500
+L12x12_b5.7: config 425/500 plaq=0.4513
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+L12x12_b5.7: resume therm_done=5000/5000 configs=433/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+L12x12_b5.7: resume therm_done=5000/5000 configs=434/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+L12x12_b5.7: resume therm_done=5000/5000 configs=436/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+L12x12_b5.7: resume therm_done=5000/5000 configs=437/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+L12x12_b5.7: resume therm_done=5000/5000 configs=439/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+L12x12_b5.7: resume therm_done=5000/5000 configs=440/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+L12x12_b5.7: resume therm_done=5000/5000 configs=442/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+L12x12_b5.7: resume therm_done=5000/5000 configs=443/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+L12x12_b5.7: resume therm_done=5000/5000 configs=445/500
+L12x12_b5.7: config 450/500 plaq=0.4476
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+L12x12_b5.7: resume therm_done=5000/5000 configs=456/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+L12x12_b5.7: resume therm_done=5000/5000 configs=457/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+L12x12_b5.7: resume therm_done=5000/5000 configs=459/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+L12x12_b5.7: resume therm_done=5000/5000 configs=470/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+L12x12_b5.7: resume therm_done=5000/5000 configs=470/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+L12x12_b5.7: resume therm_done=5000/5000 configs=474/500
+L12x12_b5.7: config 475/500 plaq=0.4518
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+L12x12_b5.7: resume therm_done=5000/5000 configs=485/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+L12x12_b5.7: resume therm_done=5000/5000 configs=489/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+L12x12_b5.7: resume therm_done=5000/5000 configs=491/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+L12x12_b5.7: resume therm_done=5000/5000 configs=491/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+L12x12_b5.7: resume therm_done=5000/5000 configs=493/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+L12x12_b5.7: resume therm_done=5000/5000 configs=493/500
+L12x12_b5.7: config 500/500 plaq=0.4507
+L12x12_b5.7: plaq=0.4507 N_eff=94.1 wall=455s m*a=0.0884+/-4.3097 t=[2,5]
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=400/5000 configs=0/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=1600/5000 configs=0/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=1800/5000 configs=0/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=3200/5000 configs=0/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=3200/5000 configs=0/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=3500/5000 configs=0/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=3600/5000 configs=0/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=4400/5000 configs=0/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=4/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=5/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=12/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=12/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=14/500
+L12x12_b6.0: config 25/500 plaq=0.4056
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=28/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=37/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=37/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=43/500
+L12x12_b6.0: config 50/500 plaq=0.4056
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=52/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=70/500
+L12x12_b6.0: config 75/500 plaq=0.4067
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=81/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=95/500
+L12x12_b6.0: config 100/500 plaq=0.4066
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=103/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=104/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=111/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=118/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=118/500
+L12x12_b6.0: config 125/500 plaq=0.4078
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=125/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=125/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=128/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=129/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=136/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=136/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=137/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=138/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=145/500
+L12x12_b6.0: config 150/500 plaq=0.4055
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=153/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=153/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=160/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=160/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=162/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=162/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=169/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=169/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=170/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=171/500
+L12x12_b6.0: config 175/500 plaq=0.4068
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=177/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=185/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=186/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=188/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=188/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=189/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=189/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=190/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=190/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=191/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=191/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=193/500
+L12x12_b6.0: config 200/500 plaq=0.4074
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=202/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=203/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=211/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=219/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=219/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=220/500
+L12x12_b6.0: config 225/500 plaq=0.4061
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=228/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=229/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=230/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=230/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=231/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=232/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=233/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=233/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=234/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=235/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=236/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=236/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=237/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=242/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=242/500
+L12x12_b6.0: config 250/500 plaq=0.4044
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=250/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=251/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=262/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=270/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=270/500
+L12x12_b6.0: config 275/500 plaq=0.4070
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=277/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=277/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=278/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=278/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=279/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=288/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=289/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=295/500
+L12x12_b6.0: config 300/500 plaq=0.4062
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=302/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=302/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=308/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=316/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=317/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=317/500
+L12x12_b6.0: config 325/500 plaq=0.4074
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=325/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=326/500
+L12x12_b6.0: config 350/500 plaq=0.4065
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=354/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=355/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=362/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=370/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=370/500
+L12x12_b6.0: config 375/500 plaq=0.4056
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=377/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=385/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=386/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=387/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=394/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=395/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=396/500
+L12x12_b6.0: config 400/500 plaq=0.4069
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=404/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=405/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=405/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=413/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=413/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=419/500
+L12x12_b6.0: config 425/500 plaq=0.4057
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=425/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=426/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=427/500
+another Stage 2b runner holds the lock; exiting
+WRAPPER: python exited code=0 signal=0 at 2026-12-14T06:41:29Z
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=435/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=438/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=446/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=447/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=448/500
+L12x12_b6.0: config 450/500 plaq=0.4075
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=456/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=457/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=458/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=458/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=460/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=461/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=462/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=462/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=463/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=463/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=465/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=473/500
+L12x12_b6.0: config 475/500 plaq=0.4067
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=478/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=479/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=479/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=480/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=481/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=482/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=490/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=491/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=497/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=497/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=498/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+L12x12_b6.0: resume therm_done=5000/5000 configs=499/500
+L12x12_b6.0: config 500/500 plaq=0.4081
+L12x12_b6.0: plaq=0.4063 N_eff=208.2 wall=70s NO PLATEAU
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+skip L12x12_b6.0 (complete in results)
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+skip L12x12_b6.0 (complete in results)
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+skip L12x12_b6.0 (complete in results)
+L12x16_b6.2: resume therm_done=300/5000 configs=0/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+skip L12x12_b6.0 (complete in results)
+L12x16_b6.2: resume therm_done=400/5000 configs=0/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+skip L12x12_b6.0 (complete in results)
+L12x16_b6.2: resume therm_done=800/5000 configs=0/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+skip L12x12_b6.0 (complete in results)
+L12x16_b6.2: resume therm_done=2000/5000 configs=0/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+skip L12x12_b6.0 (complete in results)
+L12x16_b6.2: resume therm_done=2900/5000 configs=0/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+skip L12x12_b6.0 (complete in results)
+L12x16_b6.2: resume therm_done=5000/5000 configs=1/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+skip L12x12_b6.0 (complete in results)
+L12x16_b6.2: resume therm_done=5000/5000 configs=14/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+skip L12x12_b6.0 (complete in results)
+L12x16_b6.2: resume therm_done=5000/5000 configs=19/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+skip L12x12_b6.0 (complete in results)
+L12x16_b6.2: resume therm_done=5000/5000 configs=20/500
+L12x16_b6.2: config 25/500 plaq=0.3857
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+skip L12x12_b6.0 (complete in results)
+L12x16_b6.2: resume therm_done=5000/5000 configs=26/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+skip L12x12_b6.0 (complete in results)
+L12x16_b6.2: resume therm_done=5000/5000 configs=31/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+skip L12x12_b6.0 (complete in results)
+L12x16_b6.2: resume therm_done=5000/5000 configs=31/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+skip L12x12_b6.0 (complete in results)
+L12x16_b6.2: resume therm_done=5000/5000 configs=31/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+skip L12x12_b6.0 (complete in results)
+L12x16_b6.2: resume therm_done=5000/5000 configs=37/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+skip L12x12_b6.0 (complete in results)
+L12x16_b6.2: resume therm_done=5000/5000 configs=38/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+skip L12x12_b6.0 (complete in results)
+L12x16_b6.2: resume therm_done=5000/5000 configs=48/500
+L12x16_b6.2: config 50/500 plaq=0.3855
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+skip L12x12_b6.0 (complete in results)
+L12x16_b6.2: resume therm_done=5000/5000 configs=65/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+skip L12x12_b6.0 (complete in results)
+L12x16_b6.2: resume therm_done=5000/5000 configs=74/500
+L12x16_b6.2: config 75/500 plaq=0.3872
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+skip L12x12_b6.0 (complete in results)
+L12x16_b6.2: resume therm_done=5000/5000 configs=94/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+skip L12x12_b6.0 (complete in results)
+L12x16_b6.2: resume therm_done=5000/5000 configs=94/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+skip L12x12_b6.0 (complete in results)
+L12x16_b6.2: resume therm_done=5000/5000 configs=98/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+skip L12x12_b6.0 (complete in results)
+L12x16_b6.2: resume therm_done=5000/5000 configs=99/500
+L12x16_b6.2: config 100/500 plaq=0.3848
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+skip L12x12_b6.0 (complete in results)
+L12x16_b6.2: resume therm_done=5000/5000 configs=100/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+skip L12x12_b6.0 (complete in results)
+L12x16_b6.2: resume therm_done=5000/5000 configs=105/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+skip L12x12_b6.0 (complete in results)
+L12x16_b6.2: resume therm_done=5000/5000 configs=105/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+skip L12x12_b6.0 (complete in results)
+L12x16_b6.2: resume therm_done=5000/5000 configs=108/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+skip L12x12_b6.0 (complete in results)
+L12x16_b6.2: resume therm_done=5000/5000 configs=113/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+skip L12x12_b6.0 (complete in results)
+L12x16_b6.2: resume therm_done=5000/5000 configs=119/500
+L12x16_b6.2: config 125/500 plaq=0.3868
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+skip L12x12_b6.0 (complete in results)
+L12x16_b6.2: resume therm_done=5000/5000 configs=125/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+skip L12x12_b6.0 (complete in results)
+L12x16_b6.2: resume therm_done=5000/5000 configs=125/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+skip L12x12_b6.0 (complete in results)
+L12x16_b6.2: resume therm_done=5000/5000 configs=130/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+skip L12x12_b6.0 (complete in results)
+L12x16_b6.2: resume therm_done=5000/5000 configs=134/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+skip L12x12_b6.0 (complete in results)
+L12x16_b6.2: resume therm_done=5000/5000 configs=134/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+skip L12x12_b6.0 (complete in results)
+L12x16_b6.2: resume therm_done=5000/5000 configs=135/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+skip L12x12_b6.0 (complete in results)
+L12x16_b6.2: resume therm_done=5000/5000 configs=137/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+skip L12x12_b6.0 (complete in results)
+L12x16_b6.2: resume therm_done=5000/5000 configs=137/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+skip L12x12_b6.0 (complete in results)
+L12x16_b6.2: resume therm_done=5000/5000 configs=138/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+skip L12x12_b6.0 (complete in results)
+L12x16_b6.2: resume therm_done=5000/5000 configs=138/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+skip L12x12_b6.0 (complete in results)
+L12x16_b6.2: resume therm_done=5000/5000 configs=139/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+skip L12x12_b6.0 (complete in results)
+L12x16_b6.2: resume therm_done=5000/5000 configs=143/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+skip L12x12_b6.0 (complete in results)
+L12x16_b6.2: resume therm_done=5000/5000 configs=148/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+skip L12x12_b6.0 (complete in results)
+L12x16_b6.2: resume therm_done=5000/5000 configs=148/500
+L12x16_b6.2: config 150/500 plaq=0.3870
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+skip L12x12_b6.0 (complete in results)
+L12x16_b6.2: resume therm_done=5000/5000 configs=151/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+skip L12x12_b6.0 (complete in results)
+L12x16_b6.2: resume therm_done=5000/5000 configs=163/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+skip L12x12_b6.0 (complete in results)
+L12x16_b6.2: resume therm_done=5000/5000 configs=163/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+skip L12x12_b6.0 (complete in results)
+L12x16_b6.2: resume therm_done=5000/5000 configs=164/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+skip L12x12_b6.0 (complete in results)
+L12x16_b6.2: resume therm_done=5000/5000 configs=169/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+skip L12x12_b6.0 (complete in results)
+L12x16_b6.2: resume therm_done=5000/5000 configs=174/500
+L12x16_b6.2: config 175/500 plaq=0.3865
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+skip L12x12_b6.0 (complete in results)
+L12x16_b6.2: resume therm_done=5000/5000 configs=176/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+skip L12x12_b6.0 (complete in results)
+L12x16_b6.2: resume therm_done=5000/5000 configs=176/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+skip L12x12_b6.0 (complete in results)
+L12x16_b6.2: resume therm_done=5000/5000 configs=176/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+skip L12x12_b6.0 (complete in results)
+L12x16_b6.2: resume therm_done=5000/5000 configs=180/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+skip L12x12_b6.0 (complete in results)
+L12x16_b6.2: resume therm_done=5000/5000 configs=180/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+skip L12x12_b6.0 (complete in results)
+L12x16_b6.2: resume therm_done=5000/5000 configs=181/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+skip L12x12_b6.0 (complete in results)
+L12x16_b6.2: resume therm_done=5000/5000 configs=183/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+skip L12x12_b6.0 (complete in results)
+L12x16_b6.2: resume therm_done=5000/5000 configs=183/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+skip L12x12_b6.0 (complete in results)
+L12x16_b6.2: resume therm_done=5000/5000 configs=187/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+skip L12x12_b6.0 (complete in results)
+L12x16_b6.2: resume therm_done=5000/5000 configs=192/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+skip L12x12_b6.0 (complete in results)
+L12x16_b6.2: resume therm_done=5000/5000 configs=192/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+skip L12x12_b6.0 (complete in results)
+L12x16_b6.2: resume therm_done=5000/5000 configs=196/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+skip L12x12_b6.0 (complete in results)
+L12x16_b6.2: resume therm_done=5000/5000 configs=196/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+skip L12x12_b6.0 (complete in results)
+L12x16_b6.2: resume therm_done=5000/5000 configs=197/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+skip L12x12_b6.0 (complete in results)
+L12x16_b6.2: resume therm_done=5000/5000 configs=197/500
+L12x16_b6.2: config 200/500 plaq=0.3852
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+skip L12x12_b6.0 (complete in results)
+L12x16_b6.2: resume therm_done=5000/5000 configs=202/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+skip L12x12_b6.0 (complete in results)
+L12x16_b6.2: resume therm_done=5000/5000 configs=206/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+skip L12x12_b6.0 (complete in results)
+L12x16_b6.2: resume therm_done=5000/5000 configs=206/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+skip L12x12_b6.0 (complete in results)
+L12x16_b6.2: resume therm_done=5000/5000 configs=207/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+skip L12x12_b6.0 (complete in results)
+L12x16_b6.2: resume therm_done=5000/5000 configs=217/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+skip L12x12_b6.0 (complete in results)
+L12x16_b6.2: resume therm_done=5000/5000 configs=217/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+skip L12x12_b6.0 (complete in results)
+L12x16_b6.2: resume therm_done=5000/5000 configs=218/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+skip L12x12_b6.0 (complete in results)
+L12x16_b6.2: resume therm_done=5000/5000 configs=223/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+skip L12x12_b6.0 (complete in results)
+L12x16_b6.2: resume therm_done=5000/5000 configs=223/500
+L12x16_b6.2: config 225/500 plaq=0.3871
+L12x16_b6.2: config 250/500 plaq=0.3864
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+skip L12x12_b6.0 (complete in results)
+L12x16_b6.2: resume therm_done=5000/5000 configs=252/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+skip L12x12_b6.0 (complete in results)
+L12x16_b6.2: resume therm_done=5000/5000 configs=253/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+skip L12x12_b6.0 (complete in results)
+L12x16_b6.2: resume therm_done=5000/5000 configs=253/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+skip L12x12_b6.0 (complete in results)
+L12x16_b6.2: resume therm_done=5000/5000 configs=258/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+skip L12x12_b6.0 (complete in results)
+L12x16_b6.2: resume therm_done=5000/5000 configs=259/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+skip L12x12_b6.0 (complete in results)
+L12x16_b6.2: resume therm_done=5000/5000 configs=264/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+skip L12x12_b6.0 (complete in results)
+L12x16_b6.2: resume therm_done=5000/5000 configs=269/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+skip L12x12_b6.0 (complete in results)
+L12x16_b6.2: resume therm_done=5000/5000 configs=269/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+skip L12x12_b6.0 (complete in results)
+L12x16_b6.2: resume therm_done=5000/5000 configs=269/500
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+skip L12x12_b6.0 (complete in results)
+L12x16_b6.2: resume therm_done=5000/5000 configs=274/500
+L12x16_b6.2: config 275/500 plaq=0.3859
+L12x16_b6.2: config 300/500 plaq=0.3873
+L12x16_b6.2: config 325/500 plaq=0.3858
+WRAPPER: python exited code=143 signal=15 at 2026-12-16T00:05:32Z
+skip L8x8_b5.7 (complete in results)
+skip L8x8_b6.0 (complete in results)
+skip L8x12_b6.2 (complete in results)
+skip L12x12_b5.7 (complete in results)
+skip L12x12_b6.0 (complete in results)
+L12x16_b6.2: resume therm_done=5000/5000 configs=334/500
