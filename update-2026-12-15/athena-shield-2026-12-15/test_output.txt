@@ -1,0 +1,19 @@
+test_benign_text_clean (test_athena_shield.T.test_benign_text_clean) ... ok
+test_binary_and_traversal_flagged (test_athena_shield.T.test_binary_and_traversal_flagged) ... ok
+test_boundary_is_the_only_door (test_athena_shield.T.test_boundary_is_the_only_door) ... ok
+test_cross_spiral_leak_denied (test_athena_shield.T.test_cross_spiral_leak_denied) ... ok
+test_ed25519_signature_where_available (test_athena_shield.T.test_ed25519_signature_where_available) ... ok
+test_gauntlet_quarantines_never_executes (test_athena_shield.T.test_gauntlet_quarantines_never_executes) ... ok
+test_hidden_unicode_and_comment (test_athena_shield.T.test_hidden_unicode_and_comment) ... ok
+test_intact_passes (test_athena_shield.T.test_intact_passes) ... ok
+test_ledger_tamper_breaks_chain (test_athena_shield.T.test_ledger_tamper_breaks_chain) ... ok
+test_passive_hub_never_executes (test_athena_shield.T.test_passive_hub_never_executes) ... ok
+test_poisoned_instruction (test_athena_shield.T.test_poisoned_instruction) ... ok
+test_swapped_package_hash_caught (test_athena_shield.T.test_swapped_package_hash_caught) ... ok
+test_tamper_detected_and_replaced_whole (test_athena_shield.T.test_tamper_detected_and_replaced_whole) ... ok
+test_top_cells_cannot_cross_link (test_athena_shield.T.test_top_cells_cannot_cross_link) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.040s
+
+OK

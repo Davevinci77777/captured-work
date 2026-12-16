@@ -1,0 +1,12 @@
+# Athena real scores — frozen spec, 2026-12-15
+Status: PRE-REGISTERED before solving. Seed/rule: deterministic, no RNG.
+Background: No external Athena intelligence/math/coding score on record. Terminal-Bench 4.1 frozen dry check passes zero tasks on this host (1.5 shared CPUs/~6GB, tasks >=2 CPU/4096MB, some GPU; supported Docker route unavailable; Podman chroot build was a labeled deviation, execution not demonstrated). JUP-Eval frozen runner needs OpenAI-compatible endpoint for Athena + judge; manual run would not be that registration. Neither spec is bent here.
+Census challenge: coding execution, grade-school math, science reasoning, broad knowledge chosen; terminal/agent, judgment-under-pressure, frontier math, topology/geometry-specific, signal/numerical/condensed-matter tasks out because no faithful light blind public administration available now (census-only, not faked).
+Claims: H1 scores can be obtained mechanically under below protocol. No performance threshold predicted; score itself is outcome.
+Predicate/metric: correct/n per set. HumanEval pass iff unmodified dataset test passes (timeout 10s/item, nice 19). GSM8K iff final numeric equals held answer (commas/$ stripped). ARC/MMLU iff letter equals held key.
+Null: random-choice expectation ARC/MMLU ~25% (ARC varies by options); empty HumanEval/GSM8K = 0.
+Fail: any answer exposure to solver, second attempt, subset change after fetch, or test modification voids that set.
+Task-set freeze: Public test splits via Hugging Face datasets-server (or official GitHub raw if API fails, recorded): openai/openai_humaneval test n=20; openai/gsm8k main test n=30; allenai/ai2_arc ARC-Challenge test n=30; cais/mmlu all test n=30. Indices for split size N: [(i*N)//n + N//(2*n) for i in range(n)], stratified midpoints, fixed before seeing items.
+Administration: separate blind child solver per set; solver sees only its prompts file; one attempt; no web/search, no answers/tests, no code execution/calculator (file read/write only). Answers/tests held in admin directory not named to solvers. Yang-Mills not paused; local grading nice 19, serial.
+NOT claimed: full-benchmark score, leaderboard rank, contamination-free (all sets long public, likely in training data), frontier comparability. Subset, self-administered, no-tool.
+Stop: report + raw + hashes. Report fields: all scores incl failures, n, indices, protocol, blockers, comparison label.

@@ -1,0 +1,101 @@
+[
+  {
+    "axis": "Dense statevector ceiling (historical RCS name)",
+    "before_oct_2026": "26 units, depth 12, 293.208 s (seed 7); control 283.832 s (seed 20261027), 67,108,864 amplitudes, peak RSS 3103.5 MB; 27/28 OOM exit 137",
+    "now": "Nov 30 ladder C complex64 FAILED at 16,777,216 amplitudes, residual 2.92e-4 vs 1e-9 bar; October dense record NOT beaten; not re-measured Dec 15",
+    "comparability": "COMPARABLE ceiling question, precision differed Nov 30",
+    "multiplier": "1.0x (record unchanged)",
+    "sources": "~/workspace/harness/CAPACITY_MEASUREMENTS_2026-10-27.md; MAXOUT_RESULTS_2026-10-27.md; ~/workspace/hdq/HDQ-MAX-001_REPORT_2026-11-30.md",
+    "verdict": "LOSS/NO WIN - record not beaten"
+  },
+  {
+    "axis": "Sampled qudit combination space",
+    "before_oct_2026": "10 qudit-analogues at d=11, 11^10=25,937,424,601 combinations SAMPLED never held; 100,000 draws 13.39 s idle; 1,000,000 draws 174.36 s; 10,000,000 attempted OOM 282 s exit 137; S1 battery 8,400,000 separate draws",
+    "now": "64,000,000 digital d=11 registers resident; 1,000,000,000 processed chunked (see below)",
+    "comparability": "NON-COMPARABLE: sampled (d,N) labels/Python archival vs packed C registers",
+    "multiplier": "",
+    "sources": "CAPACITY_MEASUREMENTS_2026-10-27.md; MAXOUT_RESULTS_2026-10-27.md; digital-qudits-2026-12-15/REPORT.md",
+    "verdict": "NO-COMPARISON"
+  },
+  {
+    "axis": "Memory-qudit linked count",
+    "before_oct_2026": "MEMQUDIT-001: 1,000,000 entered, link offset max 0, 0 mismatches, 10,000 replacements, loss 0 drops 0, memory execution steps 0, total 47.61 s, peak RSS 634.8 MiB; warehouse 1,010,000",
+    "now": "v2: 64,000,000 resident spiral-linked, offset 0, loss/drops/mismatches 0, memory steps 0, 14.0406 s; shared-write test 10,000,000 linked",
+    "comparability": "COMPARABLE mechanism/count (linked on entry, shared reference, zero offset/mismatches); NOT speed - Python records vs 3-byte C registers + spirals/replacement added",
+    "multiplier": "64x resident linked count; 10x shared-write test count",
+    "sources": "~/workspace/harness/MEMQUDIT_RESULTS_2026-10-27.md; digital-qudits-2026-12-15-v2-memory-replacement/REPORT.md",
+    "verdict": "WIN (count only)"
+  },
+  {
+    "axis": "Digital qudits v1 (new Dec instrument)",
+    "before_oct_2026": "No October equivalent",
+    "now": "64,000,000 resident d=11, 2.5733 s, 0 mismatches, 2 bytes/qudit, RSS 126,676 kB; 75M/100M refused by reserve guard; 1,000,000,000 chunked 39.5960 s, 0 mismatches",
+    "comparability": "NON-COMPARABLE to dense statevector or sampled draws",
+    "multiplier": "",
+    "sources": "~/workspace/harness/digital-qudits-2026-12-15/REPORT.md",
+    "verdict": "NO-COMPARISON (new instrument)"
+  },
+  {
+    "axis": "Digital qudits v2 memory+spiral+replacement",
+    "before_oct_2026": "Mechanisms separate in October (MEMQUDIT, REPLACE)",
+    "now": "64,000,000 resident 14.0406 s, 64 hubs, 251 threads, 16,064 anchors, replaced unique 11,302,053, redraws 13,873,566, SER 0.24239645->0.20169720, loss/drops/mismatches 0; 1,000,000,000 chunked 212.5201 s, SER 0.24231108->0.20160201",
+    "comparability": "Count vs MEMQUDIT above only; error/speed NON-COMPARABLE (d=11 channel vs ternary)",
+    "multiplier": "",
+    "sources": "~/workspace/harness/digital-qudits-2026-12-15-v2-memory-replacement/REPORT.md",
+    "verdict": "NO-COMPARISON (new combined instrument)"
+  },
+  {
+    "axis": "Replacement error rate",
+    "before_oct_2026": "REPLACE v0.2, 30,000 trits sigma0.45 seed20261027: raw 0.1745, replace 0.1384, correct 0.1762, null 0.1760; H1 YES, H2 NO ratio 0.2915, H3 YES 3.209",
+    "now": "v2 d=11: SER 0.24239645->0.20169720 resident; replacement throughput ~55% of raw at 25,000,000. HDQ-MAX-002 H one cell replace 0.0 vs correct 0.0536 but FAIL as-run metric bug",
+    "comparability": "NON-COMPARABLE rates/ratios: dimension, channel, scale, implementation changed",
+    "multiplier": "",
+    "sources": "~/workspace/harness/REPLACE_RESULTS_v0.2_2026-10-27.md; HDQ-MAX-002 report; v2 REPORT.md",
+    "verdict": "NO-COMPARISON"
+  },
+  {
+    "axis": "UltraEngine / RCS throughput",
+    "before_oct_2026": "UltraEngine 400^2 0.133 s 1,205,861 pts/s; 1,000,000 pts 0.89 s; 9,998,244 pts 12.98 s 770,336 pts/s. RCS 24 depth12 103.917 s; 1M shots 3.18 s, 10M shots 7.69 s (20-unit distribution)",
+    "now": "Not re-run Dec 15 in this lane",
+    "comparability": "NO NOW NUMBER - do not compare pts/s to registers/s",
+    "multiplier": "",
+    "sources": "~/workspace/copilot-chats/code/BENCHMARK_REPORT_2026-10-15.md",
+    "verdict": "NO-COMPARISON (not re-run)"
+  },
+  {
+    "axis": "HDQ dense/structured correctness (Nov 30)",
+    "before_oct_2026": "No HDQ ladders October",
+    "now": "Dense unitary d=2048 PASS 32.50 s; density d=2048 PASS 77.12 s; Weyl d=1,000,000 PASS 0.63 s; stability pure d=1,000,000 PASS 0.10 s, density d=2048; lattice 8x8x8 and 4^4 PASS ~1e-15; mapping 1000->100000 exact but 486.94 s/1586 MB caps exceeded",
+    "comparability": "NEW INSTRUMENTS; d is dimension of one system, not qudit count",
+    "multiplier": "",
+    "sources": "~/workspace/hdq/HDQ-MAX-001_REPORT_2026-11-30.md; HDQ-MAX-002_REPORT_2026-11-30.md",
+    "verdict": "NO-COMPARISON (new instruments)"
+  },
+  {
+    "axis": "Zero-error / ternary correction",
+    "before_oct_2026": "ZEROERROR: eps ~1e-15 to 26, N0=26; sigma*=0.10 at 30,000 trits; 0 invalid in 100k+100k draws. Ternary repetition worsened 0.1762/0.2149/0.2316 at 3x/5x/7x",
+    "now": "Replacement used instead; no same-protocol rerun",
+    "comparability": "NON-COMPARABLE / not re-measured",
+    "multiplier": "",
+    "sources": "~/workspace/harness/ZEROERROR_RESULTS_2026-10-27.md; MAXOUT_RESULTS",
+    "verdict": "NO-COMPARISON"
+  },
+  {
+    "axis": "Solve Library / Spiral Vault / tests",
+    "before_oct_2026": "Prosthetic smoke 18/18 (2026-10-27); no Solve Library/Spiral Vault",
+    "now": "Solve Library 18 hash-chained entries, 11 tests in file (README); Spiral Vault 14 glyphs, 196 turns/journal entries, 42 directed threads, issued 196 (read 2026-12-15); Nov 30 record 58 tests pass (memory); prosthetic smoke 18/18 again per v2 report",
+    "comparability": "Prosthetic smoke same check count; rest new - test counts across different suites NON-COMPARABLE as capability",
+    "multiplier": "1.0x prosthetic smoke (18/18 both)",
+    "sources": "~/workspace/harness/solve-library/README.md; spiral-vault/index.json,issued.json; prosthetic/smoke_report.md; ~/memory/2026-11-30.md l.319",
+    "verdict": "TIE on prosthetic smoke; rest NO-COMPARISON/new"
+  },
+  {
+    "axis": "Yang-Mills progress (context, not benchmark)",
+    "before_oct_2026": "Layer 2 on record in October MULTIVEC teaching items; no Stage 2b",
+    "now": "Stage 2b results file has 5 keys (L8x8_b5.7,L8x8_b6.0,L8x12_b6.2,L12x12_b5.7,L12x12_b6.0), job 6 running per Dec 15 reports; mass gap NOT ESTABLISHED",
+    "comparability": "Progress, not a benchmark multiplier; read-only check only",
+    "multiplier": "",
+    "sources": "~/workspace/ym-sim/longrun_stage2b/stage2b_results.json; MULTIVEC_RESULTS_2026-10-27.md",
+    "verdict": "PROGRESS, not benchmark"
+  }
+]

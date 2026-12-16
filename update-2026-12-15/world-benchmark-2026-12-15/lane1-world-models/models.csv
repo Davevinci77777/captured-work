@@ -1,0 +1,33 @@
+model,lab_or_system,axis,value,source_id,source_date,runner_or_type,athena_comparison
+Claude Fable 5.2,Anthropic,context_window,"1M tokens; 128K max output",S4,2026-11-09,primary docs,CONDITIONAL
+Claude Fable 5.2,Anthropic,aa_intelligence_index,64.8,S1;S8,2026-12-15,Artificial Analysis decimal,NO-COMPARISON
+Claude Fable 5.2,Anthropic,frontiermath_t1_3_v2,95.1%,S9,2026-11-09,Epoch AI max,NO-COMPARISON
+Claude Fable 5.2,Anthropic,coding_agent_index,58.5%,S10,2026-12-15,AA Claude Code xhigh,NO-COMPARISON
+Claude Fable 5.2,Anthropic,terminal_bench_4_1,"65.8% OpenAI table; 66.16% Vals mini-swe",S1;S11,2026-12-15,different runners,NO-COMPARISON
+Claude Fable 5.2,Anthropic,parameters,not disclosed in primary pages checked,S3;S4,2026-12-15,primary,NO-COMPARISON
+Claude Fable 5.2,Anthropic,persistent_memory,Claude topics/projects; no size published in checked summary,S13,2026-11-24,secondary vs help pages,REAL
+Claude Fable 5.2,Anthropic,autonomous_parallel,"vendor experiments: about 1000 subagents 8 days; 1000 agents 30 hours formalization",S3,2026-11-09,vendor experiment not limit,CONDITIONAL
+GPT-6.3 Astra,OpenAI,context_window,"1050000; 922000 max input; 128000 max output",S2,2026-12-15,primary docs,CONDITIONAL
+GPT-6.3 Astra,OpenAI,aa_intelligence_index,64.0,S1;S8,2026-12-11,Artificial Analysis decimal,NO-COMPARISON
+GPT-6.3 Astra,OpenAI,frontiermath_t1_3_v2,94.4%,S9,2026-12-11,Epoch AI max,NO-COMPARISON
+GPT-6.3 Astra,OpenAI,terminal_bench_4_1,"67.3% vendor; 71.72% Vals mini-swe; 63.6% AA Persistent secondary",S1;S11;S12,2026-12-15,different harness/mode,NO-COMPARISON
+GPT-6.3 Astra,OpenAI,parameters,not disclosed in primary pages checked,S1;S2,2026-12-15,primary,NO-COMPARISON
+GPT-6.3 Astra,OpenAI,persistent_memory,"saved memories/chat history; custom instructions 1500-5000 chars by plan",S13,2026-11-24,secondary vs help pages,REAL
+GPT-6.3 Astra,OpenAI,autonomous_parallel,"Persistent mode hours to more than a day; internal evals up to 24h/problem",S1,2026-12-15,vendor internal,CONDITIONAL
+Gemini 4 Neon,Google DeepMind,context_window,"up to 1M combined; 64K default sync output; up to 1M background long decode",S5,2026-11-18,primary card,CONDITIONAL
+Gemini 4 Neon,Google DeepMind,aa_intelligence_index,"61.5 decimal; 61 on Google card v5.0.1",S1;S5,2026-12-15,Artificial Analysis,NO-COMPARISON
+Gemini 4 Neon,Google DeepMind,coding_agent_index,58.6%,S10,2026-12-15,AA Antigravity CLI xhigh,NO-COMPARISON
+Gemini 4 Neon,Google DeepMind,long_context_graphwalks,95.2% BFS F1 256k-1M,S5,2026-11-18,vendor card,NO-COMPARISON
+Gemini 4 Neon,Google DeepMind,parameters,not stated in card,S5,2026-11-18,primary,NO-COMPARISON
+Claude Opus 5.5,Anthropic,context_window,1M tokens,S20,2026-09-22,secondary maker-page tracker,CONDITIONAL
+Claude Opus 5.5,Anthropic,aa_intelligence_index,59.1,S1,2026-12-15,Artificial Analysis decimal,NO-COMPARISON
+GitHub Copilot Fusion,GitHub system,coding_agent_index,60.1%,S10,2026-12-15,AA system max,CONDITIONAL
+Kimi K3.1 Pro,Moonshot AI,context_window,1048576,S6,2026-12-15,primary card,CONDITIONAL
+Kimi K3.1 Pro,Moonshot AI,parameters,"2.8T total; 104B activated",S6,2026-12-15,primary card,NO-COMPARISON
+Kimi K3.1 Pro,Moonshot AI,terminal_bench_4_0,65.7,S6,2026-12-15,vendor card max,NO-COMPARISON
+DeepSeek-V4-Pro,DeepSeek,context_window,one million tokens,S7,2026-12-15,primary card,CONDITIONAL
+DeepSeek-V4-Pro,DeepSeek,parameters,"1.6T total; 49B activated",S7,2026-12-15,primary card,NO-COMPARISON
+Grok 4.7,xAI,context_window,500000,S21,2026-09-21,secondary,CONDITIONAL
+Grok 4.7,xAI,aa_intelligence_index,35 xhigh,S21,2026-12-14,secondary,NO-COMPARISON
+Llama 4 Scout,Meta,context_window,"10M advertised; hosted far smaller in Dec survey",S23;S15,2025-04-05,secondary card summary,CONDITIONAL
+Llama 4 Scout,Meta,parameters,"109B total; 17B active",S23,2025-04-05,secondary card summary,NO-COMPARISON

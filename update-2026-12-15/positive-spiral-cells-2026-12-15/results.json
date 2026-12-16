@@ -1,0 +1,234 @@
+{
+  "elapsed_s": 3.5112,
+  "cells_Gr2_6": {
+    "top": {
+      "dimension": 8,
+      "positive": 15,
+      "zero": [],
+      "blocks": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ]
+      ],
+      "zero_columns": []
+    },
+    "merge1": {
+      "dimension": 7,
+      "positive": 14,
+      "zero": [
+        [
+          1,
+          2
+        ]
+      ],
+      "blocks": [
+        [
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ]
+      ],
+      "zero_columns": []
+    },
+    "merge2": {
+      "dimension": 6,
+      "positive": 13,
+      "zero": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "blocks": [
+        [
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          5
+        ]
+      ],
+      "zero_columns": []
+    },
+    "zero": {
+      "dimension": 6,
+      "positive": 10,
+      "zero": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ]
+      ],
+      "blocks": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ]
+      ],
+      "zero_columns": [
+        2
+      ]
+    },
+    "deep": {
+      "dimension": 5,
+      "positive": 9,
+      "zero": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "blocks": [
+        [
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          3
+        ],
+        [
+          5
+        ]
+      ],
+      "zero_columns": [
+        4
+      ]
+    },
+    "antipodal": {
+      "dimension": 7,
+      "positive": 14,
+      "zero": [
+        [
+          0,
+          5
+        ]
+      ],
+      "blocks": [
+        [
+          0,
+          5
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ]
+      ],
+      "zero_columns": []
+    }
+  },
+  "audit": {
+    "spirals": {
+      "conversation": 2500,
+      "physics": 2500,
+      "harness": 2500,
+      "practical": 2500,
+      "audit-paperwork": 2500,
+      "creative-insight": 2500,
+      "personal": 2500,
+      "repositories": 2500
+    },
+    "glyphs": 20000,
+    "cross_links": 2,
+    "replacements": 2000,
+    "unlinked_interval": 0,
+    "leaks": 0,
+    "loss": 0,
+    "drops": 0,
+    "memory_execution_steps": 0
+  }
+}

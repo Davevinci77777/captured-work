@@ -1,0 +1,185 @@
+{
+ "ym_before": {
+  "heartbeat": {
+   "utc": "2026-12-15T23:21:48Z",
+   "job": "L12x16_b6.2",
+   "phase": "measurement",
+   "configs_done": 303,
+   "configs_total": 500,
+   "therm_done": 5000,
+   "therm_total": 5000,
+   "pid": 880
+  },
+  "pid_alive_ym": true,
+  "cmdline": "python3 -u ym_longrun_stage2b.py"
+ },
+ "mem_available_before": 720474112,
+ "test_a": {
+  "census": {
+   "memory": {
+    "files": 122,
+    "bytes": 6175891,
+    "stat_errors": 0
+   },
+   "workspace": {
+    "files": 212409,
+    "bytes": 56320805586,
+    "stat_errors": 0
+   }
+  },
+  "census_s": 10.541,
+  "text_corpus_files": 1060,
+  "text_corpus_bytes": 15691382,
+  "skipped_unreadable": 0,
+  "occurrences": {
+   "MEMQUDIT-001": 57,
+   "Spiral Vault": 65,
+   "digital qudits": 21,
+   "Stage 2b": 1575
+  },
+  "files_with_hits": {
+   "MEMQUDIT-001": 23,
+   "Spiral Vault": 13,
+   "digital qudits": 8,
+   "Stage 2b": 27
+  },
+  "search_s": 0.75,
+  "verify_occurrences": {
+   "MEMQUDIT-001": 57,
+   "Spiral Vault": 65,
+   "digital qudits": 21,
+   "Stage 2b": 1575
+  },
+  "verify_s": 0.146,
+  "match": true,
+  "status": "PASS"
+ },
+ "test_b": {
+  "primes": {
+   "pi_10m": 664579,
+   "pi_10m_known": 664579,
+   "pi_20m": 1270607,
+   "s": 0.167,
+   "status": "PASS"
+  },
+  "pi": {
+   "digits": 5000,
+   "len": 5001,
+   "guard_match": true,
+   "prefix_ok": true,
+   "sha256": "b95e5928b39b97647c06c22132efc0b23874f62aa7c386f744555c86a1e68fcc",
+   "s": 0.058,
+   "status": "PASS"
+  },
+  "factorial_50000": {
+   "digits": 213237,
+   "trailing_zeros": 12499,
+   "legendre": 12499,
+   "sha256": "3fb49c6cb27ba78a86f6de09d6d36f035b31f27fc9d6cda83c90bb7ae1c717a3",
+   "s": 0.39,
+   "status": "PASS"
+  },
+  "two_pow_100m": {
+   "bit_length": 100000001,
+   "mod_1e12_match": true,
+   "mod_1e12": 177787109376,
+   "s": 0.2,
+   "status": "PASS"
+  },
+  "sha256_256mib": {
+   "digest": "025aca190b849984bb55fc188fcfaea9017bfa995270136fdf8b984e89df97d5",
+   "s": 0.507,
+   "status": "PASS"
+  },
+  "status": "PASS"
+ },
+ "test_c": {
+  "returncode": 0,
+  "s": 0.872,
+  "stdout_json": {
+   "agents_markers": {
+    "Athena operating reset": true,
+    "Reads always": true,
+    "We use qudits": true,
+    "memory qudits": true,
+    "Pro Advantage": true,
+    "separate situation spirals": true,
+    "census-challenge": true,
+    "Creative insight": true
+   },
+   "spiral_vault_verify": {
+    "rc": 0,
+    "stdout": "{\n \"ok\": true,\n \"glyphs\": 14,\n \"turns\": 196,\n \"threads_directed\": 42,\n \"journal_entries\": 196,\n \"issued_writes\": 196,\n \"loss\": 0,\n \"drops\": 0,\n \"extra_in_index\": [],\n \"journal_errors\": [],\n \"dangling_links\": []\n}\n",
+    "stderr": ""
+   },
+   "prosthetic_self_check": {
+    "rc": 0,
+    "stdout": "PASS: no banned imports, no subprocess, gate set complete (5), all writes inside the prosthetic dir\n",
+    "stderr": ""
+   },
+   "prosthetic_plan_1000": {
+    "rc": 0,
+    "stdout": "{\n  \"binding\": \"OVER-BUDGET (memory): baseline exceeds budget; dispatch sequentially\",\n  \"budget_mb\": 377,\n  \"cpus\": 4,\n  \"est_mb\": 1500,\n  \"heads\": 3,\n  \"load1\": 4.6015625,\n  \"mode\": \"BASELINE\",\n  \"ready_items\": 1000,\n  \"total_copies\": 30,\n  \"workers_per_head\": 9\n}\n",
+    "stderr": ""
+   },
+   "qudit_v2_hashes": {
+    "SPEC.md": true,
+    "REPORT.md": true,
+    "memory_replacement_qudits.c": true,
+    "entanglement_advantage.c": true,
+    "situation_spirals.py": true,
+    "results.jsonl": true,
+    "situation_results.json": true
+   },
+   "qudit_v2_results_lines": 8,
+   "ym_heartbeat": {
+    "utc": "2026-12-15T23:21:48Z",
+    "job": "L12x16_b6.2",
+    "phase": "measurement",
+    "configs_done": 303,
+    "configs_total": 500,
+    "therm_done": 5000,
+    "therm_total": 5000,
+    "pid": 880
+   },
+   "memory_files": 122,
+   "elapsed_s": 0.41,
+   "status": "PASS"
+  },
+  "stderr_tail": ""
+ },
+ "test_d": {
+  "tasks": 6,
+  "workers": 3,
+  "rounds_each": 8000,
+  "block_bytes": 65536,
+  "sequential_s": 5.213,
+  "parallel_s": 4.077,
+  "speedup": 1.279,
+  "digests_match": true,
+  "digests": [
+   "333f7c7bbd3fbaf87fa02c2ee5a8d2b31d3f1992e90e554d85025e9434c880a4",
+   "f4fff0c1d3a7ceefb7caf0007a4fa72ef9b7db69892e54cc429de8d157b60ed3",
+   "58575c2c83ab7106bf1a2c91552dd69d473ec7820799306bb937f16a3b82a3ed",
+   "04c6640b2da79dd2514b9fbbb45c22c5fceeff605a199746b7f143419032c49c",
+   "be2537d37a93a9de6b764b03e0558416f80487b23cc9373f7f7917adebdeea1f",
+   "5114ecb5297789bbec3e44766557a27e889e67710bf2f44d13f61aed2fd79505"
+  ],
+  "status": "PASS"
+ },
+ "ym_after": {
+  "heartbeat": {
+   "utc": "2026-12-15T23:23:18Z",
+   "job": "L12x16_b6.2",
+   "phase": "measurement",
+   "configs_done": 304,
+   "configs_total": 500,
+   "therm_done": 5000,
+   "therm_total": 5000,
+   "pid": 880
+  },
+  "pid_alive_ym": true,
+  "cmdline": "python3 -u ym_longrun_stage2b.py"
+ },
+ "mem_available_after": 1058865152
+}

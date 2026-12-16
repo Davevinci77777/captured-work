@@ -1,0 +1,14 @@
+test_benchmark_audit (test_positive_spiral_cells.TestCells.test_benchmark_audit) ... ok
+test_cross_link_only_at_shared_boundary (test_positive_spiral_cells.TestCells.test_cross_link_only_at_shared_boundary) ... ok
+test_gl2_invariance (test_positive_spiral_cells.TestCells.test_gl2_invariance) ... ok
+test_negative_and_rank_rejected (test_positive_spiral_cells.TestCells.test_negative_and_rank_rejected) ... ok
+test_nested_boundaries (test_positive_spiral_cells.TestCells.test_nested_boundaries) ... ok
+test_plucker_relation_exact (test_positive_spiral_cells.TestCells.test_plucker_relation_exact) ... ok
+test_replacement_inherits_everything (test_positive_spiral_cells.TestCells.test_replacement_inherits_everything) ... ok
+test_top_cell (test_positive_spiral_cells.TestCells.test_top_cell) ... ok
+test_zero_and_antipodal (test_positive_spiral_cells.TestCells.test_zero_and_antipodal) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.177s
+
+OK

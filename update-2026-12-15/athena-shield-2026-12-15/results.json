@@ -1,0 +1,43 @@
+{
+  "elapsed_s": 0.373,
+  "files_registered": 2000,
+  "tamper_trials": 1000,
+  "tamper_caught": 1000,
+  "clean_restored": 1000,
+  "poison_synthetic": 300,
+  "poison_caught": 300,
+  "benign_synthetic": 300,
+  "benign_false_positives": 0,
+  "cross_spiral_attempts": 400,
+  "cross_spiral_denied": 400,
+  "bad_packet_verdict": "QUARANTINE",
+  "bad_packet_executed": false,
+  "audit": {
+    "spirals": {
+      "conversation": 250,
+      "physics": 250,
+      "harness": 250,
+      "practical": 250,
+      "audit-paperwork": 250,
+      "creative-insight": 250,
+      "personal": 250,
+      "repositories": 250
+    },
+    "glyphs": 2000,
+    "cross_links": 0,
+    "replacements": 1000,
+    "unlinked_interval": 0,
+    "leaks": 0,
+    "loss": 0,
+    "drops": 0,
+    "memory_execution_steps": 0,
+    "ledger": {
+      "entries": 5401,
+      "bad": [],
+      "intact": true
+    },
+    "denied": 400,
+    "quarantined_packets": 1,
+    "shield_replacements": 1000
+  }
+}
